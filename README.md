@@ -50,9 +50,9 @@ Los comandos antiguos generate-nichos.js y generate-sitemap.js ejecutan la gener
 
 ## Publicación y buscadores
 
-Se conserva la URL de revisión: https://pymescontrol.github.io/crea-tu-web-con-ia/
+URL de revisión anterior a la conexión del dominio: https://pymescontrol.github.io/crea-tu-web-con-ia/
 
-El titular ha comprado `erestuweb.com`. La rama `codex/conectar-erestuweb` prepara `baseUrl: "https://erestuweb.com/"` y el archivo `CNAME`, conservando `indexingEnabled: false`. Las 27 páginas llevan canonical del dominio y noindex; el sitemap sigue vacío. La conexión aún no está activada en Pages: falta comprobar y coordinar DNS y HTTPS. Noindex no hace privada la web. Véase `docs/conectar-erestuweb.md`.
+El titular ha comprado `erestuweb.com`. La configuración del dominio utiliza `baseUrl: "https://erestuweb.com/"` y el archivo `CNAME`, conservando `indexingEnabled: false`. Las 27 páginas llevan canonical del dominio y noindex; el sitemap sigue vacío. La asociación se tramita en GitHub Pages al incorporar el CNAME a `main`; para completar la conexión el titular debe editar los dos registros de DonDominio y deben comprobarse DNS y HTTPS. Noindex no hace privada la web. Véase `docs/conectar-erestuweb.md`.
 
 Las localidades mantienen su revisión editorial pendiente. Sus fuentes documentales de octubre se conservan y no se presentan como una investigación comercial nueva. La revisión de lanzamiento y las condiciones del alojamiento siguen pendientes en docs/dominio-y-lanzamiento.md. El dominio fue comprado por el titular; no se ha cambiado de proveedor de alojamiento.
 

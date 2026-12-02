@@ -1,8 +1,8 @@
 # Preparación de erestuweb.com — 2 de diciembre de 2026
 
-El titular confirma la compra de `erestuweb.com` y pide continuar su conexión desde este chat. La rama `codex/conectar-erestuweb` prepara `CNAME` y las direcciones canonical/og:url de las 27 páginas, manteniendo noindex. No activar esta rama en `main` hasta coordinar DNS y HTTPS: Pages puede redirigir inmediatamente la URL de revisión al dominio.
+El titular confirma la compra de `erestuweb.com` y pide continuar su conexión desde este chat. La rama `codex/conectar-erestuweb` prepara `CNAME` y las direcciones canonical/og:url de las 27 páginas, manteniendo noindex. El titular ya ha facilitado la zona DNS de DonDominio y se ha confirmado la validación ICANN. Se coordina la incorporación a `main` con la edición del ANAME raíz y el CNAME www por el titular. Pages puede redirigir la URL de revisión mientras se completa la propagación; falta comprobar DNS y HTTPS.
 
-La consulta a GitHub confirmó `cname: null`, publicación desde `main` y despliegue correcto de `9885aa7`. El acceso HTTP directo al dominio, a la URL pública de Pages y a la consulta DNS fue bloqueado por la red de este entorno; no se ha diagnosticado ningún fallo real de esos servicios. Falta identificar el proveedor DNS y comprobar sus registros. Procedimiento preparado en [conectar-erestuweb.md](conectar-erestuweb.md).
+La consulta a GitHub confirmó `cname: null`, publicación desde `main` y despliegue correcto de `9885aa7`. El acceso HTTP directo al dominio, a la URL pública de Pages y a la consulta DNS fue bloqueado por la red de este entorno; no se ha diagnosticado ningún fallo real de esos servicios. El proveedor DNS es DonDominio y los registros compartidos por el titular todavía apuntan al parking; falta comprobar su cambio y propagación. Procedimiento preparado en [conectar-erestuweb.md](conectar-erestuweb.md).
 
 El histórico siguiente conserva decisiones anteriores; esta actualización sustituye las menciones al dominio sin elegir o sin comprar. La compra no activa por sí sola el lanzamiento comercial ni la indexación.
 
