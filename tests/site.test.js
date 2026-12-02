@@ -11,7 +11,7 @@ after(() => fs.rmSync(temp, {recursive: true, force: true}));
 fs.cpSync(source, temp, {recursive: true, filter: file => !['.git', 'node_modules', 'scratch'].includes(path.basename(file))});
 const read = file => fs.readFileSync(path.join(temp, file), 'utf8');
 const write = (file, contents) => fs.writeFileSync(path.join(temp, file), contents);
-const files = () => fs.readdirSync(temp, {recursive: true}).filter(file => file.endsWith('.html'));
+const files = () => fs.readdirSync(temp, {recursive: true}).map(file => file.split(path.sep).join('/')).filter(file => file.endsWith('.html'));
 const canonical = html => html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
 const sitemapUrls = () => [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
 const staging = {baseUrl: '', indexingEnabled: false};
@@ -30,34 +30,25 @@ function expectBuild(config, command) {
 }
 
 // These checks cover site behavior and publication safeguards; they do not certify Google's policies.
-test('testimonial mockups are labelled at section level and excluded from the indexable site', () => {
+test('all pages omit the retired ratings and have ten distinct explanatory guides', () => {
   expectBuild(staging);
-  const demo = JSON.parse(read('content/testimonios-demo.json'));
-  assert.equal(demo.demo, true);
-  assert.equal(demo.items.length, 56);
-  assert.equal(new Set(demo.items.map(item => item.id)).size, 56);
-  const home = read('index.html');
-  const cards = [...home.matchAll(/<article class="review-card"[\s\S]*?<\/article>/g)].map(match => match[0]);
-  assert.equal(cards.length, 56);
-  assert.match(home, /Casos de éxito · demo/);
-  assert.match(home, /href="#casos-de-exito"/);
-  assert.doesNotMatch(home, /href="index.html#casos-de-exito"/);
-  assert.match(read('servicio.html'), /href="index.html#casos-de-exito"/);
-  assert.match(home, /<h2 id="reviews-title">Reseñas · demo<\/h2>/);
-  assert.doesNotMatch(home, /Maqueta · contenido de ejemplo|Así se verá este espacio|56 reseñas ficticias para probar el diseño|Los nombres, negocios, opiniones y estrellas son inventados/);
-  for (const card of cards) {
-    assert.doesNotMatch(card, /Ejemplo ficticio|valoración simulada|personaje ficticio/);
-    assert.match(card, /<span>5\/5<\/span>/);
-    assert.doesNotMatch(card, /Buitrago|Pymes Control/i);
+  for (const file of ['content/testimonios-demo.json', 'lib/testimonios-demo.js']) assert.equal(fs.existsSync(path.join(temp,file)), false, file);
+  const guides = JSON.parse(read('content/guias-servicio.json'));
+  assert.equal(guides.length,10);
+  assert.equal(new Set(guides.map(g=>g.title)).size,10);
+  assert.equal(new Set(guides.map(g=>g.description)).size,10);
+  for (const g of guides) {
+    const file = 'guias/' + g.id + '.html';
+    assert.ok(files().includes(file),file);
+    assert.ok(read('index.html').includes('href="'+file+'"'),file);
+    assert.match(read(file), /class="contents"/);
+    assert.ok(g.sections.flatMap(s=>s.paragraphs).join(' ').split(/\s+/).length > 300, file+': needs a useful explanation');
   }
-  assert.doesNotMatch(home, /AggregateRating|ratingValue|reviewCount|itemtype="[^"]*Review/i);
-  assert.match(home, /<details class="review-more">/);
-  try {
-    expectBuild(production);
-    for (const file of files()) assert.doesNotMatch(read(file), /data-review-demo=|#casos-de-exito|56 reseñas ficticias/);
-  } finally {
-    expectBuild(staging);
+  for (const config of [staging,production]) {
+    expectBuild(config);
+    for(const file of files()) assert.doesNotMatch(read(file),/data-review-demo|review-card|reviews-title|casos-de-exito|AggregateRating|ratingValue|reviewCount/);
   }
+  expectBuild(staging);
 });
 
 test('build replaces the old catalogue with ten reachable local pages', () => {
@@ -73,7 +64,7 @@ test('build replaces the old catalogue with ten reachable local pages', () => {
   expectBuild(staging);
   for (const file of retiredFiles) assert.equal(fs.existsSync(path.join(temp, file)), false, file);
   assert.deepEqual(files().filter(file => file.startsWith('localidades/')).sort(), [...landingFiles].sort());
-  assert.equal(files().length, 17);
+  assert.equal(files().length, 27);
   const titles = [];
   for (const [index, file] of landingFiles.entries()) {
     const html = read(file);
@@ -169,8 +160,9 @@ test('prelaunch has noindex and all links, assets, fragments and scripts resolve
 test('enabling the site does not automatically index unreviewed local pages', () => {
   expectBuild(production);
   const urls = sitemapUrls();
-  assert.equal(urls.length, 3);
-  assert.deepEqual(urls, [production.baseUrl, production.baseUrl + 'servicio.html', production.baseUrl + 'metodologia.html']);
+  assert.equal(urls.length, 13);
+  assert.deepEqual(urls.slice(0,3), [production.baseUrl, production.baseUrl + 'servicio.html', production.baseUrl + 'metodologia.html']);
+  assert.equal(urls.filter(url=>url.includes('/guias/')).length,10);
   for (const url of urls) {
     const file = url.slice(production.baseUrl.length) || 'index.html';
     assert.equal(canonical(read(file)), url);
@@ -194,14 +186,14 @@ test('local indexing requires explicit editorial approval and recorded evidence'
     for (const review of [{approved: true, evidence: []}, {approved: true, evidence: [' ']}, {approved: false, evidence: ['Internal test evidence']}]) {
       setReview(review);
       expectBuild(production);
-      assert.equal(sitemapUrls().length, 3);
+      assert.equal(sitemapUrls().length, 13);
       for (const file of landingFiles) assert.match(read(file), /name="robots" content="noindex, follow"/, file);
     }
     setReview({approved: true, evidence: ['Internal test fixture: explicit editorial review; not an actual business claim.']});
     expectBuild(production);
     const urls = sitemapUrls();
-    assert.equal(urls.length, 13);
-    assert.equal(new Set(urls).size, 13);
+    assert.equal(urls.length, 23);
+    assert.equal(new Set(urls).size, 23);
     for (const file of landingFiles) {
       assert.ok(urls.includes(production.baseUrl + file), file);
       assert.equal(canonical(read(file)), production.baseUrl + file);
@@ -257,3 +249,52 @@ test('confirmed offer is consistent without invented financing or SEO guarantees
   }
   assert.match(read('servicio.html'), /desde el chat de ChatGPT en tu móvil/);
 });
+
+test('contact recognizes locality and guide links without trusting arbitrary query content', () => {
+  function run(query) {
+    const nodes = Object.fromEntries(['contact-form','city','proposal-source','business','sector','message','contact-result'].map(id=>[id,{value:'',hidden:true,textContent:''}]));
+    nodes['contact-form'].addEventListener = (name,fn)=>{ nodes['contact-form'].submit=fn; };
+    nodes['contact-form'].reportValidity = ()=>true;
+    nodes['contact-result'].replaceChildren = (...children)=>{ nodes['contact-result'].children=children; };
+    const created=[];
+    const document={getElementById:id=>nodes[id],createTextNode:text=>({textContent:text}),createElement:()=>{const el={};created.push(el);return el;}};
+    vm.runInNewContext(read('assets/js/contacto.js'),{window:{location:{search:query}},document,URLSearchParams});
+    return {nodes,created};
+  }
+  const local=run('?pagina=riaza');
+  assert.equal(local.nodes.city.value,'Riaza');
+  assert.equal(local.nodes['proposal-source'].hidden,false);
+  const guide=run('?guia=cambiar-fotos');
+  assert.equal(guide.nodes.city.value,'');
+  assert.equal(guide.nodes['proposal-source'].textContent,'Fotografías');
+  const unknown=run('?guia=%3Cscript%3E&pagina=__proto__');
+  assert.equal(unknown.nodes['proposal-source'].hidden,true);
+  guide.nodes.business.value='Tienda & taller';
+  guide.nodes.city.value='Segovia';
+  guide.nodes.message.value='Quiero cambiar fotos.\nSin perder mi diseño.';
+  guide.nodes.sector.options=[{text:'Otra actividad'}];
+  guide.nodes.sector.selectedIndex=0;
+  guide.nodes['contact-form'].submit({preventDefault(){}});
+  assert.equal(guide.created.length,1);
+  const url = new URL(guide.created[0].href);
+  assert.equal(url.protocol,'mailto:');
+  assert.match(url.searchParams.get('body'), /Propuesta consultada: Fotografías/);
+  assert.ok(url.searchParams.get('body').includes('Quiero cambiar fotos.\nSin perder mi diseño.'));
+  assert.equal(guide.nodes['contact-result'].hidden,false);
+});
+
+test('the offer explains assisted access, allowed content and separately priced design', () => {
+  const home=read('index.html');
+  assert.match(home,/¿Quieres controlar tu web, cambiar precios e imágenes desde tu móvil sin pagar cuotas mensuales\?/);
+  assert.match(home,/Dominio aparte/);
+  assert.match(home,/Diseño posterior con presupuesto/);
+  const access=read('guias/conectar-chatgpt.html');
+  assert.match(access,/conexión asistida/);
+  assert.match(access,/asignación es la que determina/);
+  assert.match(access,/No necesitamos tu contraseña/);
+  const scope=read('guias/diseno-a-medida.html');
+  assert.match(scope,/contenidos autorizados/);
+  assert.match(scope,/presupuesto/);
+  for(const file of files()) assert.doesNotMatch(read(file),/gratis para siempre|primer puesto garantizado|alojamiento gratuito de por vida|puedes cambiar absolutamente todo/i,file);
+});
+

@@ -2,11 +2,19 @@
   {
     "id": "el-espinar",
     "city": "El Espinar",
-    "angle": "Una web que aclare dónde trabajas y qué necesitas para preparar un presupuesto",
-    "audience": "Profesionales que se desplazan para prestar servicios y necesitan recibir consultas con información suficiente.",
-    "description": "Web para profesionales de El Espinar por 99,99 €, IVA incluido. Define cobertura, desplazamientos y datos para presupuestar con una ficha práctica.",
+    "angle": "Tus servicios y tu zona de trabajo, bien explicados",
+    "audience": "Para autónomos y pequeños profesionales que se desplazan desde El Espinar y quieren recibir consultas mejor definidas.",
+    "description": "Web en El Espinar por 99,99 €, IVA incluido. Tus servicios y tu zona de trabajo, bien explicados. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Si trabajas en El Espinar y cada consulta empieza con «¿vienes hasta aquí?» o «¿cuánto cuesta?», tu web puede resolver la primera parte de esa conversación. Creamos una página que presente tus servicios, la cobertura que realmente puedes atender y los datos necesarios para estudiar un encargo. El objetivo es que quien te contacte entienda cómo trabajas y pueda explicarte mejor lo que necesita.",
     "sections": [
+      {
+        "heading": "Cuenta hasta dónde llegas y qué necesitas para presupuestar",
+        "paragraphs": [
+          "Si trabajas por tu cuenta entre El Espinar y otras localidades que puedas atender, tu web puede responder a las primeras dudas: qué trabajos haces, dónde te desplazas y cómo se pide una valoración. No hace falta anunciar toda la Sierra de Madrid si tu cobertura real es más concreta.",
+          "Preparamos las descripciones y condiciones acordadas para que puedas actualizarlas desde ChatGPT. Si cambias una tarifa de visita o quieres explicar mejor un servicio, revisas el texto antes de confirmar. Los nuevos trabajos, funciones o páginas que requieran otra estructura los valoramos contigo."
+        ],
+        "items": []
+      },
       {
         "heading": "Pide datos que cambien de verdad el presupuesto",
         "paragraphs": [
@@ -74,16 +82,28 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "En la descripción de las visitas, aclara que los desplazamientos fuera de la zona indicada se presupuestan antes de confirmar.",
+      "guide": "textos-servicios"
     }
   },
   {
     "id": "la-granja",
     "city": "La Granja",
-    "angle": "Presenta tus actividades o servicios por cita con la información que necesita quien pregunta",
-    "audience": "Negocios con actividades, sesiones o servicios por cita que quieren explicar su propuesta antes de recibir una consulta.",
-    "description": "Web para actividades en La Granja por 99,99 €, IVA incluido. Explica participación, requisitos y consulta de fechas con ejemplos y fuentes locales.",
+    "angle": "Actividades y sesiones que se entienden antes de reservar",
+    "audience": "Para talleres, estudios y servicios por cita que necesitan explicar su propuesta y mantener sus condiciones al día.",
+    "description": "Web en La Granja por 99,99 €, IVA incluido. Actividades y sesiones que se entienden antes de reservar. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Una persona puede estar interesada en tu actividad y no saber si encaja con ella, cuánto tiempo debe reservarse o qué necesita llevar. Si tienes un negocio en La Granja, preparamos tu web para que esas dudas tengan respuesta en una ficha clara. Tú aportas las condiciones reales del servicio y nosotros las organizamos para que consultar una fecha resulte sencillo.",
     "sections": [
+      {
+        "heading": "Tu actividad, con duración y condiciones claras",
+        "paragraphs": [
+          "Si estás poniendo en marcha un taller o un servicio por cita en La Granja, una web propia permite explicar qué hará la persona, cuánto dura y qué debe preparar. Ese detalle ayuda a recibir preguntas más concretas sin tener que repetir la presentación completa cada vez.",
+          "Creamos la web a tu estilo y dejamos preparados los contenidos que cambian: descripción, precio, fotos o avisos acordados. Los actualizas desde ChatGPT y confirmas la publicación. La consulta de fechas puede hacerse por tu canal habitual; un calendario de reservas automático sería una función aparte."
+        ],
+        "items": []
+      },
       {
         "heading": "Explica el tiempo y la preparación necesaria",
         "paragraphs": [
@@ -153,16 +173,28 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "En la descripción del taller de iniciación, cambia la duración a 90 minutos y aclara que el material está incluido.",
+      "guide": "textos-servicios"
     }
   },
   {
     "id": "ayllon",
     "city": "Ayllón",
-    "angle": "Empieza con una web que responda a las preguntas esenciales de tu negocio",
-    "audience": "Dueños de pequeños negocios que preparan su primera web y necesitan decidir qué información publicar primero.",
-    "description": "Tu primera web en Ayllón por 99,99 €, IVA incluido. Elige qué mostrar según atiendas en tienda, realices trabajos o recibas huéspedes.",
+    "angle": "Tu primera web, con lo esencial y sin cuota de edición",
+    "audience": "Para quien abre su pequeño negocio en Ayllón o quiere dar el paso desde sus redes a una web propia.",
+    "description": "Web en Ayllón por 99,99 €, IVA incluido. Tu primera web, con lo esencial y sin cuota de edición. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Preparar tu primera web puede parecer una lista interminable de textos, fotografías y decisiones. Si tienes un pequeño negocio en Ayllón, empezamos por lo que permite entenderlo: qué ofreces, a quién atiendes y cómo contactar contigo. Creamos la web con esa información ordenada para que puedas presentar tu negocio sin tener que convertirte en diseñador.",
     "sections": [
+      {
+        "heading": "No necesitas tenerlo todo decidido para empezar a hablar",
+        "paragraphs": [
+          "Una lista de productos o servicios, algunas fotos y tus datos reales son un buen punto de partida. Si acabas de abrir en Ayllón, trabajamos contigo los textos para que se entienda qué vendes y cómo contactar. Lo que todavía no esté confirmado no se publica como una promesa.",
+          "La creación cuesta 99,99 €, IVA incluido, con dominio aparte. Acordamos las páginas y los contenidos que dejarás preparados para cambiar desde ChatGPT. Puedes empezar por el recorrido principal de tu negocio y consultar más adelante una ampliación, sin contratar desde el primer día funciones que no vas a utilizar."
+        ],
+        "items": []
+      },
       {
         "heading": "Deja las ampliaciones para una necesidad concreta",
         "paragraphs": [
@@ -226,16 +258,28 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "Prepara una nueva descripción para mi servicio principal con estos datos. Quiero revisarla antes de publicarla.",
+      "guide": "web-para-empezar"
     }
   },
   {
     "id": "pedraza",
     "city": "Pedraza",
-    "angle": "Convierte tus fotografías en una presentación útil de lo que ofreces",
-    "audience": "Negocios con productos, espacios o trabajos visuales que necesitan explicar qué está viendo el visitante y cómo consultarlo.",
-    "description": "Web escaparate en Pedraza por 99,99 €, IVA incluido. Prepara fotos de tu negocio con contexto, condiciones y una ficha para organizar tu galería.",
+    "angle": "Fotos que enseñan tu negocio y que puedes renovar",
+    "audience": "Para tiendas, restaurantes y negocios visuales de Pedraza que quieren mostrar su oferta real con imágenes actualizadas.",
+    "description": "Web en Pedraza por 99,99 €, IVA incluido. Fotos que enseñan tu negocio y que puedes renovar. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Una foto puede despertar interés, pero no siempre explica qué se puede pedir o contratar. Si tu negocio en Pedraza se apoya en productos, espacios o trabajos visuales, creamos una web que acompañe las imágenes con información útil. La persona que la visite podrá entender qué muestra cada fotografía, qué condiciones debe conocer y cómo consultarte por algo concreto.",
     "sections": [
+      {
+        "heading": "Renueva el escaparate sin cambiar toda la web",
+        "paragraphs": [
+          "Una pieza nueva, un plato de temporada o una mejora en el local merecen una foto que los explique. Si tu pequeño negocio en Pedraza se apoya en lo visual, dejamos preparada una selección de imágenes con sus textos para que el visitante sepa qué está viendo.",
+          "Con la conexión comprobada, puedes adjuntar una foto en ChatGPT e indicar la imagen editable que quieres sustituir. Revisas el resultado antes de confirmar. Cambiar una foto es contenido; cambiar toda la distribución de la galería es un trabajo de diseño que te presupuestamos aparte."
+        ],
+        "items": []
+      },
       {
         "heading": "Añade pies de foto que permitan decidir",
         "paragraphs": [
@@ -304,16 +348,28 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "Sustituye la foto preparada de la galería del comedor por esta imagen y conserva el resto.",
+      "guide": "cambiar-fotos"
     }
   },
   {
     "id": "soria",
     "city": "Soria",
-    "angle": "Explica el alcance de tu servicio profesional antes de recibir el encargo",
-    "audience": "Autónomos y pequeños despachos que necesitan aclarar qué problema atienden, qué entregan y qué deben conocer antes de preparar una propuesta.",
-    "description": "Web para profesionales en Soria por 99,99 €, IVA incluido. Explica especialidad, idiomas y alcance; consulta un ejemplo local y prepara tu propuesta.",
+    "angle": "Servicios profesionales que tu cliente entiende",
+    "audience": "Para profesionales y pequeños negocios de Soria que quieren presentar su especialidad, su alcance y una forma sencilla de consultar.",
+    "description": "Web en Soria por 99,99 €, IVA incluido. Servicios profesionales que tu cliente entiende. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Cuando vendes un servicio profesional, el cliente necesita entender algo más que tu especialidad. Quiere saber si puedes ayudarle, qué recibirá y cómo empezar. Si trabajas en Soria, preparamos una web que presente el alcance de tus servicios y resuelva dudas antes del primer contacto. Esa claridad ayuda a que las consultas lleguen con un objetivo mejor definido.",
     "sections": [
+      {
+        "heading": "Tu experiencia explicada sin un catálogo de palabras técnicas",
+        "paragraphs": [
+          "Si has empezado a trabajar por tu cuenta o llevas unos años creciendo en Soria, tu web puede explicar qué problema resuelves y qué recibe tu cliente. En lugar de una lista de especialidades sin contexto, ordenamos la información por los servicios que realmente prestas.",
+          "Dejamos preparados textos, tarifas cuando proceda y otras condiciones que puedas mantener desde ChatGPT. Antes de publicar revisas la propuesta para que no añada prestaciones o resultados que no has ofrecido. Si el encargo siempre depende del caso, la web puede facilitar una consulta en vez de mostrar un precio cerrado."
+        ],
+        "items": []
+      },
       {
         "heading": "Pide lo necesario para valorar el encargo",
         "paragraphs": [
@@ -382,6 +438,11 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "En el servicio de asesoramiento, explica qué documentación debe aportar el cliente antes de solicitar presupuesto.",
+      "guide": "textos-servicios"
     }
   }
 ]
+

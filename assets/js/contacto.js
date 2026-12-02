@@ -1,10 +1,11 @@
 'use strict';
-(function initialiseContact({choices, email, price, months}) {
+(function initialiseContact({choices, guides, email, price, months}) {
   const selectedId = new URLSearchParams(window.location.search).get('pagina');
-  const selected = Object.hasOwn(choices, selectedId) ? choices[selectedId] : null;
+  const guideId = new URLSearchParams(window.location.search).get('guia');
+  const selected = Object.hasOwn(choices, selectedId) ? choices[selectedId] : (Object.hasOwn(guides, guideId) ? guides[guideId] : null);
   const form = document.getElementById('contact-form');
   if (selected) {
-    document.getElementById('city').value = selected.city;
+    if (selected.city) document.getElementById('city').value = selected.city;
     document.getElementById('proposal-source').textContent = selected.label;
     document.getElementById('proposal-source').hidden = false;
   }
@@ -28,4 +29,4 @@
     result.replaceChildren(document.createTextNode('Consulta preparada. Todavía no se ha enviado. '), link);
     result.hidden = false;
   });
-})({"choices":{"riaza":{"city":"Riaza","label":"Riaza · Una web que responde antes de la primera consulta"},"segovia":{"city":"Segovia","label":"Segovia · Ordena tus servicios para que cada persona encuentre el suyo"},"aranda-de-duero":{"city":"Aranda de Duero","label":"Aranda de Duero · Carta, menús y consultas para grupos sin confusiones"},"sepulveda":{"city":"Sepúlveda","label":"Sepúlveda · Ayuda a preparar la visita a tu negocio"},"cuellar":{"city":"Cuéllar","label":"Cuéllar · Convierte tus publicaciones en una presentación estable del negocio"},"el-espinar":{"city":"El Espinar","label":"El Espinar · Una web que aclare dónde trabajas y qué necesitas para preparar un presupuesto"},"la-granja":{"city":"La Granja","label":"La Granja · Presenta tus actividades o servicios por cita con la información que necesita quien pregunta"},"ayllon":{"city":"Ayllón","label":"Ayllón · Empieza con una web que responda a las preguntas esenciales de tu negocio"},"pedraza":{"city":"Pedraza","label":"Pedraza · Convierte tus fotografías en una presentación útil de lo que ofreces"},"soria":{"city":"Soria","label":"Soria · Explica el alcance de tu servicio profesional antes de recibir el encargo"}},"email":"dasmesantoto@gmail.com","price":"99.99","months":3});
+})({"choices":{"riaza":{"city":"Riaza","label":"Riaza · Tu alojamiento al día: fotos, condiciones y tarifas"},"segovia":{"city":"Segovia","label":"Segovia · Tu comercio o servicio, con precios bajo tu control"},"aranda-de-duero":{"city":"Aranda de Duero","label":"Aranda de Duero · Una carta actualizada desde el móvil"},"sepulveda":{"city":"Sepúlveda","label":"Sepúlveda · Horarios y acceso claros antes de que te visiten"},"cuellar":{"city":"Cuéllar","label":"Cuéllar · De tus redes a un catálogo que puedas mantener"},"el-espinar":{"city":"El Espinar","label":"El Espinar · Tus servicios y tu zona de trabajo, bien explicados"},"la-granja":{"city":"La Granja","label":"La Granja · Actividades y sesiones que se entienden antes de reservar"},"ayllon":{"city":"Ayllón","label":"Ayllón · Tu primera web, con lo esencial y sin cuota de edición"},"pedraza":{"city":"Pedraza","label":"Pedraza · Fotos que enseñan tu negocio y que puedes renovar"},"soria":{"city":"Soria","label":"Soria · Servicios profesionales que tu cliente entiende"}},"guides":{"cambiar-precios":{"label":"Precios y tarifas"},"cambiar-fotos":{"label":"Fotografías"},"textos-servicios":{"label":"Textos que venden con claridad"},"horarios-contacto":{"label":"Información práctica"},"catalogo-productos":{"label":"Tu escaparate online"},"web-para-empezar":{"label":"Tu primer negocio"},"web-sin-cuotas":{"label":"Precio y propiedad"},"posicionamiento-local":{"label":"Que te encuentren"},"diseno-a-medida":{"label":"Tu estilo, bien preparado"},"conectar-chatgpt":{"label":"Tus primeros pasos"}},"email":"dasmesantoto@gmail.com","price":"99.99","months":3});

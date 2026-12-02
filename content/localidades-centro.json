@@ -2,11 +2,19 @@
   {
     "id": "riaza",
     "city": "Riaza",
-    "angle": "Una web que responde antes de la primera consulta",
-    "audience": "Pequeños alojamientos y negocios que reciben preguntas sobre sus servicios y condiciones",
-    "description": "Creamos tu web de alojamiento en Riaza por 99,99 €, IVA incluido. Prepara ubicación, modalidad y condiciones con una ficha práctica y fuentes locales.",
+    "angle": "Tu alojamiento al día: fotos, condiciones y tarifas",
+    "audience": "Para quien empieza o gestiona un alojamiento pequeño y quiere explicar bien su estancia sin una cuota mensual de edición.",
+    "description": "Web en Riaza por 99,99 €, IVA incluido. Tu alojamiento al día: fotos, condiciones y tarifas. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Si tienes un alojamiento o un pequeño negocio en Riaza, tu futura web puede empezar por una tarea concreta: explicar bien qué ofreces. Una persona que todavía no te conoce necesita decidir si tu propuesta encaja antes de llamar. Preparar esa información también te ayuda a detectar qué preguntas respondes una y otra vez.",
     "sections": [
+      {
+        "heading": "Cambia la información de la estancia sin rehacer tu web",
+        "paragraphs": [
+          "Si has abierto un alojamiento en Riaza o acabas de hacerte cargo de uno, puedes empezar con una web que enseñe sus espacios y aclare cómo se consulta una estancia. No necesitas un gran catálogo: importa que la persona comprenda la capacidad, la ubicación exacta y lo que está incluido.",
+          "Dejamos preparadas las fotografías, descripciones y tarifas que acuerdes con nosotros. Puedes actualizar esos contenidos desde ChatGPT cuando cambie la temporada. La web de presentación no confirma reservas ni sincroniza disponibilidad por sí sola; la consulta sigue el canal que tú elijas."
+        ],
+        "items": []
+      },
       {
         "heading": "Prepara un contacto que tenga contexto",
         "paragraphs": [
@@ -75,16 +83,28 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "En la descripción de la habitación doble, indica que el desayuno se consulta aparte. No cambies la tarifa.",
+      "guide": "cambiar-fotos"
     }
   },
   {
     "id": "segovia",
     "city": "Segovia",
-    "angle": "Ordena tus servicios para que cada persona encuentre el suyo",
-    "audience": "Autónomos, comercios y pequeñas empresas con varias líneas de servicio",
-    "description": "Web para comercios y servicios en Segovia por 99,99 €, IVA incluido. Ordena productos, atención y consultas con una ficha para preparar tu negocio.",
+    "angle": "Tu comercio o servicio, con precios bajo tu control",
+    "audience": "Para pequeños negocios de Segovia que están empezando o quieren reunir servicios, tarifas y contacto en una web propia.",
+    "description": "Web en Segovia por 99,99 €, IVA incluido. Tu comercio o servicio, con precios bajo tu control. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Si tu negocio en Segovia ofrece varias cosas, elegir qué mostrar primero puede ser más difícil que redactar una presentación. Una web útil permite reconocer rápidamente el servicio que interesa, entender sus límites y saber qué hacer después. El objetivo es que tus visitantes no tengan que conocer tu organización interna para orientarse.",
     "sections": [
+      {
+        "heading": "De abrir tu negocio a mantener una oferta clara",
+        "paragraphs": [
+          "Un estudio de uñas, una barbería o una tienda de barrio necesitan que sus clientes encuentren la información del día a día. Si todavía haces casi todo tú, actualizar un precio no debería convertirse en otro encargo que retrase tu semana.",
+          "Creamos una web a tu gusto y preparamos tus tarifas, textos y fotografías para editarlos desde ChatGPT. Puedes mantener tu selección de servicios al día y enviar una dirección con toda la información, tanto a quien ya te conoce como a quien acaba de preguntar."
+        ],
+        "items": []
+      },
       {
         "heading": "Explica cada servicio con el mismo nivel de claridad",
         "paragraphs": [
@@ -155,16 +175,28 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "Cambia el precio de «Corte y peinado» a 22 € y conserva el resto de la ficha.",
+      "guide": "cambiar-precios"
     }
   },
   {
     "id": "aranda-de-duero",
     "city": "Aranda de Duero",
-    "angle": "Carta, menús y consultas para grupos sin confusiones",
-    "audience": "Restaurantes y negocios de alimentación que quieren presentar su oferta con claridad",
-    "description": "Web para restaurantes en Aranda de Duero por 99,99 €, IVA incluido. Distingue carta, grupos y actividades; prepara tu propuesta con una ficha práctica.",
+    "angle": "Una carta actualizada desde el móvil",
+    "audience": "Para bares, cafeterías y restaurantes pequeños que quieren enseñar su carta y recibir consultas con información actual.",
+    "description": "Web en Aranda de Duero por 99,99 €, IVA incluido. Una carta actualizada desde el móvil. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Si tienes un restaurante en Aranda de Duero, la persona que consulta tu web puede estar resolviendo decisiones muy distintas: dónde comer hoy, qué opciones hay o cómo preguntar por una reunión de grupo. Organizar esas situaciones ayuda a presentar tu propuesta sin convertir la portada en una acumulación de platos y anuncios.",
     "sections": [
+      {
+        "heading": "El menú cambia; la web puede acompañarlo",
+        "paragraphs": [
+          "Si estás sacando adelante un bar o un restaurante en Aranda de Duero, actualizar la carta es una tarea práctica. Te ayudamos a presentar los platos, las condiciones de cada menú y el contacto para que una persona decida si encaja con su comida o su reunión.",
+          "Podrás modificar los precios y textos preparados desde ChatGPT, además de sustituir las fotos acordadas. Revisas el cambio antes de publicarlo. Los horarios de servicio, la disponibilidad de platos y la atención a grupos deben responder a lo que realmente puedes ofrecer; no se confirman mesas automáticamente."
+        ],
+        "items": []
+      },
       {
         "heading": "Distingue qué se puede pedir y cuándo",
         "paragraphs": [
@@ -236,16 +268,28 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "En el texto de «Menú del día», aclara que está disponible de lunes a viernes al mediodía. Mantén su precio.",
+      "guide": "cambiar-precios"
     }
   },
   {
     "id": "sepulveda",
     "city": "Sepúlveda",
-    "angle": "Ayuda a preparar la visita a tu negocio",
-    "audience": "Pequeños establecimientos y servicios que reciben a personas que todavía no los conocen",
-    "description": "Web para negocios en Sepúlveda por 99,99 €, IVA incluido. Prepara la visita con dirección, entrada y referencias municipales de aparcamiento.",
+    "angle": "Horarios y acceso claros antes de que te visiten",
+    "audience": "Para tiendas, pequeños locales y servicios de Sepúlveda que atienden a vecinos y a personas que llegan por primera vez.",
+    "description": "Web en Sepúlveda por 99,99 €, IVA incluido. Horarios y acceso claros antes de que te visiten. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Si recibes clientes en tu negocio de Sepúlveda, tu web puede acompañar una decisión que empieza antes de llegar. Saber qué ofreces, cuándo atiendes y cómo localizar la entrada evita que una persona tenga que buscar esos datos en mensajes antiguos. Esa claridad resulta útil tanto para quien vive cerca como para quien te visita por primera vez.",
     "sections": [
+      {
+        "heading": "Que el horario de tu web sea el horario de tu puerta",
+        "paragraphs": [
+          "Quien prepara una visita necesita saber cuándo atiendes y cómo encontrarte. Si llevas poco tiempo con tu negocio en Sepúlveda, una web sencilla puede reunir esa información y una presentación útil de lo que ofreces, sin exigir que el visitante revise mensajes antiguos.",
+          "Dejamos preparados horarios, avisos y datos de atención para que puedas corregirlos desde ChatGPT. Un cierre puntual o una temporada con otro horario se revisa antes de publicarse. Si el aviso deja de ser válido, pides retirarlo; no damos por hecho que desaparecerá solo."
+        ],
+        "items": []
+      },
       {
         "heading": "Responde las preguntas en el orden de una visita",
         "paragraphs": [
@@ -314,16 +358,28 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "Actualiza el horario del sábado a 10:00–14:00 en el apartado preparado de mi web.",
+      "guide": "horarios-contacto"
     }
   },
   {
     "id": "cuellar",
     "city": "Cuéllar",
-    "angle": "Convierte tus publicaciones en una presentación estable del negocio",
-    "audience": "Comercios y profesionales que hoy explican su oferta mediante redes sociales y mensajes",
-    "description": "Web para tu negocio en Cuéllar por 99,99 €, IVA incluido. Revisa datos del directorio y redes, elige contenido vigente y descarga tu ficha de preparación.",
+    "angle": "De tus redes a un catálogo que puedas mantener",
+    "audience": "Para comercios y negocios de Cuéllar que ya enseñan productos en redes y quieren un lugar estable para presentarlos.",
+    "description": "Web en Cuéllar por 99,99 €, IVA incluido. De tus redes a un catálogo que puedas mantener. Contenidos preparados para editar desde ChatGPT. Dominio aparte.",
     "intro": "Si ya publicas en redes y atiendes mensajes para tu negocio en Cuéllar, probablemente tienes parte del contenido de una web. El trabajo consiste en seleccionar lo que sigue siendo útil y darle un orden estable. Así, quien llega por primera vez puede entender tu oferta sin recorrer publicaciones de fechas y temas diferentes.",
     "sections": [
+      {
+        "heading": "Tu escaparate no tiene que perderse entre publicaciones",
+        "paragraphs": [
+          "Si ya llevas las redes de tu negocio en Cuéllar, tienes una parte del trabajo hecha: conoces las fotos y preguntas que interesan. Creamos una web que ordene esa información y prepare las fichas que más te conviene mantener al día.",
+          "Puedes actualizar las descripciones, precios y fotos autorizadas desde ChatGPT. El catálogo presenta tu oferta y facilita consultas; no incluye cobro online ni control automático de existencias. Así empiezas con un escaparate que puedes explicar y mantener sin contratar funciones que todavía no necesitas."
+        ],
+        "items": []
+      },
       {
         "heading": "Transforma publicaciones sueltas en respuestas completas",
         "paragraphs": [
@@ -392,6 +448,11 @@
       "checkedAt": "2026-10-18",
       "status": "documented_pending_business_validation",
       "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+    },
+    "clientExample": {
+      "prompt": "En la ficha «Lote de regalo», cambia la descripción por la composición que te indico y mantén la foto.",
+      "guide": "catalogo-productos"
     }
   }
 ]
+

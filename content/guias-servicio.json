@@ -1,0 +1,644 @@
+[
+  {
+    "id": "cambiar-precios",
+    "tag": "Precios y tarifas",
+    "title": "Cambia los precios de tu web desde ChatGPT | Pymes Control",
+    "h1": "Sube un precio. Actualiza tu web. Sigue con tu negocio.",
+    "description": "Cambia las tarifas preparadas de tu web desde ChatGPT, revisa el resultado y confirma. Web a medida por 99,99 €, sin cuota mensual de Pymes Control.",
+    "intro": "Has actualizado tu tarifa y el precio antiguo sigue en internet. No debería hacer falta encargar una web nueva para corregirlo. Preparamos tus precios para que puedas cambiarlos desde una conversación con ChatGPT y comprobar qué verá tu próximo cliente.",
+    "sections": [
+      {
+        "heading": "Una carta, una tarifa o un servicio con precio claro",
+        "paragraphs": [
+          "Si tienes una barbería, un centro de estética, una cafetería o un pequeño estudio, sabes que una diferencia de dos euros también importa. Una tarifa desactualizada puede provocar una conversación incómoda cuando alguien llega al local. Tu web debe explicar el mismo precio que tú ofreces.",
+          "Al crearla, acordamos qué tarifas aparecerán y cómo se leerán: por sesión, por unidad, por persona o con las condiciones que correspondan. También dejamos preparados los precios que podrás editar. Así no tienes que recordar dónde se escribió cada importe ni entrar en un panel de programación."
+        ]
+      },
+      {
+        "heading": "Pídelo como se lo dirías a una persona",
+        "paragraphs": [
+          "Abres ChatGPT con Pymes Control plugin conectado e indicas el servicio y el nuevo importe. Cuanto más concreto sea el mensaje, más fácil será revisar el cambio. Si tienes varios servicios parecidos, utiliza el nombre que aparece en tu web."
+        ],
+        "example": {
+          "prompt": "En mi web, cambia el precio de «Corte de pelo» de 14 € a 16 €. Mantén igual la descripción.",
+          "result": "La vista previa te muestra el precio anterior y el propuesto para ese servicio.",
+          "review": "Comprueba el nombre, el importe y si el precio es por servicio. Confirma la publicación cuando esté correcto."
+        }
+      },
+      {
+        "heading": "Las ofertas necesitan condiciones, además de números",
+        "paragraphs": [
+          "Un descuento puede necesitar una fecha, un horario o una descripción. Si esos textos están preparados para editarse, puedes pedir también que se actualicen. La confirmación te permite detectar una fecha equivocada o una condición que falte antes de publicar.",
+          "No damos por hecho que una promoción se retirará sola al terminar. Si no has contratado una función específica para ello, tendrás que pedir que vuelva el precio habitual. Lo mismo ocurre con una tarifa que aparece en una fotografía: cambiar el texto de la web no cambia lo que está impreso dentro de la imagen."
+        ]
+      },
+      {
+        "heading": "El control no acaba al pulsar publicar",
+        "paragraphs": [
+          "Después de confirmar, abre tu web y revisa cómo queda la tarifa desde el móvil. La publicación puede tardar un poco en reflejarse. Si ves un error, puedes preparar otra corrección y volver a confirmarla.",
+          "Por estos cambios de contenido no te cobramos una cuota mensual ni una tarifa por cada edición que haces tú. Si lo que necesitas es crear un sistema nuevo de descuentos, cobrar pedidos o reorganizar toda la carta, hablamos contigo para definir ese trabajo aparte."
+        ]
+      },
+      {
+        "heading": "Qué necesitamos para dejar tus precios listos",
+        "paragraphs": [
+          "Envíanos tu lista de servicios o productos, los importes correctos y las condiciones que deben acompañarlos. Una lista sencilla sirve; no hace falta que prepares un documento de diseño. Acordamos qué datos serán editables y comprobamos contigo un cambio real antes de dar por terminado el acceso.",
+          "La creación de la web cuesta 99,99 €, IVA incluido. El dominio se paga aparte. Es una propuesta pensada para presentar tu negocio y recibir consultas, con el contenido cotidiano bajo tu control."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿También cambia el precio en Google, Instagram o mi programa de caja?",
+        "answer": "No. El cambio se aplica a los contenidos preparados de tu web. Las tarifas de otros servicios se actualizan por sus propios medios."
+      },
+      {
+        "question": "¿Y si un precio aparece en varios sitios de la web?",
+        "answer": "Lo revisamos al crearla para decidir cómo mantenerlo coherente. En cada solicitud comprueba qué páginas o campos incluye la vista previa."
+      }
+    ],
+    "related": [
+      "catalogo-productos",
+      "web-sin-cuotas"
+    ]
+  },
+  {
+    "id": "cambiar-fotos",
+    "tag": "Fotografías",
+    "title": "Cambia las fotos de tu web desde ChatGPT | Pymes Control",
+    "h1": "Que tu web enseñe lo que vendes hoy.",
+    "description": "Renueva las fotografías preparadas de tu negocio desde ChatGPT. Te ayudamos con la conexión y una primera prueba usando tu móvil.",
+    "intro": "Una foto nueva de tu escaparate, un plato de temporada o un trabajo que acabas de terminar. Tu negocio ya tiene cosas que enseñar: dejamos preparada la web para que puedas sustituir sus imágenes sin aprender a diseñar.",
+    "sections": [
+      {
+        "heading": "Fotografías de tu negocio, con una función",
+        "paragraphs": [
+          "Una imagen de portada explica dónde está entrando el visitante. Una foto de producto ayuda a distinguir una variedad. Una imagen de tu trabajo permite valorar el acabado. Antes de construir la web, elegimos contigo qué papel tendrá cada fotografía y cuáles querrás renovar.",
+          "No necesitas llenar todas las páginas de imágenes. Es más útil mostrar unas pocas fotos claras, actuales y propias. Puedes hacerlas con tu móvil: busca luz, evita el fondo desordenado y deja espacio alrededor del objeto para que podamos adaptarlo al hueco de la web."
+        ]
+      },
+      {
+        "heading": "Adjunta la foto y señala dónde quieres ponerla",
+        "paragraphs": [
+          "Con tu cuenta conectada a Pymes Control plugin, adjuntas la imagen en ChatGPT e indicas qué fotografía debe sustituir. Por ejemplo, la portada, la imagen de un producto o una foto de una galería preparada. Te acompañamos en una primera prueba con el dispositivo y la conexión que vayas a utilizar."
+        ],
+        "example": {
+          "prompt": "Sustituye la foto de portada de mi web por esta imagen. Conserva el título y el resto de la página.",
+          "result": "Se prepara el cambio para la imagen indicada, sin publicar todavía.",
+          "review": "Comprueba que has elegido el lugar correcto y que el encuadre representa bien tu negocio. Después confirma."
+        }
+      },
+      {
+        "heading": "Una imagen bonita también tiene que entenderse",
+        "paragraphs": [
+          "Piensa en cómo la verá alguien desde una pantalla pequeña. Un cartel con texto diminuto puede ser difícil de leer. Para precios, horarios o condiciones, conviene utilizar los textos editables de la web y dejar la foto para mostrar el producto o el espacio.",
+          "Si aparece una persona, un trabajo en casa de un cliente o una marca ajena, utiliza material que tengas permiso para publicar. Una imagen de referencia sirve para conversar sobre el estilo, pero no debe hacerse pasar por una fotografía real de tu local o de un producto que no vendes."
+        ]
+      },
+      {
+        "heading": "Cambiar una foto y cambiar la galería son trabajos distintos",
+        "paragraphs": [
+          "Podrás sustituir las imágenes que hayamos dejado preparadas. Si quieres que una foto pase a ocupar toda la pantalla, añadir un carrusel nuevo o rehacer la distribución, eso cambia el diseño. Nos lo cuentas y acordamos un presupuesto antes de realizarlo.",
+          "También conviene revisar el formato. Las fotos habituales en JPG, PNG o WebP son adecuadas para esta conexión. Si el móvil entrega un formato incompatible o una imagen demasiado grande, te indicaremos cómo preparar una copia. No necesitas contratar un banco de imágenes para usar tus propias fotografías."
+        ]
+      },
+      {
+        "heading": "De la foto en el móvil a la foto publicada",
+        "paragraphs": [
+          "Durante la entrega identificamos las imágenes editables y comprobamos una sustitución contigo. Después repetirás el recorrido: elegir, pedir, revisar y confirmar. Tras publicar, abre la web para comprobar el resultado, porque la actualización puede tardar unos instantes.",
+          "La creación cuesta 99,99 €, IVA incluido, con dominio aparte. Las sustituciones que realizas tú en los espacios preparados no llevan una cuota mensual de Pymes Control. Puedes consultar la ayuda si el cambio que buscas necesita una distribución diferente."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Puedo cambiar todas las imágenes de cualquier web que ya tenga?",
+        "answer": "Primero hay que comprobar y preparar esa web. El acceso funciona sobre las imágenes autorizadas de una web compatible, no sobre cualquier página de internet."
+      },
+      {
+        "question": "¿Tengo que enviarte cada foto por correo?",
+        "answer": "Una vez conectada y comprobada la función, puedes adjuntarla en ChatGPT. Si tu dispositivo o conexión no permite hacerlo, revisamos contigo la alternativa disponible."
+      }
+    ],
+    "related": [
+      "diseno-a-medida",
+      "catalogo-productos"
+    ]
+  },
+  {
+    "id": "textos-servicios",
+    "tag": "Textos que venden con claridad",
+    "title": "Actualiza los textos y servicios de tu web | Pymes Control",
+    "h1": "Explica lo que haces con tus propias palabras.",
+    "description": "Una web con textos claros para tu negocio y contenidos que puedes actualizar desde ChatGPT. Creación por 99,99 €, IVA incluido.",
+    "intro": "Tu manera de trabajar evoluciona. Quizá ahora atiendes por cita, has cambiado la duración de una sesión o quieres explicar mejor un servicio. Preparamos los textos de tu web para que puedas mantener esa información al día con ayuda de ChatGPT.",
+    "sections": [
+      {
+        "heading": "No tienes que llegar con todos los textos escritos",
+        "paragraphs": [
+          "Empezamos hablando contigo: qué haces, a quién ayudas, qué te preguntan y por qué alguien debería elegir tu negocio. Con esa información redactamos una propuesta sencilla. Tú revisas que sea cierta y que suene a tu forma de trabajar antes de publicarla.",
+          "Si acabas de abrir, no hace falta inventar una gran trayectoria. Puedes explicar cómo atiendes, qué incluye tu servicio y qué recibirá la persona. Esa claridad vale más que llenar la página de frases que podrían pertenecer a cualquier negocio."
+        ]
+      },
+      {
+        "heading": "Un mensaje concreto prepara un cambio concreto",
+        "paragraphs": [
+          "Cuando un texto deje de representar tu oferta, abre ChatGPT con Pymes Control plugin conectado. Indica dónde está y qué quieres explicar ahora. Puedes pedir una propuesta de redacción y revisarla antes de confirmar que se publique."
+        ],
+        "example": {
+          "prompt": "En la descripción de «Limpieza facial», aclara que la sesión dura 50 minutos y se atiende con cita previa. Mantén el precio.",
+          "result": "Verás el texto propuesto para la descripción preparada de ese servicio.",
+          "review": "Revisa que la duración sea correcta y que no se hayan añadido prestaciones que no ofreces."
+        }
+      },
+      {
+        "heading": "Qué conviene contar en cada servicio",
+        "paragraphs": [
+          "Alguien que no te conoce necesita entender para quién es, qué incluye, qué no incluye si puede generar confusión, cuánto cuesta o cómo pedir presupuesto, y cuál es el siguiente paso. No todos los servicios necesitan una página enorme; cada texto debe ayudar a decidir.",
+          "También puedes ajustar los títulos, las descripciones y otros apartados que acordemos dejar editables. Si quieres añadir un servicio completamente nuevo con otra página, primero revisamos su estructura. Cambiar una descripción existente no equivale a crear automáticamente una nueva sección."
+        ]
+      },
+      {
+        "heading": "Tus palabras, con una revisión antes de salir",
+        "paragraphs": [
+          "ChatGPT puede ayudarte a expresar una idea, pero tú conoces el negocio. Comprueba nombres, condiciones y datos. Un texto sugerido no debe convertirse en una promesa que no puedas cumplir. La vista previa sirve para decidir con calma qué versión verá tu cliente.",
+          "Después de confirmar, revisa la página publicada. Si también has compartido la información en redes, una carta impresa o un directorio, recuerda actualizar esos lugares por separado. Esta conexión actúa sobre tu web autorizada."
+        ]
+      },
+      {
+        "heading": "Que la web siga siendo útil cuando crezcas",
+        "paragraphs": [
+          "Una web propia reúne la información que se pierde entre mensajes y publicaciones. Puedes compartirla con quien te pregunta por primera vez y dejar que entienda lo esencial antes de llamar. Si con el tiempo tu negocio cambia de rumbo, hablamos de las páginas o del diseño que necesites ampliar.",
+          "Crear la web cuesta 99,99 €, IVA incluido; el dominio va aparte. Los cambios que haces tú en los textos preparados no tienen una cuota mensual de Pymes Control. Durante la entrega comprobamos que sabes acceder, revisar y confirmar un cambio."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿ChatGPT redacta y publica sin que yo lo vea?",
+        "answer": "La publicación del cambio preparado requiere tu confirmación. Revisa primero el texto y sus condiciones."
+      },
+      {
+        "question": "¿Puedo cambiar el nombre de una sección?",
+        "answer": "Sí, si ese título está preparado como contenido editable. Si altera la organización o la navegación de la web, lo revisamos como un cambio de estructura."
+      }
+    ],
+    "related": [
+      "conectar-chatgpt",
+      "posicionamiento-local"
+    ]
+  },
+  {
+    "id": "horarios-contacto",
+    "tag": "Información práctica",
+    "title": "Cambia horarios y datos de contacto de tu web | Pymes Control",
+    "h1": "Evita que alguien llegue cuando ya has cerrado.",
+    "description": "Prepara horarios, avisos y datos de contacto para actualizarlos desde ChatGPT. Una web clara para recibir visitas y consultas.",
+    "intro": "Un horario de verano, unos días de vacaciones o un teléfono nuevo. Son cambios pequeños para ti y decisivos para quien quiere visitarte. Dejamos preparada esa información para que puedas mantenerla actualizada desde ChatGPT.",
+    "sections": [
+      {
+        "heading": "Lo que una persona necesita antes de salir de casa",
+        "paragraphs": [
+          "Si atiendes en un local, tu dirección exacta, el horario y la forma de contactar deberían encontrarse sin esfuerzo desde el móvil. Si trabajas por cita o te desplazas, conviene explicarlo antes de que alguien espere una atención que no ofreces.",
+          "Al crear la web distinguimos horario de apertura, atención telefónica y citas, cuando sean diferentes. También acordamos qué canales utilizas realmente. No tiene sentido publicar un botón de WhatsApp si luego no puedes atenderlo."
+        ]
+      },
+      {
+        "heading": "Prepara un aviso sin rehacer toda la página",
+        "paragraphs": [
+          "Puedes pedir cambios en el horario y en los avisos que hayamos dejado editables. Utiliza fechas completas y especifica si se trata de un cierre o de un cambio de atención. Así podrás revisar que el mensaje se entiende sin conocer la conversación previa."
+        ],
+        "example": {
+          "prompt": "En el aviso de mi web, pon: «Del 12 al 16 de agosto cerramos por vacaciones. Volvemos el lunes 17 con nuestro horario habitual».",
+          "result": "Se prepara el nuevo texto del aviso para que lo revises.",
+          "review": "Comprueba las fechas y el día de vuelta antes de confirmar. Pide retirar el aviso cuando deje de estar vigente."
+        }
+      },
+      {
+        "heading": "Una dirección útil es más que el nombre del pueblo",
+        "paragraphs": [
+          "Publica el lugar exacto donde atiendes y, si ayuda, una fotografía de la entrada. Si das servicio en varias localidades, indica cuáles puedes cubrir y cuándo debe consultarse el desplazamiento. No anunciamos atención en toda una provincia por el simple hecho de tener una web.",
+          "Para negocios en pueblos o barrios, explicar cómo encontrar la puerta puede ser más útil que añadir un párrafo genérico sobre la zona. La información de acceso debe ser real: no damos por hecho que haya aparcamiento disponible ni que una entrada sea accesible sin comprobarlo contigo."
+        ]
+      },
+      {
+        "heading": "Un teléfono nuevo puede afectar a varios botones",
+        "paragraphs": [
+          "Cuando cambies de número, señala si debe actualizarse el teléfono visible, el botón de llamada y el enlace de WhatsApp. Preparamos los datos acordados y compruebas el alcance en la vista previa. Después de publicar, prueba tú mismo los botones.",
+          "La edición de la web no cambia automáticamente tu ficha de Google, tus redes o los datos que hayas publicado en otras plataformas. Mantener el mismo horario y contacto en esos lugares ayuda a evitar dudas, pero cada servicio tiene su propio acceso."
+        ]
+      },
+      {
+        "heading": "La rutina puede ser muy sencilla",
+        "paragraphs": [
+          "Antes de empezar una temporada revisa tres cosas: cuándo atiendes, dónde lo haces y cómo deben contactar contigo. Pide las correcciones necesarias, confirma el cambio y abre la web. No hace falta esperar a una renovación completa de diseño.",
+          "La creación tiene un precio de 99,99 €, IVA incluido, con dominio aparte. Puedes actualizar por tu cuenta la información preparada sin una cuota mensual de Pymes Control. Si necesitas reservas automáticas o un calendario conectado, se valora como una función adicional."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Los avisos se eliminan automáticamente?",
+        "answer": "No se debe dar por hecho. En la propuesta básica pides el cambio y confirmas; acuerda una función específica si necesitas programación automática."
+      },
+      {
+        "question": "¿Puedo cambiar de local?",
+        "answer": "Podemos preparar los datos de ubicación para editarlos. Si el traslado requiere nuevas páginas, fotos, mapas o estructura, revisamos contigo todos los elementos afectados."
+      }
+    ],
+    "related": [
+      "textos-servicios",
+      "conectar-chatgpt"
+    ]
+  },
+  {
+    "id": "catalogo-productos",
+    "tag": "Tu escaparate online",
+    "title": "Muestra productos y actualiza tu catálogo web | Pymes Control",
+    "h1": "Enseña tus productos antes de que te pregunten por ellos.",
+    "description": "Un catálogo sencillo con fotos, precios y descripciones editables desde ChatGPT. Para tiendas y negocios que reciben consultas, sin tienda online obligatoria.",
+    "intro": "Una tienda de barrio, un obrador o un pequeño negocio online puede necesitar un escaparate antes que un sistema de compras completo. Creamos páginas que expliquen qué vendes y cómo consultarte, con las fichas acordadas preparadas para actualizarse.",
+    "sections": [
+      {
+        "heading": "Un catálogo que te ayude a atender",
+        "paragraphs": [
+          "Piensa en las preguntas que repites: qué tamaño tiene, cuánto cuesta, qué incluye o cómo se encarga. Una ficha clara reúne esas respuestas junto a una foto real. Puedes enviar el enlace por WhatsApp o desde tus redes sin redactarlo todo de nuevo.",
+          "Seleccionamos contigo qué productos conviene mostrar. No se trata de meter todo el almacén en la portada, sino de ordenar la oferta para que alguien encuentre lo que le interesa. Si tienes muchas referencias o cambios constantes de existencias, estudiamos si esta propuesta sencilla encaja contigo."
+        ]
+      },
+      {
+        "heading": "Actualizar una ficha que ya está preparada",
+        "paragraphs": [
+          "Cuando cambie un producto, puedes modificar sus textos, su precio o su imagen si los hemos dejado editables. Identifica la ficha por su nombre y pide el cambio que realmente necesitas. Si combinas varios datos, revisa cada uno antes de publicar."
+        ],
+        "example": {
+          "prompt": "En «Cesta de temporada», cambia el precio a 18 € y la descripción a «Selección semanal de fruta de temporada. Consulta la composición antes de encargar».",
+          "result": "La vista previa muestra los datos que se actualizarán en esa ficha.",
+          "review": "Confirma que el precio y las condiciones corresponden al producto que vas a servir. Las cantidades de este ejemplo son ilustrativas."
+        }
+      },
+      {
+        "heading": "Mostrar productos no obliga a cobrar en la web",
+        "paragraphs": [
+          "La propuesta básica presenta tu oferta y facilita el contacto. El cliente puede preguntarte por un producto o un encargo mediante el canal que hayas elegido. El pedido, el pago y la disponibilidad se confirman con el procedimiento de tu negocio.",
+          "Un carrito, los cobros online, las cuentas de compradores o la sincronización del almacén son funciones diferentes. No están incluidos en una web de presentación por 99,99 €. Si los necesitas, lo hablamos antes de aceptar el encargo para no prometerte una solución que se quede corta."
+        ]
+      },
+      {
+        "heading": "Qué pasa cuando añades nuevas referencias",
+        "paragraphs": [
+          "Podrás modificar las fichas y espacios preparados, pero no damos por hecho que escribir un producto nuevo cree cualquier página o distribución. Al definir la web acordamos cuántos productos mostrarás y cómo se ampliará el catálogo si creces.",
+          "Si vendes piezas únicas, distingue un artículo disponible de una muestra de trabajos anteriores. Para productos que cambian a diario, puede ser más útil mostrar categorías y pedir que se confirme la disponibilidad. Una web actualizada debe ayudar a elegir, sin prometer existencias que no has comprobado."
+        ]
+      },
+      {
+        "heading": "Qué puedes enviarnos para empezar",
+        "paragraphs": [
+          "Nombre de cada producto, una descripción breve, precio o forma de pedir presupuesto y una foto propia. Añade medidas, unidades o condiciones cuando sean necesarias para decidir. No hace falta que lo maquetes: nosotros organizamos la información y tú la revisas.",
+          "La web se crea a medida por 99,99 €, IVA incluido, con el dominio aparte y el alcance acordado antes de empezar. Editar tú los datos preparados no lleva una cuota mensual de Pymes Control. Una ampliación de diseño o funciones se consulta y presupuesta por separado."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Mi web llevará control automático de existencias?",
+        "answer": "No en esta propuesta básica. Solo mostramos lo que acordemos y actualices; la disponibilidad se confirma contigo si no existe un sistema específico."
+      },
+      {
+        "question": "¿Sirve para vender servicios en vez de productos?",
+        "answer": "Sí. Podemos preparar fichas de sesiones, tratamientos o trabajos con sus descripciones, precios y condiciones, según tu actividad."
+      }
+    ],
+    "related": [
+      "cambiar-precios",
+      "cambiar-fotos"
+    ]
+  },
+  {
+    "id": "web-para-empezar",
+    "tag": "Tu primer negocio",
+    "title": "Tu primera web de negocio por 99,99 € | Pymes Control",
+    "h1": "Estás montando un negocio. La web no tiene que complicarlo.",
+    "description": "Web a medida para pequeños negocios que empiezan o quieren dar el siguiente paso. 99,99 €, IVA incluido, con control del contenido desde ChatGPT.",
+    "intro": "Entre preparar el local, encontrar proveedores y conseguir tus primeros clientes, aprender a crear una web no siempre cabe en tu semana. Nos cuentas qué vas a ofrecer, la creamos contigo y te ayudamos a llevar su contenido desde ChatGPT.",
+    "sections": [
+      {
+        "heading": "Para quien abre ahora y para quien ya lleva unos años",
+        "paragraphs": [
+          "Quizá estás a punto de abrir una barbería, has empezado a trabajar por tu cuenta o llevas cuatro años atendiendo solo por redes. En cualquiera de esos momentos puedes necesitar un sitio donde se entienda tu oferta y se vea cómo contactar contigo.",
+          "Esta propuesta está pensada para pequeños negocios de barrio, de pueblos y de servicios online. No hace falta que tengas un equipo de marketing ni una marca completamente desarrollada. Sí necesitamos que puedas explicar qué ofreces y qué estás preparado para entregar a tus clientes."
+        ]
+      },
+      {
+        "heading": "Empieza por la decisión que debe tomar tu cliente",
+        "paragraphs": [
+          "Para un centro de estética puede ser elegir un tratamiento y pedir cita. Para un oficio, comprobar la zona de servicio y consultar un trabajo. Para una tienda, ver una selección de productos y decidir si acercarse. Diseñamos el recorrido alrededor de esa decisión.",
+          "Las redes te ayudan a conversar y enseñar novedades. La web reúne la información que quieres que siga siendo fácil de encontrar: quién eres, qué haces, tus precios cuando corresponda, horarios y contacto. Puedes compartir el mismo enlace siempre que alguien te pregunte."
+        ]
+      },
+      {
+        "heading": "Trae lo que tienes; ordenamos lo que falta",
+        "paragraphs": [
+          "Un nombre comercial, una lista de servicios, fotos propias y los datos de contacto permiten empezar la conversación. Si todavía no tienes una dirección de apertura o una tarifa definitiva, lo dejamos pendiente de confirmar. No inventamos datos para rellenar una página.",
+          "También puedes enseñarnos webs cuyo estilo te guste. Nos sirven para conocer tus preferencias y proponer una web adaptada a tu negocio, no para copiar las fotos, la identidad o las promesas de otro."
+        ],
+        "example": {
+          "prompt": "Estoy abriendo un estudio de uñas. Quiero enseñar los tratamientos, sus precios, algunas fotos y un botón para pedir cita por WhatsApp.",
+          "result": "Con esa información definimos las páginas, el estilo y los contenidos que podrás actualizar.",
+          "review": "Antes de publicar revisas servicios, fotos, importes y contacto; después probamos contigo un cambio."
+        }
+      },
+      {
+        "heading": "Crece con una base que entiendas",
+        "paragraphs": [
+          "La creación cuesta 99,99 €, IVA incluido. Como orientación trabajamos con cinco a diez páginas, ajustadas al alcance que acordemos. El dominio se paga por separado. Te explicamos los costes y las condiciones antes de empezar.",
+          "No necesitas contratar una mensualidad de Pymes Control para editar tú los contenidos preparados. Si más adelante tu negocio necesita una tienda online, reservas automáticas o un rediseño, lo valoramos contigo como otro trabajo. Empezar de forma sencilla no implica contratar ahora todas las funciones que quizá uses en el futuro."
+        ]
+      },
+      {
+        "heading": "Desde Segovia, también para negocios de otras zonas",
+        "paragraphs": [
+          "Trabajamos online, por lo que podemos preparar tu web en Segovia, la Sierra de Madrid, Castilla y León o Castilla-La Mancha. Nos importa entender dónde atiendes y a quién quieres llegar. No hace falta que el negocio esté en nuestra calle.",
+          "Al terminar, te ayudamos a conectar Pymes Control plugin en tu ChatGPT, crear tu acceso y comprobar que puedes gestionar tu web. Nos facilitas el usuario o correo de esa cuenta; tu contraseña la eliges y la conservas tú."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Tengo que tener menos de 35 años?",
+        "answer": "No. La propuesta está pensada especialmente para personas que están construyendo su pequeño negocio, pero no existe un requisito de edad."
+      },
+      {
+        "question": "¿Puedo consultar antes de abrir el local?",
+        "answer": "Sí. Podemos preparar el proyecto y acordar qué datos faltan. La publicación y los avisos deben reflejar la fecha de apertura y los servicios que hayas confirmado."
+      }
+    ],
+    "related": [
+      "diseno-a-medida",
+      "web-sin-cuotas"
+    ]
+  },
+  {
+    "id": "web-sin-cuotas",
+    "tag": "Precio y propiedad",
+    "title": "Web por 99,99 €, sin cuota mensual de edición | Pymes Control",
+    "h1": "Paga por crear tu web. Lleva tú su contenido.",
+    "description": "99,99 €, IVA incluido: qué incluye la creación, qué puedes editar sin cuota de Pymes Control y qué se paga aparte. Condiciones explicadas con claridad.",
+    "intro": "Quieres saber cuánto cuesta empezar y qué ocurrirá después. La creación de la web tiene un precio de 99,99 €, IVA incluido. Editar tú los contenidos preparados no añade una cuota mensual ni un cobro por cada cambio de Pymes Control.",
+    "sections": [
+      {
+        "heading": "Qué significa el pago único",
+        "paragraphs": [
+          "El precio corresponde a crear la web de presentación que acordemos: páginas, textos trabajados contigo, diseño adaptado al móvil y los contenidos que dejemos preparados para editar. Revisamos la propuesta antes de empezar para que sepas qué vas a recibir.",
+          "Como orientación, una web de cinco a diez páginas suele permitir explicar un pequeño negocio. El número final y cualquier necesidad especial se acuerdan contigo. No se contrata una tienda online, una aplicación a medida o un sistema de reservas por el hecho de pedir una web de presentación."
+        ]
+      },
+      {
+        "heading": "Lo que puedes hacer sin pagar por cada edición",
+        "paragraphs": [
+          "Una vez entregada y conectada, puedes cambiar por tu cuenta los textos, precios, fotos y otros datos autorizados que hayamos preparado. Pides el cambio a ChatGPT, revisas la propuesta y confirmas. Pymes Control no te cobra una mensualidad por esa gestión ni por cada una de esas ediciones.",
+          "Necesitas una cuenta de ChatGPT con la conexión disponible. Comprobamos contigo el acceso antes de cerrar la entrega. Las funciones, límites y planes de ChatGPT o de otros proveedores dependen de sus propias condiciones; no vendemos una suscripción a esos servicios ni garantizamos que nunca cambien."
+        ]
+      },
+      {
+        "heading": "El dominio y los encargos posteriores van aparte",
+        "paragraphs": [
+          "El dominio es la dirección propia que elijas para tu negocio y lo paga el cliente por separado, con sus renovaciones. Antes de contratar también concretamos dónde se alojará la web y qué condiciones tendrá. No compramos un dominio ni activamos un servicio de pago sin acordarlo contigo.",
+          "Si quieres cambiar el diseño, añadir una función o encargarnos trabajo que tú no realices, te damos un presupuesto aparte antes de hacerlo. Durante el primer mes desde la entrega y el pago, mantenemos la ayuda inicial acordada para ajustes de contenido. Un rediseño o una ampliación se valora por su alcance."
+        ]
+      },
+      {
+        "heading": "Tu web es tuya; los servicios externos tienen condiciones",
+        "paragraphs": [
+          "La web entregada es para tu negocio y puedes pedir los archivos y la información necesaria para conservarla. No tienes que pagar una cuota de edición de Pymes Control para que sea tuya. Si en el futuro cambias de proveedor, revisamos qué hace falta para entregar o trasladar lo que corresponda.",
+          "Eso no convierte el dominio, el alojamiento o ChatGPT en servicios garantizados para toda la vida. Cada uno tiene sus condiciones. Preferimos explicarte qué contratas y qué dependerá de terceros para que puedas tomar una decisión con el coste completo a la vista."
+        ]
+      },
+      {
+        "heading": "Comprueba tu presupuesto antes de decidir",
+        "paragraphs": [
+          "Separamos tres conceptos: creación, gastos externos acordados y trabajos posteriores que quieras encargarnos. Si no necesitas un trabajo adicional, no lo contratas. También existe la opción de financiación en tres meses; recibirás sus condiciones antes de aceptarla."
+        ],
+        "items": [
+          "Creación acordada: 99,99 €, IVA incluido.",
+          "Ediciones que haces tú en los contenidos preparados: sin cuota mensual de Pymes Control.",
+          "Dominio y renovaciones: aparte.",
+          "Cambios de diseño y ampliaciones: presupuesto previo.",
+          "Alojamiento y servicios externos: condiciones concretadas antes de contratar."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Tengo que pagar para cambiar una foto o un precio?",
+        "answer": "Pymes Control no cobra por cada edición que haces tú en los contenidos preparados. Un trabajo que nos encargues o una función nueva se trata por separado."
+      },
+      {
+        "question": "¿El precio incluye IVA?",
+        "answer": "Sí, los 99,99 € incluyen IVA. El dominio no está incluido. Cualquier encargo adicional llevará su presupuesto antes de que lo aceptes."
+      }
+    ],
+    "related": [
+      "web-para-empezar",
+      "conectar-chatgpt"
+    ]
+  },
+  {
+    "id": "posicionamiento-local",
+    "tag": "Que te encuentren",
+    "title": "Una web preparada para búsquedas de tu zona | Pymes Control",
+    "h1": "Que quien busque lo que haces entienda por qué llamarte.",
+    "description": "Creamos una web clara para tu actividad y tu zona, con contenido propio y útil. Enfoque local desde Segovia, sin prometer posiciones garantizadas en Google.",
+    "intro": "Si ofreces un servicio en un barrio o en una comarca, tu web debe explicar dónde trabajas y qué puede contratar una persona. Estudiamos tu actividad y las búsquedas que tienen sentido para tu zona para construir páginas útiles, no una lista de pueblos repetida.",
+    "sections": [
+      {
+        "heading": "Antes de escribir, miramos qué te hace relevante",
+        "paragraphs": [
+          "El punto de partida es tu oferta real: qué haces, a quién atiendes y hasta dónde puedes llegar. Después revisamos cómo se presentan otros negocios en esa zona y qué dudas conviene responder mejor. Una peluquería de barrio no necesita contar lo mismo que un profesional que visita varios municipios.",
+          "Nos interesa que una persona encuentre información concreta: servicios, condiciones, imágenes propias, ubicación y contacto. Si compites con negocios muy consolidados o en una zona con mucha oferta, esa realidad influye en el trabajo necesario y en las expectativas de visibilidad."
+        ]
+      },
+      {
+        "heading": "Una página diferente porque responde a otra necesidad",
+        "paragraphs": [
+          "Tener más páginas no garantiza aparecer antes. Una página de precios, otra que explique un servicio y otra sobre la zona en la que te desplazas pueden ser útiles si cada una resuelve una pregunta distinta. Cambiar solo el nombre del pueblo en el mismo texto no aporta esa diferencia.",
+          "Si quieres trabajar desde Segovia hacia la Sierra de Madrid, definimos qué localidades atiendes de verdad y qué cambia para el cliente: desplazamiento, tipo de trabajo o forma de pedir presupuesto. Lo mismo se aplica a Castilla y León y Castilla-La Mancha. No inventamos oficinas ni cobertura para ampliar el mapa."
+        ]
+      },
+      {
+        "heading": "Ponemos información que ayude a elegir",
+        "paragraphs": [
+          "Los títulos indican lo que ofrece cada página. Los textos explican el servicio sin obligar a descifrar palabras técnicas. Las fotos muestran tu negocio y los botones facilitan contactar. El diseño se adapta al móvil, que es desde donde muchas personas consultarán tu información.",
+          "Si tienes una ficha de negocio o redes, puedes enlazar la web y revisar que los datos sean coherentes. Crear la web no crea ni verifica automáticamente una ficha en Google. Cada cuenta y cada plataforma se gestiona por su procedimiento."
+        ],
+        "example": {
+          "prompt": "Trabajo en El Espinar y hago reparaciones en los pueblos cercanos, pero algunos desplazamientos requieren presupuesto.",
+          "result": "La web puede explicar tu servicio, la cobertura confirmada y qué información necesitas para valorar una visita.",
+          "review": "No se anuncia atención inmediata ni cobertura ilimitada si no puedes ofrecerlas."
+        }
+      },
+      {
+        "heading": "La primera posición no se puede prometer",
+        "paragraphs": [
+          "Preparamos la web para que pueda encontrarse y competir por búsquedas relevantes. Google decide qué muestra y en qué orden. Influyen la competencia, la zona, la utilidad de la información y otros factores que no controlamos. No garantizamos el primer puesto ni una fecha de aparición.",
+          "Al entregar la web revisamos su publicación y las condiciones para que los buscadores puedan acceder. Una mejora de posicionamiento continuada o una campaña publicitaria no forman parte automáticamente de la creación inicial por 99,99 €. Si necesitas ese trabajo, lo concretamos antes."
+        ]
+      },
+      {
+        "heading": "Después de publicar, que siga contando la verdad",
+        "paragraphs": [
+          "Una web con horarios antiguos o servicios que ya no prestas pierde utilidad. Poder actualizar los contenidos preparados desde ChatGPT te ayuda a que represente tu negocio actual. Es una tarea práctica y cotidiana, no una garantía de subir posiciones por cambiar una frase.",
+          "Creamos la web por 99,99 €, IVA incluido, con dominio aparte. En la consulta hablamos de tus objetivos y de la competencia de tu zona para elegir un alcance realista."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Me pondré primero por tener diez páginas?",
+        "answer": "No hay una relación automática. Cada página debe aportar información útil, y la posición depende de Google y de la competencia, entre otros factores."
+      },
+      {
+        "question": "¿Puedes hacer la web de un negocio online?",
+        "answer": "Sí, si encaja con una web de presentación y consultas. Definimos el público y la oferta; si compites a escala nacional, ajustamos las expectativas a ese mercado."
+      }
+    ],
+    "related": [
+      "textos-servicios",
+      "web-para-empezar"
+    ]
+  },
+  {
+    "id": "diseno-a-medida",
+    "tag": "Tu estilo, bien preparado",
+    "title": "Diseño web a tu gusto y contenido editable | Pymes Control",
+    "h1": "Una web que se parezca a tu negocio.",
+    "description": "Definimos contigo colores, páginas y estilo. Tú controlas los contenidos preparados; los cambios posteriores de diseño se presupuestan aparte.",
+    "intro": "Tu negocio no tiene que parecerse al de al lado. Hablamos de tu estilo, de las personas a las que quieres atraer y de lo que deben encontrar al entrar. Creamos la web contigo y dejamos preparados los contenidos que cambiarás en el día a día.",
+    "sections": [
+      {
+        "heading": "A medida empieza por escucharte",
+        "paragraphs": [
+          "Cuéntanos qué ambiente quieres transmitir y qué materiales tienes: nombre, logotipo si existe, colores, fotografías y ejemplos de estilos que te gustan. Si no tienes una identidad visual completa, podemos definir una dirección sencilla para la web dentro del alcance acordado.",
+          "Elegimos el diseño pensando también en cómo se usa. Un comercio necesita enseñar productos con claridad; un profesional puede necesitar explicar servicios y recibir consultas. La decisión no es solo qué color queda bonito, sino qué debe encontrar primero tu cliente."
+        ]
+      },
+      {
+        "heading": "Tú revisas antes de publicar",
+        "paragraphs": [
+          "Te enseñamos la propuesta para comprobar textos, imágenes, precios y distribución. Es el momento de decir si un color no representa tu negocio o si falta una información importante. Concretamos los ajustes y la versión de entrega antes de publicar.",
+          "La web estará adaptada para consultarse desde el móvil. Revisamos que los contenidos se lean y que los botones principales permitan contactar. Una página extensa también debe ser fácil de recorrer: dividimos la información para que no parezca un bloque interminable."
+        ]
+      },
+      {
+        "heading": "Qué podrás mover desde ChatGPT y qué requiere diseño",
+        "paragraphs": [
+          "El contenido es lo que cuenta la web: títulos, descripciones, precios, fotografías, horarios y otros datos que hayamos preparado. El diseño es cómo se distribuye y se presenta: colores generales, columnas, menús, tipografías o la forma de una galería.",
+          "Podrás editar los contenidos autorizados desde Pymes Control plugin. Si quieres transformar la distribución, cambiar el aspecto general o incorporar nuevas secciones, contactas con nosotros. Te damos un presupuesto según el trabajo y tú decides si lo encargas."
+        ],
+        "example": {
+          "prompt": "Quiero sustituir la foto de portada y actualizar el precio de una sesión.",
+          "result": "Son cambios de contenido si esos elementos están preparados para editarse.",
+          "review": "En cambio, convertir la portada en una galería a pantalla completa supone revisar el diseño."
+        }
+      },
+      {
+        "heading": "Lo preparamos desde el principio para evitar sorpresas",
+        "paragraphs": [
+          "Antes de construir la web hablamos de qué cambiarás a menudo. Si renuevas productos cada temporada o modificas tarifas, conviene dejarlo previsto. La facilidad de edición depende de que esos espacios estén preparados; no basta con añadir una conexión a cualquier web terminada.",
+          "Durante la entrega identificamos qué podrás gestionar y hacemos una prueba. Así sabes qué pedir en ChatGPT y cuándo acudir a nosotros. No tienes que aprender a tocar el código para realizar las ediciones de contenido que hemos acordado."
+        ]
+      },
+      {
+        "heading": "Un presupuesto claro para empezar y para evolucionar",
+        "paragraphs": [
+          "La creación acordada cuesta 99,99 €, IVA incluido, con el dominio aparte. Definimos las páginas y los materiales antes de empezar. Tu web no se convierte en un alquiler mensual de Pymes Control por editar su contenido.",
+          "Si el negocio crece o cambia de rumbo, puedes pedir una nueva propuesta de diseño. Mantienes el control de los contenidos preparados mientras decides qué encargo adicional necesitas. No realizamos ni cobramos un rediseño sin acordar antes su presupuesto contigo."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Puedo pedir los colores que me gustan?",
+        "answer": "Sí. Los definimos contigo al crear la web. Un cambio posterior del diseño general se consulta y presupuesta según su alcance."
+      },
+      {
+        "question": "¿Se puede adaptar una web que ya tengo?",
+        "answer": "Primero necesitamos revisarla. Hay que comprobar su estructura, tus permisos y qué contenidos se pueden preparar; no se garantiza la compatibilidad sin verla."
+      }
+    ],
+    "related": [
+      "cambiar-fotos",
+      "web-sin-cuotas"
+    ]
+  },
+  {
+    "id": "conectar-chatgpt",
+    "tag": "Tus primeros pasos",
+    "title": "Cómo controlar tu web con ChatGPT | Pymes Control",
+    "h1": "Tu web preparada. Tu cuenta conectada. Tú al mando.",
+    "description": "Los pasos del cliente para conectar Pymes Control plugin, registrarse, recibir acceso a su web y confirmar cambios desde ChatGPT.",
+    "intro": "No tienes que entrar en la cuenta donde guardamos los archivos de las webs. Te ayudamos a conectar Pymes Control plugin a tu ChatGPT y a crear tu propio acceso. Después te asignamos tu web y hacemos una primera prueba contigo.",
+    "sections": [
+      {
+        "heading": "Primero, una web lista para que la gestiones",
+        "paragraphs": [
+          "Creamos la web con el diseño y los contenidos acordados. Tú revisas lo que vamos a publicar y nosotros preparamos los textos, precios, fotos y datos que podrás cambiar. Antes de empezar comprobamos que la conexión estará disponible en la cuenta y el dispositivo que quieras usar.",
+          "El servicio está en fase de conexión asistida. Por ahora no tienes que buscar una aplicación pública en una tienda ni configurar por tu cuenta datos técnicos. Te acompañamos para añadir Pymes Control plugin mediante la opción disponible en tu cuenta."
+        ]
+      },
+      {
+        "heading": "Los pasos que haces tú",
+        "paragraphs": [
+          "Abres tu propia cuenta de ChatGPT y conectas Pymes Control plugin con nuestra ayuda. En su pantalla de acceso te registras con tu correo y una contraseña que eliges tú. Si ya tienes una cuenta de cliente, inicias sesión.",
+          "Después nos dices el correo o usuario con el que te has registrado para que identifiquemos tu acceso. No necesitamos tu contraseña ni códigos de verificación. Si aparece una autorización, revisas los permisos de consulta y edición que correspondan a tu web."
+        ],
+        "items": [
+          "Conecta Pymes Control plugin con nuestra ayuda.",
+          "Crea tu acceso de cliente o inicia sesión.",
+          "Comunícanos el correo o usuario de esa cuenta.",
+          "Espera nuestra confirmación de que tu web está asignada.",
+          "Prueba un cambio, revisa la propuesta y confirma."
+        ]
+      },
+      {
+        "heading": "El paso que hacemos nosotros",
+        "paragraphs": [
+          "Relacionamos tu cuenta con la web que te corresponde y comprobamos los permisos. Registrarte por sí solo no abre el acceso a ninguna web. Tampoco basta con copiar un enlace: la asignación es la que determina qué puedes gestionar.",
+          "En este modelo no necesitas una cuenta de GitHub ni recibir un repositorio. Los archivos siguen gestionados por Pymes Control y tú accedes a tu web mediante tu cuenta de cliente. Esa asignación no te da acceso a las webs de otros negocios."
+        ]
+      },
+      {
+        "heading": "Tu primer cambio, acompañado",
+        "paragraphs": [
+          "Hacemos una prueba con un dato sencillo, por ejemplo una descripción o un precio. ChatGPT consulta los contenidos autorizados y prepara el cambio. Tú revisas la vista previa y decides si quieres publicarlo."
+        ],
+        "example": {
+          "prompt": "Muéstrame mi web y prepara el cambio del horario del sábado a 10:00–14:00.",
+          "result": "Se muestra el cambio propuesto en el horario preparado, pendiente de confirmación.",
+          "review": "Si es correcto, confirmas la publicación. Después abres la web para comprobar el resultado."
+        }
+      },
+      {
+        "heading": "A partir de ahí, una rutina que ya conoces",
+        "paragraphs": [
+          "Para las siguientes ediciones vuelves a ChatGPT, eliges Pymes Control plugin y explicas lo que quieres cambiar. Si te pide iniciar sesión de nuevo, utilizas tu cuenta de cliente. La actualización puede tardar un poco en verse después de confirmar.",
+          "Si algo no aparece como editable o quieres cambiar colores, distribución o funciones, nos contactas. No tienes que improvisar permisos ni compartir contraseñas. La creación cuesta 99,99 €, IVA incluido, dominio aparte; las ediciones que haces tú en los contenidos preparados no llevan una cuota mensual de Pymes Control."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Tengo que crear una cuenta administradora en otra plataforma?",
+        "answer": "No. Te registras en la pantalla de acceso de cliente de Pymes Control plugin. Nosotros gestionamos la configuración del servicio."
+      },
+      {
+        "question": "¿Vale cualquier cuenta de ChatGPT?",
+        "answer": "Comprobamos la disponibilidad de la conexión en tu cuenta antes de confirmar la entrega. Las opciones y límites de ChatGPT pueden variar según el plan, la cuenta o el dispositivo."
+      }
+    ],
+    "related": [
+      "cambiar-precios",
+      "horarios-contacto"
+    ]
+  }
+]

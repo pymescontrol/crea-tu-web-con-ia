@@ -7,8 +7,8 @@
   "financingMonths": 3,
   "domainIncluded": false,
   "hostingIncluded": null,
-  "editingIntegration": "pending",
-  "summary": "Creamos la web de tu negocio por 99,99 €, IVA incluido. Podrás editar su contenido desde el chat de ChatGPT en tu móvil.",
+  "editingIntegration": "assisted_pilot",
+  "summary": "Web a tu medida por 99,99 €, IVA incluido. Contenidos preparados para editar desde ChatGPT, sin cuota mensual de Pymes Control por las ediciones que haces tú.",
   "contactEmail": "dasmesantoto@gmail.com",
   "contactPhone": "+34691223199",
   "pageCount": {
@@ -42,11 +42,23 @@
   "changes": {
     "freeInitialMonths": 1,
     "startsAt": "after_delivery_and_payment",
-    "scope": "Cambios que el cliente no pueda realizar por sí mismo y encargue a Pymes Control",
+    "scope": "Ayuda encargada para ajustes de contenido; los cambios de diseño y ampliaciones se presupuestan por separado",
     "assistedChangePrice": "20.00",
     "assistedChangeTaxIncluded": false,
     "pricingStatus": "confirmed",
     "afterFirstMonth": "paid_assistance"
   },
-  "voluntaryRefundOffered": false
+  "voluntaryRefundOffered": false,
+  "editableContent": [
+    "textos",
+    "precios",
+    "imagenes",
+    "horarios",
+    "otros campos acordados"
+  ],
+  "designChanges": {
+    "includedInSelfService": false,
+    "pricing": "presupuesto_previo"
+  }
 }
+

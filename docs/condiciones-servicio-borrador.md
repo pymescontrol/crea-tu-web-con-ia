@@ -1,3 +1,9 @@
+# Actualización de alcance — 2 de diciembre de 2026
+
+El titular confirma 99,99 € con IVA incluido, dominio aparte y diseño posterior con presupuesto. Las ediciones por el propio cliente en contenidos preparados no llevan cuota mensual de Pymes Control. La ayuda inicial de contenido y los encargos de asistencia conservan las condiciones recogidas abajo; los rediseños y ampliaciones se presupuestan por separado y no están incluidos en ajustes gratuitos. No se promete gratuidad perpetua de proveedores externos. La conexión es asistida y se comprueba por cuenta y dispositivo.
+
+---
+
 # Condiciones del servicio: decisiones del titular y detalles pendientes
 
 Este documento registra las instrucciones del titular. Es un borrador de oferta, no un contrato final ni una ampliación del servicio por recomendaciones del PDF.
@@ -42,3 +48,4 @@ El buyer persona es el público al que el negocio del cliente quiere vender. Se 
 ## Aplicación a la web
 
 Se incorporaron a servicio y proceso los puntos claros: tamaño orientativo, contactos opcionales, ausencia de compra online, redacción tras entrevista, fotografías, dominio aparte y plazo objetivo sin garantía de posicionamiento. Se retiró la política comercial de devolución y se incorporó la condición aclarada: cambios gratuitos durante el primer mes desde entrega y pago; después, 20 € más IVA por cambio encargado. El alcance de cada cambio se acuerda antes de realizarlo. La integración de edición sigue pendiente de implementación y prueba. La web conserva noindex.
+

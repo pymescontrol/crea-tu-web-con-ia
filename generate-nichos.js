@@ -37,6 +37,7 @@ function renderPage(page, pages, config) {
       <details class="local-sources"><summary>Fuentes del contexto local</summary><ul>${guide.sources.map(source => `<li><a href="${esc(source.url)}">${esc(source.label)}</a></li>`).join('')}</ul><p class="small">Consultadas el <time datetime="2026-10-18">18 de octubre de 2026</time>. Comprueba en la fuente los datos que puedan cambiar.</p></details>
     </section>
     ${page.sections.map(section => `<section data-editorial="specific"><h2>${esc(section.heading)}</h2>${section.paragraphs.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}${section.items.length ? list(section.items) : ''}</section>`).join('')}
+    <section data-editorial="specific"><p class="eyebrow">Desde tu móvil · Ejemplo de uso</p><h2>Un cambio que podrías pedir en tu web</h2><div class="example"><blockquote>«${esc(page.clientExample.prompt)}»</blockquote><p>Se prepara el cambio sobre el contenido autorizado. Tú lo revisas y confirmas antes de publicar.</p></div><p>Te ayudamos a conectar Pymes Control plugin, registrarte y probar el acceso. Nos dices tu usuario o correo para asignarte tu web; no nos envías tu contraseña.</p><p><a href="../guias/${esc(page.clientExample.guide)}.html">Ver cómo funciona este tipo de cambio</a> · <a href="../metodologia.html">Tus pasos para empezar</a></p></section>
     <section id="ejemplo" data-editorial="specific"><p class="eyebrow">Ejemplo orientativo</p><h2>${esc(page.example.title)}</h2>
       <p>${esc(page.example.description)}</p><div class="example">${page.example.items.map(item => `<h3>${esc(item.label)}</h3><p>${esc(item.text)}</p>`).join('')}</div>
     </section>
@@ -72,3 +73,4 @@ function generate(config = readConfig()) {
 
 module.exports = generate;
 if (require.main === module) require('./build-site')();
+

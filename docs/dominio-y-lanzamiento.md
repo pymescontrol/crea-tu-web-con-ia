@@ -1,3 +1,11 @@
+# Actualización del 2 de diciembre de 2026
+
+Se añaden diez guías explicativas, se conservan las diez localidades y cuatro páginas generales, más aviso legal y alias: 27 HTML. Se eliminan por completo las opiniones ficticias y su generador. El acceso de edición ya funciona como piloto con conexión asistida; véase edicion-desde-chatgpt.md. Esta revisión conserva noindex, la URL de GitHub Pages y el aviso legal en borrador. No compra dominio ni activa el lanzamiento comercial.
+
+Con la nueva estructura: cero URLs sin indexación, trece al activar globalmente con localidades pendientes y veintitrés si se aprueban también las diez localidades. Antes de activar la indexación siguen pendientes la revisión de condiciones y alojamiento y las comprobaciones del lanzamiento. El histórico siguiente no sustituye esta actualización.
+
+---
+
 # Dominio y preparación del lanzamiento
 
 Se prepara **una web con diez páginas de captación**, cuatro generales, un borrador de aviso legal y dos accesos antiguos. La marca visible es Pymes Control. No hay dominio definitivo elegido ni registrado en esta tarea.
@@ -39,4 +47,3 @@ Sitemap: cero URLs con indexación desactivada; tres generales si solo se activa
 
 La versión de revisión se publicó en GitHub Pages desde `main` el 22 de octubre de 2026, con despliegue correcto de la revisión `3d81807`. URL de revisión: https://pymescontrol.github.io/crea-tu-web-con-ia/. No se ha comprado un dominio ni solicitado indexación en esta tarea. Esta vista pública mantiene noindex; no es un espacio privado ni resuelve las condiciones pendientes del lanzamiento comercial.
 
-La maqueta de «Casos de éxito» usa únicamente ejemplos ficticios, identificados tanto en la cabecera como en cada tarjeta. No son opiniones de clientes ni datos para SEO de reseñas. El generador excluye la maqueta cuando se activa la indexación global; los testimonios reales deberán prepararse y autorizarse por separado.
