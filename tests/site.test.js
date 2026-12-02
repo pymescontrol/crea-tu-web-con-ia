@@ -157,6 +157,26 @@ test('prelaunch has noindex and all links, assets, fragments and scripts resolve
   new vm.Script(read('assets/js/contacto.js'));
 });
 
+test('a configured custom domain keeps every page out of indexing until launch', () => {
+  const preview = {baseUrl: 'https://erestuweb.com/', indexingEnabled: false};
+  expectBuild(preview);
+  try {
+    assert.equal(read('CNAME').trim(), new URL(preview.baseUrl).hostname);
+    assert.equal(files().length, 27);
+    const destinations = {'consultoria-vip.html': 'servicio.html', 'plantilla-nicho.html': ''};
+    for (const file of files()) {
+      const target = Object.hasOwn(destinations, file) ? destinations[file] : file === 'index.html' ? '' : file;
+      assert.equal(canonical(read(file)), preview.baseUrl + target, file);
+      assert.ok(read(file).includes(`<meta property="og:url" content="${preview.baseUrl + target}">`), file);
+      assert.match(read(file), /name="robots" content="noindex, follow"/, file);
+    }
+    assert.deepEqual(sitemapUrls(), []);
+    assert.doesNotMatch(read('robots.txt'), /Sitemap:/);
+  } finally {
+    expectBuild(staging);
+  }
+});
+
 test('enabling the site does not automatically index unreviewed local pages', () => {
   expectBuild(production);
   const urls = sitemapUrls();

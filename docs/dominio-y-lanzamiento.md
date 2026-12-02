@@ -1,3 +1,13 @@
+# Preparación de erestuweb.com — 2 de diciembre de 2026
+
+El titular confirma la compra de `erestuweb.com` y pide continuar su conexión desde este chat. La rama `codex/conectar-erestuweb` prepara `CNAME` y las direcciones canonical/og:url de las 27 páginas, manteniendo noindex. No activar esta rama en `main` hasta coordinar DNS y HTTPS: Pages puede redirigir inmediatamente la URL de revisión al dominio.
+
+La consulta a GitHub confirmó `cname: null`, publicación desde `main` y despliegue correcto de `9885aa7`. El acceso HTTP directo al dominio, a la URL pública de Pages y a la consulta DNS fue bloqueado por la red de este entorno; no se ha diagnosticado ningún fallo real de esos servicios. Falta identificar el proveedor DNS y comprobar sus registros. Procedimiento preparado en [conectar-erestuweb.md](conectar-erestuweb.md).
+
+El histórico siguiente conserva decisiones anteriores; esta actualización sustituye las menciones al dominio sin elegir o sin comprar. La compra no activa por sí sola el lanzamiento comercial ni la indexación.
+
+---
+
 # Actualización del 2 de diciembre de 2026
 
 Se añaden diez guías explicativas, se conservan las diez localidades y cuatro páginas generales, más aviso legal y alias: 27 HTML. Se eliminan por completo las opiniones ficticias y su generador. El acceso de edición ya funciona como piloto con conexión asistida; véase edicion-desde-chatgpt.md. Esta revisión conserva noindex, la URL de GitHub Pages y el aviso legal en borrador. No compra dominio ni activa el lanzamiento comercial.

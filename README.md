@@ -52,9 +52,9 @@ Los comandos antiguos generate-nichos.js y generate-sitemap.js ejecutan la gener
 
 Se conserva la URL de revisión: https://pymescontrol.github.io/crea-tu-web-con-ia/
 
-`baseUrl: ""` e `indexingEnabled: false` se conservan. Todas las páginas llevan noindex y el sitemap está vacío; esta actualización no activa indexación. Noindex no hace privada la web.
+El titular ha comprado `erestuweb.com`. La rama `codex/conectar-erestuweb` prepara `baseUrl: "https://erestuweb.com/"` y el archivo `CNAME`, conservando `indexingEnabled: false`. Las 27 páginas llevan canonical del dominio y noindex; el sitemap sigue vacío. La conexión aún no está activada en Pages: falta comprobar y coordinar DNS y HTTPS. Noindex no hace privada la web. Véase `docs/conectar-erestuweb.md`.
 
-Las localidades mantienen su revisión editorial pendiente. Sus fuentes documentales de octubre se conservan y no se presentan como una investigación comercial nueva. La revisión de lanzamiento y las condiciones del alojamiento siguen pendientes en docs/dominio-y-lanzamiento.md. No se ha comprado un dominio ni cambiado de proveedor.
+Las localidades mantienen su revisión editorial pendiente. Sus fuentes documentales de octubre se conservan y no se presentan como una investigación comercial nueva. La revisión de lanzamiento y las condiciones del alojamiento siguen pendientes en docs/dominio-y-lanzamiento.md. El dominio fue comprado por el titular; no se ha cambiado de proveedor de alojamiento.
 
 Cuando se acuerde activar la indexación tras revisar el lanzamiento:
 
