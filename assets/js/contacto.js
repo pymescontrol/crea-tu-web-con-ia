@@ -4,6 +4,13 @@
   const guideId = new URLSearchParams(window.location.search).get('guia');
   const selected = Object.hasOwn(choices, selectedId) ? choices[selectedId] : (Object.hasOwn(guides, guideId) ? guides[guideId] : null);
   const form = document.getElementById('contact-form');
+  const result = document.getElementById('contact-result');
+  const clearPreparedMessage = () => {
+    result.hidden = true;
+    result.replaceChildren();
+  };
+  form.addEventListener('input', clearPreparedMessage);
+  form.addEventListener('change', clearPreparedMessage);
   if (selected) {
     if (selected.city) document.getElementById('city').value = selected.city;
     document.getElementById('proposal-source').textContent = selected.label;
@@ -25,9 +32,9 @@
     link.rel = 'noreferrer';
     link.textContent = 'Abrir WhatsApp para revisar y enviar la consulta';
     link.className = 'button';
-    const result = document.getElementById('contact-result');
     result.replaceChildren(document.createTextNode('Consulta preparada. Todavía no se ha enviado. '), link);
     result.hidden = false;
+    link.focus();
   });
   document.getElementById('contact-fields').disabled = false;
   document.getElementById('contact-unavailable').hidden = true;

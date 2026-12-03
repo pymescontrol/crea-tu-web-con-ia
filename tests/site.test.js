@@ -280,11 +280,11 @@ test('confirmed offer is consistent without invented financing or SEO guarantees
 test('contact recognizes locality and guide links without trusting arbitrary query content', () => {
   function run(query) {
     const nodes = Object.fromEntries(['contact-form','contact-fields','contact-unavailable','city','proposal-source','business','sector','message','contact-result'].map(id=>[id,{value:'',hidden:true,textContent:''}]));
-    nodes['contact-form'].addEventListener = (name,fn)=>{ nodes['contact-form'].submit=fn; };
+    nodes['contact-form'].addEventListener = (name,fn)=>{ nodes['contact-form'][name]=fn; };
     nodes['contact-form'].reportValidity = ()=>true;
     nodes['contact-result'].replaceChildren = (...children)=>{ nodes['contact-result'].children=children; };
     const created=[];
-    const document={getElementById:id=>nodes[id],createTextNode:text=>({textContent:text}),createElement:()=>{const el={};created.push(el);return el;}};
+    const document={getElementById:id=>nodes[id],createTextNode:text=>({textContent:text}),createElement:()=>{const el={focus(){this.focused=true;}};created.push(el);return el;}};
     vm.runInNewContext(read('assets/js/contacto.js'),{window:{location:{search:query}},document,URLSearchParams});
     return {nodes,created};
   }
@@ -314,6 +314,17 @@ test('contact recognizes locality and guide links without trusting arbitrary que
   assert.doesNotMatch(url.searchParams.get('text'), /financi|meses|undefined/i);
   assert.ok(url.searchParams.get('text').includes('Quiero cambiar fotos.\nSin perder mi diseño.'));
   assert.equal(guide.nodes['contact-result'].hidden,false);
+  assert.equal(guide.created[0].focused,true);
+  guide.nodes.message.value='La consulta corregida';
+  guide.nodes['contact-form'].input();
+  assert.equal(guide.nodes['contact-result'].hidden,true);
+  assert.equal(guide.nodes['contact-result'].children.length,0);
+  guide.nodes['contact-form'].submit({preventDefault(){}});
+  const revised = new URL(guide.created[1].href).searchParams.get('text');
+  assert.ok(revised.includes('La consulta corregida'));
+  assert.ok(!revised.includes('Quiero cambiar fotos.'));
+  guide.nodes['contact-form'].change();
+  assert.equal(guide.nodes['contact-result'].hidden,true);
 });
 
 test('the offer explains assisted access, allowed content and separately priced design', () => {
