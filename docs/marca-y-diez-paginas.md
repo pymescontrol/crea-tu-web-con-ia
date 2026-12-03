@@ -1,3 +1,5 @@
+> Documento histórico. El estado vigente del 3 de diciembre de 2026 está en [dominio-y-lanzamiento.md](dominio-y-lanzamiento.md): dominio conectado, pago único sin financiación, revisión editorial completada y contacto por WhatsApp.
+
 # Marca aplicada y diez propuestas locales
 
 Revisión del 18 de octubre de 2026. Referencia: PDF «PYMES_CONTROL_Identidad_Marca_Buyer_Persona», 16 páginas. El documento se ha leído como material de marca; sus recomendaciones no sustituyen las decisiones expresas del titular en el chat.

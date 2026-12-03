@@ -74,14 +74,18 @@
       "cuellar"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.segoviaturismo.es/planes/sur-provincia-hasta-espinar",
-        "docs/investigacion-local-realizada.md#el-espinar"
+        "docs/investigacion-local-realizada.md#el-espinar",
+        "docs/revision-local-2026-12-03.md#el-espinar",
+        "Servicio a domicilio: cobertura, desplazamiento y datos previos al presupuesto. El recorrido territorial no se presenta como cobertura de la empresa. Incluye una consulta útil de reparación y criterios para valorar una visita."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "En la descripción de las visitas, aclara que los desplazamientos fuera de la zona indicada se presupuestan antes de confirmar.",
@@ -164,15 +168,19 @@
       "pedraza"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.turismocastillayleon.com/es/patrimonio-cultura/museo-vidrio-real-fabrica-cristales-granja",
         "https://www.turismocastillayleon.com/es/patrimonio-cultura/soplado-vidrio",
-        "docs/investigacion-local-realizada.md#la-granja"
+        "docs/investigacion-local-realizada.md#la-granja",
+        "docs/revision-local-2026-12-03.md#la-granja",
+        "Actividades: observar frente a participar, duración y materiales incluidos. La referencia a la Real Fábrica aporta un ejemplo de modalidades sin atribuirse sus actividades. La lista prepara una consulta de taller."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "En la descripción del taller de iniciación, cambia la duración a 90 minutos y aclara que el material está incluido.",
@@ -250,14 +258,18 @@
       "sepulveda"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.ayllon.es/directorio-de-empresas",
-        "docs/investigacion-local-realizada.md#ayllon"
+        "docs/investigacion-local-realizada.md#ayllon",
+        "docs/revision-local-2026-12-03.md#ayllon",
+        "Primera web: elegir el recorrido principal según tienda, oficio o alojamiento. Aporta una decisión de alcance mínimo y distingue núcleos del municipio; no repite el inventario de Cuéllar ni las fichas comparativas de Segovia."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "Prepara una nueva descripción para mi servicio principal con estos datos. Quiero revisarla antes de publicarla.",
@@ -340,14 +352,18 @@
       "aranda-de-duero"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.turismocastillayleon.com/es/patrimonio-cultura/pedraza",
-        "docs/investigacion-local-realizada.md#pedraza"
+        "docs/investigacion-local-realizada.md#pedraza",
+        "docs/revision-local-2026-12-03.md#pedraza",
+        "Escaparate visual: entrada, espacio, oferta y condiciones no visibles en una foto. El guion fotográfico sirve por sí mismo y distingue imágenes del destino de instalaciones reales. No replica la preparación de estancia de Riaza."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "Sustituye la foto preparada de la galería del comedor por esta imagen y conserva el resto.",
@@ -430,14 +446,18 @@
       "el-espinar"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.turismosoria.es/planifica-tu-visita/guias-de-turismo/",
-        "docs/investigacion-local-realizada.md#soria"
+        "docs/investigacion-local-realizada.md#soria",
+        "docs/revision-local-2026-12-03.md#soria",
+        "Profesionales: especialidad, idioma, ámbito y entregables del encargo. Usa guías turísticos como caso concreto y delimita entradas, transporte e idioma. El ejemplo aporta preguntas para presupuestar sin pedir documentos sensibles al inicio."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "En el servicio de asesoramiento, explica qué documentación debe aportar el cliente antes de solicitar presupuesto.",
@@ -445,4 +465,3 @@
     }
   }
 ]
-

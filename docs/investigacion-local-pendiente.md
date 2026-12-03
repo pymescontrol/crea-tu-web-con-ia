@@ -1,3 +1,5 @@
+> Documento histórico. El estado vigente del 3 de diciembre de 2026 está en [dominio-y-lanzamiento.md](dominio-y-lanzamiento.md): dominio conectado, pago único sin financiación, revisión editorial completada y contacto por WhatsApp.
+
 # Validación comercial pendiente: diez hipótesis editoriales
 
 Este documento organiza la validación con negocios que falta antes de decidir qué páginas locales pueden publicarse para buscadores. La investigación documental realizada y los cambios aplicados están en [investigacion-local-realizada.md](investigacion-local-realizada.md). Las hipótesis siguientes deben revisarse a la luz de esas fuentes; no son entrevistas realizadas ni una aprobación SEO.

@@ -1,3 +1,5 @@
+> Documento histórico. El estado vigente del 3 de diciembre de 2026 está en [dominio-y-lanzamiento.md](dominio-y-lanzamiento.md): dominio conectado, pago único sin financiación, revisión editorial completada y contacto por WhatsApp.
+
 # Revisión interna de las diez páginas actualizadas
 
 Revisión de archivos generados el 18 de octubre de 2026. No acredita indexación, posiciones ni una aprobación de Google.

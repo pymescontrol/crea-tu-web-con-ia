@@ -4,7 +4,7 @@
   "currency": "EUR",
   "billing": "one_time",
   "taxIncluded": true,
-  "financingMonths": 3,
+  "financingMonths": null,
   "domainIncluded": false,
   "hostingIncluded": null,
   "editingIntegration": "assisted_pilot",
@@ -61,4 +61,3 @@
     "pricing": "presupuesto_previo"
   }
 }
-

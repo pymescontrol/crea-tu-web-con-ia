@@ -8,10 +8,10 @@ const vm = require('node:vm');
 const source = path.resolve(__dirname, '..');
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'web-localidades-test-'));
 after(() => fs.rmSync(temp, {recursive: true, force: true}));
-fs.cpSync(source, temp, {recursive: true, filter: file => !['.git', 'node_modules', 'scratch'].includes(path.basename(file))});
+fs.cpSync(source, temp, {recursive: true, filter: file => !['.git', 'node_modules', 'scratch', 'dist'].includes(path.basename(file))});
 const read = file => fs.readFileSync(path.join(temp, file), 'utf8');
 const write = (file, contents) => fs.writeFileSync(path.join(temp, file), contents);
-const files = () => fs.readdirSync(temp, {recursive: true}).map(file => file.split(path.sep).join('/')).filter(file => file.endsWith('.html'));
+const files = () => fs.readdirSync(temp, {recursive: true}).map(file => file.split(path.sep).join('/')).filter(file => file.endsWith('.html') && !file.startsWith('dist/'));
 const canonical = html => html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
 const sitemapUrls = () => [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
 const staging = {baseUrl: '', indexingEnabled: false};
@@ -64,7 +64,7 @@ test('build replaces the old catalogue with ten reachable local pages', () => {
   expectBuild(staging);
   for (const file of retiredFiles) assert.equal(fs.existsSync(path.join(temp, file)), false, file);
   assert.deepEqual(files().filter(file => file.startsWith('localidades/')).sort(), [...landingFiles].sort());
-  assert.equal(files().length, 27);
+  assert.equal(files().length, 29);
   const titles = [];
   for (const [index, file] of landingFiles.entries()) {
     const html = read(file);
@@ -162,7 +162,7 @@ test('a configured custom domain keeps every page out of indexing until launch',
   expectBuild(preview);
   try {
     assert.equal(read('CNAME').trim(), new URL(preview.baseUrl).hostname);
-    assert.equal(files().length, 27);
+    assert.equal(files().length, 29);
     const destinations = {'consultoria-vip.html': 'servicio.html', 'plantilla-nicho.html': ''};
     for (const file of files()) {
       const target = Object.hasOwn(destinations, file) ? destinations[file] : file === 'index.html' ? '' : file;
@@ -178,6 +178,9 @@ test('a configured custom domain keeps every page out of indexing until launch',
 });
 
 test('enabling the site does not automatically index unreviewed local pages', () => {
+  const saved = new Map(localSources.map(file => [file, read(file)]));
+  for (const [file, original] of saved) write(file, JSON.stringify(JSON.parse(original).map(page => ({...page, localReview: {...page.localReview, approved:false}}))));
+  try {
   expectBuild(production);
   const urls = sitemapUrls();
   assert.equal(urls.length, 13);
@@ -188,11 +191,15 @@ test('enabling the site does not automatically index unreviewed local pages', ()
     assert.equal(canonical(read(file)), url);
     assert.match(read(file), /name="robots" content="index, follow"/);
   }
-  for (const file of [...landingFiles, 'contacto.html', 'aviso-legal.html', ...aliases]) {
+  for (const file of [...landingFiles, 'contacto.html', 'aviso-legal.html', 'privacidad.html', 'condiciones.html', ...aliases]) {
     assert.match(read(file), /name="robots" content="noindex, follow"/, file);
   }
   for (const file of landingFiles) assert.equal(canonical(read(file)), production.baseUrl + file);
   assert.match(read('robots.txt'), /Sitemap: https:\/\/example.com\/prueba\/sitemap.xml/);
+  } finally {
+    for (const [file, original] of saved) write(file, original);
+    expectBuild(staging);
+  }
 });
 
 test('local indexing requires explicit editorial approval and recorded evidence', () => {
@@ -219,7 +226,7 @@ test('local indexing requires explicit editorial approval and recorded evidence'
       assert.equal(canonical(read(file)), production.baseUrl + file);
       assert.match(read(file), /name="robots" content="index, follow"/, file);
     }
-    for (const file of ['contacto.html', 'aviso-legal.html', ...aliases]) assert.match(read(file), /name="robots" content="noindex, follow"/, file);
+    for (const file of ['contacto.html', 'aviso-legal.html', 'privacidad.html', 'condiciones.html', ...aliases]) assert.match(read(file), /name="robots" content="noindex, follow"/, file);
     expectBuild(staging);
     assert.deepEqual(sitemapUrls(), []);
     for (const file of landingFiles) assert.match(read(file), /name="robots" content="noindex, follow"/, file);
@@ -258,13 +265,13 @@ test('confirmed offer is consistent without invented financing or SEO guarantees
   assert.equal(offer.price, '99.99');
   assert.equal(offer.billing, 'one_time');
   assert.equal(offer.taxIncluded, true);
-  assert.equal(offer.financingMonths, 3);
-  for (const file of files().filter(file => ![...aliases, 'aviso-legal.html'].includes(file))) {
+  assert.equal(offer.financingMonths, null);
+  for (const file of files().filter(file => ![...aliases, 'aviso-legal.html', 'privacidad.html', 'condiciones.html'].includes(file))) {
     const html = read(file);
     assert.match(html, /99,99/, file);
     assert.match(html, /Pago único|pago único/, file);
     assert.match(html, /IVA incluido/, file);
-    assert.match(html, /Financiación disponible en 3 meses/, file);
+    assert.doesNotMatch(html, /financiación|financiar|tres meses|3 meses|33,33/i, file);
     assert.doesNotMatch(html, /Estamos validando|conexión necesaria|flujo de edición previsto|\bTAE\b|\bTIN\b|sin intereses|33,33|posicionamiento garantizado|primera posición garantizada|alojamiento gratuito de por vida|indestructible/i, file);
   }
   assert.match(read('servicio.html'), /desde el chat de ChatGPT en tu móvil/);
@@ -272,7 +279,7 @@ test('confirmed offer is consistent without invented financing or SEO guarantees
 
 test('contact recognizes locality and guide links without trusting arbitrary query content', () => {
   function run(query) {
-    const nodes = Object.fromEntries(['contact-form','city','proposal-source','business','sector','message','contact-result'].map(id=>[id,{value:'',hidden:true,textContent:''}]));
+    const nodes = Object.fromEntries(['contact-form','contact-fields','contact-unavailable','city','proposal-source','business','sector','message','contact-result'].map(id=>[id,{value:'',hidden:true,textContent:''}]));
     nodes['contact-form'].addEventListener = (name,fn)=>{ nodes['contact-form'].submit=fn; };
     nodes['contact-form'].reportValidity = ()=>true;
     nodes['contact-result'].replaceChildren = (...children)=>{ nodes['contact-result'].children=children; };
@@ -281,7 +288,10 @@ test('contact recognizes locality and guide links without trusting arbitrary que
     vm.runInNewContext(read('assets/js/contacto.js'),{window:{location:{search:query}},document,URLSearchParams});
     return {nodes,created};
   }
+  assert.match(read('contacto.html'), /<fieldset id="contact-fields" disabled>/);
   const local=run('?pagina=riaza');
+  assert.equal(local.nodes['contact-fields'].disabled,false);
+  assert.equal(local.nodes['contact-unavailable'].hidden,true);
   assert.equal(local.nodes.city.value,'Riaza');
   assert.equal(local.nodes['proposal-source'].hidden,false);
   const guide=run('?guia=cambiar-fotos');
@@ -297,9 +307,12 @@ test('contact recognizes locality and guide links without trusting arbitrary que
   guide.nodes['contact-form'].submit({preventDefault(){}});
   assert.equal(guide.created.length,1);
   const url = new URL(guide.created[0].href);
-  assert.equal(url.protocol,'mailto:');
-  assert.match(url.searchParams.get('body'), /Propuesta consultada: Fotografías/);
-  assert.ok(url.searchParams.get('body').includes('Quiero cambiar fotos.\nSin perder mi diseño.'));
+  assert.equal(url.protocol,'https:');
+  assert.equal(url.hostname,'wa.me');
+  assert.equal(url.pathname,'/34691223199');
+  assert.match(url.searchParams.get('text'), /Propuesta consultada: Fotografías/);
+  assert.doesNotMatch(url.searchParams.get('text'), /financi|meses|undefined/i);
+  assert.ok(url.searchParams.get('text').includes('Quiero cambiar fotos.\nSin perder mi diseño.'));
   assert.equal(guide.nodes['contact-result'].hidden,false);
 });
 
@@ -318,3 +331,24 @@ test('the offer explains assisted access, allowed content and separately priced 
   for(const file of files()) assert.doesNotMatch(read(file),/gratis para siempre|primer puesto garantizado|alojamiento gratuito de por vida|puedes cambiar absolutamente todo/i,file);
 });
 
+
+
+test('portable export includes only public assets, a real 404 and the noindex header', () => {
+  expectBuild(staging);
+  const result = spawnSync(process.execPath, ['export-site.js'], {cwd:temp, encoding:'utf8'});
+  assert.equal(result.status,0,result.stderr);
+  assert.ok(fs.existsSync(path.join(temp,'dist/index.html')));
+  assert.ok(fs.existsSync(path.join(temp,'dist/privacidad.html')));
+  assert.match(read('dist/404.html'), /Página no encontrada/);
+  assert.match(read('dist/_headers'), /X-Robots-Tag: noindex, follow/);
+  for(const entry of ['.git','content','docs','tests','lib','CNAME','site.config.json']) assert.equal(fs.existsSync(path.join(temp,'dist',entry)),false,entry);
+  const {createHash}=require('node:crypto');
+  const snapshot=()=>fs.readdirSync(path.join(temp,'dist'),{recursive:true}).sort().filter(file=>fs.statSync(path.join(temp,'dist',file)).isFile()).map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(temp,'dist',file))).digest('hex')]);
+  const before=snapshot();
+  assert.equal(spawnSync(process.execPath,['export-site.js'],{cwd:temp}).status,0);
+  assert.deepEqual(snapshot(),before);
+  expectBuild(production);
+  assert.equal(spawnSync(process.execPath,['export-site.js'],{cwd:temp}).status,0);
+  assert.equal(fs.existsSync(path.join(temp,'dist/_headers')),false);
+  expectBuild(staging);
+});

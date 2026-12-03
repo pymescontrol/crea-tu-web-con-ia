@@ -74,19 +74,23 @@
       "pedraza"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.riaza.es/donde-dormir",
         "https://www.riaza.es/antiguas-pueblos-rutacolor1",
-        "docs/investigacion-local-realizada.md#riaza"
+        "docs/investigacion-local-realizada.md#riaza",
+        "docs/revision-local-2026-12-03.md#riaza",
+        "Alojamiento: núcleo de entrada, unidad contratada y espacios compartidos. Se diferencia de Sepúlveda (acceso a una visita) y Pedraza (recorrido fotográfico). La ficha permite preparar una estancia, no solo pedir presupuesto."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "En la descripción de la habitación doble, indica que el desayuno se consulta aparte. No cambies la tarifa.",
-      "guide": "cambiar-fotos"
+      "guide": "textos-servicios"
     }
   },
   {
@@ -167,14 +171,18 @@
       "cuellar"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.segovia.es/portal/segovia-si/comercio",
-        "docs/investigacion-local-realizada.md#segovia"
+        "docs/investigacion-local-realizada.md#segovia",
+        "docs/revision-local-2026-12-03.md#segovia",
+        "Comercio con servicios: comparación de ofertas, alcance y acción de contacto. Se diferencia de Cuéllar (corregir información dispersa) y Ayllón (elegir una primera estructura). Incluye fichas de peluquería y prueba de comprensión desde móvil."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "Cambia el precio de «Corte y peinado» a 22 € y conserva el resto de la ficha.",
@@ -260,18 +268,22 @@
       "la-granja"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.turismocastillayleon.com/es/patrimonio-cultura/aranda-duero",
-        "docs/investigacion-local-realizada.md#aranda-de-duero"
+        "docs/investigacion-local-realizada.md#aranda-de-duero",
+        "docs/revision-local-2026-12-03.md#aranda-de-duero",
+        "Restauración: carta, menú, grupos y separación de actividades externas. El contexto de bodegas se traduce en límites del servicio y preguntas para grupos; no se inventan colaboraciones ni paquetes."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "En el texto de «Menú del día», aclara que está disponible de lunes a viernes al mediodía. Mantén su precio.",
-      "guide": "cambiar-precios"
+      "guide": "textos-servicios"
     }
   },
   {
@@ -350,14 +362,18 @@
       "la-granja"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.sepulveda.es/aparcamientos",
-        "docs/investigacion-local-realizada.md#sepulveda"
+        "docs/investigacion-local-realizada.md#sepulveda",
+        "docs/revision-local-2026-12-03.md#sepulveda",
+        "Visita al negocio: entrada, aparcamiento y condiciones de acceso comprobables. El recurso municipal sirve para distinguir la entrada real del aparcamiento. No promete plazas, accesibilidad ni tiempos de llegada."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "Actualiza el horario del sábado a 10:00–14:00 en el apartado preparado de mi web.",
@@ -439,15 +455,19 @@
       "ayllon"
     ],
     "localReview": {
-      "approved": false,
+      "approved": true,
       "evidence": [
         "https://www.aytocuellar.es/empleo-y-desarrollo/empresas-y-comercios/",
         "https://www.aytocuellar.es/wp-content/uploads/2020/12/DIRECTORIO-EMPRESAS-DE-CUELLAR.pdf",
-        "docs/investigacion-local-realizada.md#cuellar"
+        "docs/investigacion-local-realizada.md#cuellar",
+        "docs/revision-local-2026-12-03.md#cuellar",
+        "Inventario de datos entre directorios, redes y la web propia. La antigüedad del directorio está explicada. El ejercicio de conservar/actualizar/retirar información es diferente de la comparación de servicios de Segovia."
       ],
       "checkedAt": "2026-10-18",
-      "status": "documented_pending_business_validation",
-      "remaining": "Contrastar la utilidad de la propuesta con un negocio real y revisar su solapamiento antes de aprobar la indexación."
+      "status": "editorially_reviewed",
+      "remaining": "Medir utilidad y rendimiento después del lanzamiento. La aprobación editorial no certifica indexación, posiciones ni ausencia de solapamiento en búsquedas reales.",
+      "editorialReviewedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-10-18"
     },
     "clientExample": {
       "prompt": "En la ficha «Lote de regalo», cambia la descripción por la composición que te indico y mantén la foto.",
@@ -455,4 +475,3 @@
     }
   }
 ]
-
