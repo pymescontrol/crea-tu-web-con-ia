@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {root, readConfig} = require('./lib/site');
 
-function exportSite() {
+function exportSite({cloudflarePages = false} = {}) {
   require('./build-site')();
   const config = readConfig();
   const destination = path.join(root, 'dist');
@@ -27,9 +27,14 @@ function exportSite() {
   if (!config.indexingEnabled) {
     fs.writeFileSync(path.join(destination, '_headers'), '/*\n  X-Robots-Tag: noindex, follow\n');
   }
+  if (cloudflarePages) require('./lib/cloudflare-pages')(destination, config);
   console.log('Salida pública en dist/: HTML, recursos y archivos para buscadores; sin fuentes ni documentación interna.');
   return destination;
 }
 
 module.exports = exportSite;
-if (require.main === module) exportSite();
+if (require.main === module) {
+  const args = process.argv.slice(2);
+  if (args.some(arg => arg !== '--cloudflare-pages')) throw new Error('Única opción admitida: --cloudflare-pages');
+  exportSite({cloudflarePages:args.includes('--cloudflare-pages')});
+}

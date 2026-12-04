@@ -363,3 +363,53 @@ test('portable export includes only public assets, a real 404 and the noindex he
   assert.equal(fs.existsSync(path.join(temp,'dist/_headers')),false);
   expectBuild(staging);
 });
+
+test('Cloudflare export uses served URLs and keeps pages.dev out of search without changing GitHub output', () => {
+  const config = {baseUrl:'https://example.com/', indexingEnabled:true};
+  const exportPages = () => {
+    const result = spawnSync(process.execPath, ['export-site.js','--cloudflare-pages'], {cwd:temp, encoding:'utf8'});
+    assert.equal(result.status,0,result.stderr);
+  };
+  try {
+    expectBuild(config);
+    const originalContact = read('contacto.html');
+    const originalPrivacy = read('privacidad.html');
+    exportPages();
+    assert.equal(read('contacto.html'),originalContact);
+    assert.equal(read('privacidad.html'),originalPrivacy);
+    assert.match(read('privacidad.html'),/mediante GitHub Pages/);
+    assert.match(read('dist/privacidad.html'),/mediante Cloudflare Pages/);
+    assert.match(read('dist/privacidad.html'),/https:\/\/www.cloudflare.com\/privacypolicy\//);
+    assert.equal(canonical(read('dist/contacto.html')),'https://example.com/contacto');
+    assert.equal(canonical(read('dist/index.html')),'https://example.com/');
+    assert.match(read('dist/plantilla-nicho.html'), /content="0; url=\.\/#localidades"/);
+    assert.match(read('dist/consultoria-vip.html'), /content="0; url=servicio"/);
+    const sitemap = [...read('dist/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
+    assert.equal(sitemap.length,23);
+    assert.ok(sitemap.every(url=>!new URL(url).pathname.endsWith('.html')));
+    for (const file of fs.readdirSync(path.join(temp,'dist'),{recursive:true}).filter(file=>file.endsWith('.html'))) {
+      const html = read('dist/'+file);
+      assert.doesNotMatch(html,/<meta property="og:url" content="[^"]*\.html"/);
+      for (const [,value] of html.matchAll(/(?:href|src)="([^"]*)"/g)) {
+        const href=value.replaceAll('&amp;','&');
+        if (/^(?:[a-z]+:|\/\/)/i.test(href)) continue;
+        const base=new URL(file==='index.html'?'':file.replace(/\.html$/,''),config.baseUrl);
+        const url=new URL(href,base);
+        assert.ok(!url.pathname.endsWith('.html'),file+': unnecessary redirect '+href);
+        const name=decodeURIComponent(url.pathname.slice(1));
+        const candidates=[name,name+'.html',name+'index.html'];
+        const target=candidates.find(p=>fs.existsSync(path.join(temp,'dist',p))&&fs.statSync(path.join(temp,'dist',p)).isFile());
+        assert.ok(target,file+': missing destination '+href);
+        if(url.hash) assert.ok(read('dist/'+target).includes(`id="${url.hash.slice(1)}"`),file+': missing fragment '+href);
+      }
+    }
+    const headers=read('dist/_headers');
+    assert.match(headers,/https:\/\/:project.pages.dev\/\*\n  X-Robots-Tag: noindex/);
+    assert.match(headers,/https:\/\/:version\.:project.pages.dev\/\*\n  X-Robots-Tag: noindex/);
+    assert.ok(!headers.startsWith('/*\n'));
+    expectBuild({...config,indexingEnabled:false});
+    exportPages();
+    assert.ok(read('dist/_headers').startsWith('/*\n  X-Robots-Tag: noindex, follow'));
+    assert.ok(!read('dist/sitemap.xml').includes('<loc>'));
+  } finally { expectBuild(staging); }
+});

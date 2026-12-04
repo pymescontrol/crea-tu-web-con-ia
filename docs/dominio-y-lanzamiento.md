@@ -15,7 +15,7 @@ La web utiliza **https://erestuweb.com/** y conserva la marca Pymes Control. Est
 
 ## Pendiente antes de cerrar el lanzamiento comercial
 
-1. Alojamiento compatible con la finalidad comercial. Las restricciones de GitHub Pages siguen pendientes de resolver; procedimiento preparado en [alojamiento-estatico.md](alojamiento-estatico.md). No se ha cambiado de proveedor.
+1. Alojamiento compatible con la finalidad comercial. Las restricciones de GitHub Pages siguen pendientes de resolver; procedimiento preparado en [alojamiento-estatico.md](alojamiento-estatico.md). El 4 de diciembre el titular confirmó su cuenta Cloudflare del plugin. Se ha preparado un modo de exportación específico para un proyecto Pages comercial separado; no se ha cambiado de proveedor.
 2. El titular confirma que todavía no está dado de alta. Resolver las obligaciones de inicio de actividad y facturación aplicables, y revisar la coincidencia del nombre solicitado con la identificación fiscal completa. La web no acredita un alta ni una revisión profesional de cumplimiento.
 3. Comprobar el sitio en el dominio tras el despliegue o traslado: recursos, enlaces, contacto, respuestas 404, certificado y redirecciones conservando rutas. El entorno bloquea el acceso HTTP directo al dominio; ese bloqueo no demuestra una caída. Las comprobaciones de navegador se realizan sobre los mismos archivos generados, no sobre el dominio público.
 4. Acordar la activación de indexación. Verificar la propiedad en Search Console con la cuenta del titular, enviar sitemap y solicitar revisión de URLs principales. Google decide rastreo, indexación y posiciones.

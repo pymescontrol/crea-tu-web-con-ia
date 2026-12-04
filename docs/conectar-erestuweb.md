@@ -21,6 +21,6 @@ El acceso HTTP directo al dominio y a github.io está bloqueado por la red de es
 
 ## Si cambia el alojamiento
 
-Ver [alojamiento-estatico.md](alojamiento-estatico.md). Mantener `https://erestuweb.com/` y las rutas evita una migración de URLs para Google. El registro del dominio puede seguir en DonDominio aunque cambien los DNS o el alojamiento. No copiar los destinos de GitHub al nuevo proveedor ni alterar registros de correo sin revisar la zona completa.
+Ver [alojamiento-estatico.md](alojamiento-estatico.md). Mantener `https://erestuweb.com/` conserva el dominio. Cloudflare Pages redirige las rutas .html a su equivalente sin extensión; la exportación específica adapta los enlaces y canonicals y ese comportamiento debe comprobarse durante el traslado. El registro del dominio puede seguir en DonDominio aunque cambien los DNS o el alojamiento. No copiar los destinos de GitHub al nuevo proveedor ni alterar registros de correo sin revisar la zona completa.
 
 Primero probar el nuevo alojamiento, después coordinar dominio y DNS y verificar HTTPS. Conservar una configuración de vuelta atrás. No retirar la asociación del dominio de Pages dejando el DNS apuntando a un destino abandonado.

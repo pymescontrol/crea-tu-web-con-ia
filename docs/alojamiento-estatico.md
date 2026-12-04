@@ -1,43 +1,82 @@
-# Preparación de alojamiento estático — 3 de diciembre de 2026
+# Traslado de la web comercial a Cloudflare Pages — 4 de diciembre de 2026
 
-## Motivo y estado
+## Estado y separación de servicios
 
-GitHub guarda el código y GitHub Pages sirve actualmente la web. La [documentación oficial de Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) limita su uso como alojamiento gratuito de negocios online y sitios dirigidos principalmente a facilitar transacciones comerciales o SaaS. Esta web capta encargos de creación web; no se da el punto por resuelto por carecer de carrito.
+El resumen aportado por el titular confirma una cuenta existente de Cloudflare con el Worker `pymes-control-pruebas` y su base D1. No consta un proyecto Pages para la web comercial. Se utilizará un proyecto separado: nombre propuesto **erestuweb-comercial**, sujeto a disponibilidad. Crear un proyecto no modifica el Worker, su base, Auth0 o los permisos de la GitHub App del piloto.
 
-Se ha preparado una copia portable; **no se ha migrado la web ni elegido una cuenta de destino**. Falta que el titular indique si dispone de Cloudflare o Netlify y facilite acceso mediante la autorización oficial del servicio, nunca mediante contraseñas en el chat.
+La web comercial sigue en GitHub Pages. **El traslado todavía no se ha ejecutado.** Este chat no tiene una sesión, conexión o credencial de Cloudflare y su red rechaza la API (CONNECT 403). La cuenta existente y los registros recibidos no equivalen a autorización técnica disponible en este entorno. No pedir claves por chat.
 
-## Paquete preparado
+GitHub Pages limita el alojamiento gratuito de sitios principalmente orientados a transacciones comerciales. El repositorio puede permanecer en GitHub y Cloudflare servir la web. El plan Free de Workers figura en el resumen del titular; la facturación actual de la cuenta no se ha consultado. No contratar un plan de pago por defecto ni prometer gratuidad indefinida.
+
+## Crear el proyecto con integración Git
+
+Elegir **Pages con integración Git desde el principio**. Un proyecto creado por Direct Upload no puede convertirse luego a integración Git. La conexión de GitHub que solicite Cloudflare es independiente de la GitHub App del plugin: autorizar únicamente el repositorio comercial necesario.
+
+| Campo | Valor preparado |
+| --- | --- |
+| Proyecto propuesto | erestuweb-comercial |
+| Repositorio | pymescontrol/crea-tu-web-con-ia |
+| Rama de producción | main |
+| Framework | None / ninguno |
+| Directorio raíz | raíz del repositorio |
+| Comando de construcción | node --test tests/site.test.js && node export-site.js --cloudflare-pages |
+| Directorio de salida | dist |
+| Versión de Node | 22, mediante NODE_VERSION si el panel lo requiere |
+
+No se necesitan claves del plugin, Functions, D1, Auth0 ni su wrangler.json. No activar analítica o funciones adicionales sin revisar su efecto en privacidad.
+
+## Exportación preparada y diferencias de URLs
 
 ```sh
-node export-site.js
+node export-site.js --cloudflare-pages
 ```
 
-Salida: `dist/`. Contiene solo HTML, recursos públicos, robots, sitemap, una página 404 y la cabecera noindex mientras esté desactivada la indexación. Excluye Git, fuentes, configuración interna, documentación y CNAME de Pages. La carpeta se regenera y no se versiona.
+La salida `dist/` contiene 29 páginas y un 404, recursos públicos, robots, sitemap y `_headers`. Excluye código fuente, documentación interna, configuración, Git y CNAME. La política de privacidad de esta salida identifica Cloudflare; la generación normal que todavía sirve GitHub mantiene GitHub Pages.
 
-Para integración Git en un alojamiento compatible: comando de construcción `node export-site.js`, directorio de publicación `dist`. El repositorio y las rutas de la web se conservan. Una alternativa de carga manual debe recibir el contenido de dist, sin añadir un nivel de carpeta alrededor.
+Cloudflare Pages redirige automáticamente `/contacto.html` a `/contacto`. La exportación específica adapta enlaces, canonical, og:url, sitemap y alias a URLs sin extensión, conservando consultas y fragmentos. Los archivos siguen llamándose .html porque así los sirve Pages. El dominio se conserva; las rutas antiguas con extensión deberán redirigir a su equivalente. No crear una redirección inversa hacia .html.
 
-## Opción preparada: Cloudflare Pages
+Mientras `indexingEnabled` sea false, `_headers` añade noindex a todas las rutas. Incluso cuando se active la web principal, se conservan reglas noindex para el dominio de producción pages.dev y sus previews. Mantener el dominio propio como canonical. El sitemap sigue vacío durante esta revisión.
 
-Su documentación indica que las solicitudes de recursos estáticos son gratuitas e ilimitadas tanto en planes gratuitos como de pago; esto no convierte todas sus funciones o servicios futuros en gratuitos. Antes de activar la cuenta se revisan los términos y límites del plan aplicables al proyecto, sin contratar prestaciones de pago por defecto.
+La exportación genérica `node export-site.js` conserva el comportamiento anterior para otros alojamientos. El ZIP preparado para Cloudflare es una copia de revisión, no una indicación para crear el proyecto por Direct Upload.
 
-Para usar **erestuweb.com**, sin www, Pages requiere una zona en la misma cuenta de Cloudflare y delegar los servidores DNS a Cloudflare. No basta con sustituir el ANAME de DonDominio por un destino pages.dev. Un subdominio como www permite DNS externo, pero no se cambiará el dominio principal solo para evitar ese paso.
+## Probar antes de cambiar el dominio
 
-Secuencia de traslado una vez elegida la cuenta:
+1. Crear el proyecto y dejar terminar el despliegue. Anotar la URL pages.dev que asigne Cloudflare; no inventarla.
+2. Verificar páginas generales, guías, localidades, recursos y formulario sin enviar consultas de prueba. Comprobar el 404 real de una ruta inexistente.
+3. Verificar redirecciones de .html, canonical sin extensión, consultas y fragmentos; probar las diez descargas.
+4. Confirmar noindex en HTML y cabeceras, sitemap vacío y ausencia de fuentes/documentos internos en el alojamiento.
 
-1. Crear el proyecto e importar el repositorio autorizado o cargar dist. Mantener noindex durante la prueba.
-2. Comprobar en el destino de revisión las 29 páginas y el 404, recursos, formulario, enlaces y rutas. No indexar la dirección de revisión.
-3. Exportar o copiar la zona DNS completa desde DonDominio. Revisar especialmente MX, SPF, otros TXT y todos los registros que se utilicen para correo. La importación automática debe contrastarse, no darse por completa.
-4. Añadir erestuweb.com a la cuenta y revisar la zona antes de cambiar los servidores DNS. Mantener los destinos actuales de GitHub durante la transición si todavía no se ha asociado Pages.
-5. Asociar el dominio y www desde el panel de Pages y coordinar los cambios DNS que indique el proveedor. No inventar los servidores asignados ni crear únicamente un CNAME sin la asociación de dominio.
-6. Verificar resolución, HTTPS, redirección de www y rutas, formularios y 404 reales en el dominio. Conservar los destinos anteriores para poder volver atrás mientras se verifica.
-7. Actualizar la política de privacidad para identificar el alojamiento efectivo. Retirar la publicación anterior solo cuando la transición esté comprobada y no queden DNS apuntando a una asociación liberada.
+Los tests de exportación pasan localmente; no sustituyen esa comprobación en Cloudflare.
 
-No se ha cambiado ningún servidor DNS desde esta tarea. DonDominio puede seguir siendo el registrador.
+## Conectar erestuweb.com conservando DonDominio como registrador
 
-## Fuentes consultadas el 3 de diciembre de 2026
+Para el dominio raíz sin www, Pages requiere una zona en la misma cuenta Cloudflare y delegación de servidores DNS a Cloudflare. Cambiar solo el ANAME de DonDominio no basta. El resumen del otro chat se completa con esta condición.
 
-- [Límites de GitHub Pages](https://github.com/github/docs/blob/main/content/pages/getting-started-with-github-pages/github-pages-limits.md).
-- [Precios de recursos estáticos de Pages](https://developers.cloudflare.com/pages/functions/pricing/), leído en el repositorio oficial cloudflare/cloudflare-docs, rama production.
-- [Dominios personalizados de Pages](https://developers.cloudflare.com/pages/configuration/custom-domains/), leído en el mismo repositorio oficial.
+1. Obtener la zona DNS actual completa en DonDominio, incluyendo MX, TXT de SPF/DKIM/DMARC y los hosts de correo que se utilicen. La lista compartida en diciembre es una referencia histórica, no una copia actual verificada.
+2. Consultar si DNSSEC está activo y existen registros DS. Si está activo, seguir el procedimiento oficial de migración antes de cambiar los servidores; no reutilizar DS anteriores con una zona diferente.
+3. Crear la zona e inspeccionar los registros importados. Mantener los hosts de correo en DNS-only. Conservar durante la transición los destinos actuales de GitHub hasta coordinar el corte.
+4. Asociar el dominio y www desde Pages y realizar la delegación/registros según los valores realmente asignados. No inventar nombres de servidor ni crear únicamente un CNAME sin la asociación del dominio.
+5. Configurar la redirección de www a `https://erestuweb.com`, conservando ruta y consulta, mediante una regla del dominio. Asociar ambos nombres al proyecto no garantiza esa redirección; `_redirects` no admite reglas basadas en otro dominio.
+6. Verificar propagación, certificado, HTTPS, redirecciones, rutas antiguas, formulario, 404 y correo. Revisar DNSSEC y activarlo correctamente en la nueva configuración cuando corresponda.
 
-La documentación de Netlify no se pudo consultar por la restricción de red. No se atribuye una verificación de sus condiciones o límites a esta revisión.
+No se ha cambiado ningún servidor DNS desde este chat.
+
+## Vuelta atrás y cierre
+
+Conservar el despliegue de GitHub y su asociación del dominio durante la comprobación inicial. Si se necesita volver, restaurar los registros hacia GitHub en el DNS activo; restaurar nameservers es una operación distinta, con sus tiempos y comprobaciones DNSSEC. No liberar una asociación mientras sigan existiendo DNS apuntando a ella.
+
+Tras el primer despliegue de producción correcto en Pages, las siguientes versiones pueden volver a otro despliegue de producción anterior que continúe disponible. Las previews no sirven como destino de rollback de producción.
+
+Retirar la publicación anterior cuando el corte esté comprobado. Mantener noindex hasta decidir el lanzamiento e iniciar Search Console en el dominio definitivo. No se garantiza fecha de indexación ni posición.
+
+## Fuentes oficiales consultadas
+
+Documentación Cloudflare leída en el repositorio oficial `cloudflare/cloudflare-docs`, rama production, el 4 de diciembre de 2026:
+
+- [Integración Git](https://developers.cloudflare.com/pages/configuration/git-integration/) y [Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/).
+- [Rutas de Pages](https://developers.cloudflare.com/pages/configuration/serving-pages/) y [cabeceras](https://developers.cloudflare.com/pages/configuration/headers/).
+- [Dominios personalizados](https://developers.cloudflare.com/pages/configuration/custom-domains/) y [redirecciones](https://developers.cloudflare.com/pages/configuration/redirects/).
+- [Servidores DNS y DNSSEC](https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/).
+- [Rollback](https://developers.cloudflare.com/pages/configuration/rollbacks/).
+
+El 3 de diciembre se consultaron también los [límites de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) y los [precios de recursos estáticos de Pages](https://developers.cloudflare.com/pages/functions/pricing/). No se ha revisado la facturación de la cuenta desde este chat.

@@ -26,6 +26,8 @@ Sin dependencias de aplicación. Node.js para generar y probar.
 node build-site.js
 node --test tests/site.test.js
 node export-site.js
+# Para Cloudflare Pages:
+node export-site.js --cloudflare-pages
 ```
 
 Editar fuentes y regenerar:
@@ -48,7 +50,7 @@ Editar fuentes y regenerar:
 
 El formulario admite `?pagina=riaza` o `?guia=cambiar-fotos`, ignora identificadores desconocidos y prepara localmente una consulta para WhatsApp. Solo al abrir el enlace se comparte el texto con ese servicio; el usuario revisa y decide si envía el mensaje. Sin JavaScript o si falla su carga, el formulario permanece desactivado y se ofrecen enlaces directos de contacto. No envía datos al alojamiento, no guarda los campos y no cobra.
 
-`export-site.js` genera `dist/` con los archivos públicos, una página 404 y la cabecera noindex mientras la indexación esté desactivada. No incluye fuentes, documentación interna ni CNAME de GitHub. Es una salida regenerable, ignorada por Git, para un alojamiento estático compatible; crearla no cambia el alojamiento.
+`export-site.js` genera `dist/` con los archivos públicos, una página 404 y la cabecera noindex mientras la indexación esté desactivada. No incluye fuentes, documentación interna ni CNAME de GitHub. Es una salida regenerable, ignorada por Git, para un alojamiento estático compatible; crearla no cambia el alojamiento. El modo `--cloudflare-pages` adapta las URLs sin extensión, conserva noindex en pages.dev y cambia la identificación del alojamiento solo en la privacidad exportada.
 
 Los comandos antiguos generate-nichos.js y generate-sitemap.js ejecutan la generación completa. lib/retiradas.js retira únicamente las 110 salidas antiguas enumeradas. Las pruebas trabajan en una copia temporal: validan enlaces, fragmentos, formulario, oferta, retirada, indexación y repetibilidad. No certifican resultados en Google.
 
@@ -60,7 +62,7 @@ El dominio utiliza `baseUrl: "https://erestuweb.com/"` y el archivo `CNAME`. La 
 
 Las diez localidades tienen revisión editorial documentada en `docs/revision-local-2026-12-03.md`. Sus fuentes de octubre no se presentan como una investigación externa nueva de diciembre. La aprobación editorial no certifica resultados de Google. `indexingEnabled` sigue en `false`.
 
-El titular confirmó teléfono y WhatsApp como canales y solicitó el nombre público Francisco David Vargas. El correo existente se conserva como contacto legal. Confirmó también que aún no está dado de alta; revisar obligaciones de inicio e identificación fiscal antes de operar. El alojamiento comercial sigue pendiente por las restricciones de GitHub Pages. Véanse `docs/dominio-y-lanzamiento.md` y `docs/alojamiento-estatico.md`.
+El titular confirmó teléfono y WhatsApp como canales y solicitó el nombre público Francisco David Vargas. El correo existente se conserva como contacto legal. Confirmó también que aún no está dado de alta; revisar obligaciones de inicio e identificación fiscal antes de operar. El alojamiento comercial sigue pendiente por las restricciones de GitHub Pages. El titular confirmó una cuenta existente de Cloudflare para el plugin; el proyecto Pages comercial se prepara por separado. Véanse `docs/dominio-y-lanzamiento.md` y `docs/alojamiento-estatico.md`.
 
 Cuando se acuerde activar la indexación tras revisar el lanzamiento:
 
