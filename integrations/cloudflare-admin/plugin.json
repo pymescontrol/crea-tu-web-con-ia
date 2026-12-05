@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "erestuweb-cloudflare-admin",
+  "version": "0.1.0",
+  "description": "Conexión privada del propietario de EresTuWeb al servidor MCP oficial de Cloudflare. Requiere autorización OAuth individual.",
+  "author": {
+    "name": "Francisco David Vargas"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cloudflare — EresTuWeb",
+        "shortDescription": "Gestión privada de alojamiento",
+        "longDescription": "Conexión privada para consultar y gestionar el alojamiento de EresTuWeb mediante el servidor oficial de Cloudflare y autorización OAuth. No es el plugin de edición de clientes. Los permisos reales se eligen al conectar. Su creación no configura Cloudflare ni concede acceso por sí sola.",
+        "developerName": "Francisco David Vargas",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "defaultPrompt": "Consulta el estado de erestuweb-comercial sin modificar el plugin de clientes, D1, Auth0 ni DNS."
+      }
+    }
+  }
+}
+

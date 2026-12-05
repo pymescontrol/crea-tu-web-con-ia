@@ -1,27 +1,27 @@
-# Traslado de la web comercial a Cloudflare Pages — 4 de diciembre de 2026
+# Traslado de la web comercial a Cloudflare Pages — actualizado el 5 de diciembre de 2026
 
 ## Estado y separación de servicios
 
-El resumen aportado por el titular confirma una cuenta existente de Cloudflare con el Worker `pymes-control-pruebas` y su base D1. No consta un proyecto Pages para la web comercial. Se utilizará un proyecto separado: nombre propuesto **erestuweb-comercial**, sujeto a disponibilidad. Crear un proyecto no modifica el Worker, su base, Auth0 o los permisos de la GitHub App del piloto.
+La cuenta existente de Cloudflare conserva el Worker `pymes-control-pruebas` y su base D1. Ya se creó el proyecto Pages separado **erestuweb-comercial**, conectado a `main` de este repositorio. La [copia provisional](https://erestuweb-comercial.pages.dev/) funciona. No se modificaron el Worker, D1, Auth0 ni la GitHub App del piloto. Los identificadores y las verificaciones están en [CONTINUIDAD.md](CONTINUIDAD.md).
 
-La web comercial sigue en GitHub Pages. **El traslado todavía no se ha ejecutado.** Este chat no tiene una sesión, conexión o credencial de Cloudflare y su red rechaza la API (CONNECT 403). La cuenta existente y los registros recibidos no equivalen a autorización técnica disponible en este entorno. No pedir claves por chat.
+El dominio comercial sigue apuntando al alojamiento anterior de GitHub Pages. **Falta migrar el dominio, no crear el proyecto Pages.** La publicación mediante GitHub quedó configurada; las siguientes versiones de `main` se construyen en Cloudflare sin iniciar sesión manualmente en su panel. La autorización del complemento administrativo de Cloudflare se comprueba por separado; no pedir claves por chat.
 
 GitHub Pages limita el alojamiento gratuito de sitios principalmente orientados a transacciones comerciales. El repositorio puede permanecer en GitHub y Cloudflare servir la web. El plan Free de Workers figura en el resumen del titular; la facturación actual de la cuenta no se ha consultado. No contratar un plan de pago por defecto ni prometer gratuidad indefinida.
 
-## Crear el proyecto con integración Git
+## Configuración guardada con integración Git
 
-Elegir **Pages con integración Git desde el principio**. Un proyecto creado por Direct Upload no puede convertirse luego a integración Git. La conexión de GitHub que solicite Cloudflare es independiente de la GitHub App del plugin: autorizar únicamente el repositorio comercial necesario.
+Se eligió **Pages con integración Git desde el principio**. No crear un duplicado mediante Direct Upload. La conexión oficial de Cloudflare a GitHub es independiente de la GitHub App del plugin y está limitada a este repositorio.
 
-| Campo | Valor preparado |
+| Campo | Valor guardado |
 | --- | --- |
-| Proyecto propuesto | erestuweb-comercial |
+| Proyecto | erestuweb-comercial |
 | Repositorio | pymescontrol/crea-tu-web-con-ia |
 | Rama de producción | main |
 | Framework | None / ninguno |
 | Directorio raíz | raíz del repositorio |
 | Comando de construcción | node --test tests/site.test.js && node export-site.js --cloudflare-pages |
 | Directorio de salida | dist |
-| Versión de Node | 22, mediante NODE_VERSION si el panel lo requiere |
+| Versión de Node | NODE_VERSION=22 en producción y previews |
 
 No se necesitan claves del plugin, Functions, D1, Auth0 ni su wrangler.json. No activar analítica o funciones adicionales sin revisar su efecto en privacidad.
 
@@ -46,7 +46,7 @@ La exportación genérica `node export-site.js` conserva el comportamiento anter
 3. Verificar redirecciones de .html, canonical sin extensión, consultas y fragmentos; probar las diez descargas.
 4. Confirmar noindex en HTML y cabeceras, sitemap vacío y ausencia de fuentes/documentos internos en el alojamiento.
 
-Los tests de exportación pasan localmente; no sustituyen esa comprobación en Cloudflare.
+Comprobado el 5 de diciembre: 15 tests locales correctos, 30 páginas y 4 recursos públicos responden; noindex en HTML y cabeceras, sitemap vacío, 404 real, fuentes no expuestas y redirección de contacto conservando consulta. También se probó el formulario sin enviar mensajes. Repetir las comprobaciones pertinentes tras futuros cambios; el procedimiento reproducible está en `scripts/verify-publication.mjs`.
 
 ## Conectar erestuweb.com conservando DonDominio como registrador
 
@@ -80,3 +80,4 @@ Documentación Cloudflare leída en el repositorio oficial `cloudflare/cloudflar
 - [Rollback](https://developers.cloudflare.com/pages/configuration/rollbacks/).
 
 El 3 de diciembre se consultaron también los [límites de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) y los [precios de recursos estáticos de Pages](https://developers.cloudflare.com/pages/functions/pricing/). No se ha revisado la facturación de la cuenta desde este chat.
+

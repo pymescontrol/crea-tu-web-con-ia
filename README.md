@@ -1,6 +1,8 @@
 # Pymes Control — Tu web. Tu control.
 
-Web comercial de Pymes Control en https://erestuweb.com/. Revisión del 3 de diciembre de 2026.
+Web comercial de Pymes Control en https://erestuweb.com/. Continuidad y alojamiento revisados el 5 de diciembre de 2026.
+
+Para continuar desde otro chat, leer primero [AGENTS.md](AGENTS.md) y [docs/CONTINUIDAD.md](docs/CONTINUIDAD.md). La web provisional está publicada en [Cloudflare Pages](https://erestuweb-comercial.pages.dev/), con integración automática de `main`. El dominio continúa con su alojamiento anterior hasta autorizar la migración. La indexación sigue desactivada.
 
 - 10 guías explicativas nuevas: precios, fotos, textos, horarios, catálogo, primer negocio, coste, búsquedas locales, diseño y conexión.
 - 10 localidades conservadas, con ejemplos de edición propios: Riaza, Segovia, Aranda de Duero, Sepúlveda, Cuéllar, El Espinar, La Granja, Ayllón, Pedraza y Soria.
@@ -62,7 +64,7 @@ El dominio utiliza `baseUrl: "https://erestuweb.com/"` y el archivo `CNAME`. La 
 
 Las diez localidades tienen revisión editorial documentada en `docs/revision-local-2026-12-03.md`. Sus fuentes de octubre no se presentan como una investigación externa nueva de diciembre. La aprobación editorial no certifica resultados de Google. `indexingEnabled` sigue en `false`.
 
-El titular confirmó teléfono y WhatsApp como canales y solicitó el nombre público Francisco David Vargas. El correo existente se conserva como contacto legal. Confirmó también que aún no está dado de alta; revisar obligaciones de inicio e identificación fiscal antes de operar. El alojamiento comercial sigue pendiente por las restricciones de GitHub Pages. El titular confirmó una cuenta existente de Cloudflare para el plugin; el proyecto Pages comercial se prepara por separado. Véanse `docs/dominio-y-lanzamiento.md` y `docs/alojamiento-estatico.md`.
+El titular confirmó teléfono y WhatsApp como canales y solicitó el nombre público Francisco David Vargas. El correo existente se conserva como contacto legal. Confirmó también que aún no está dado de alta; revisar obligaciones de inicio e identificación fiscal antes de operar. El proyecto separado de Cloudflare Pages `erestuweb-comercial` ya sirve la copia provisional; falta migrar el dominio y revisar el lanzamiento. Véanse `docs/CONTINUIDAD.md`, `docs/dominio-y-lanzamiento.md` y `docs/alojamiento-estatico.md`.
 
 Cuando se acuerde activar la indexación tras revisar el lanzamiento:
 
@@ -72,4 +74,5 @@ Cuando se acuerde activar la indexación tras revisar el lanzamiento:
 - Contacto, aviso legal, privacidad, condiciones y alias quedan fuera.
 
 El sitio comercial se publica por separado de la demo de clientes y del servicio de edición. Esta revisión no modifica ninguno de los plugins ni los permisos de sus repositorios.
+
 
