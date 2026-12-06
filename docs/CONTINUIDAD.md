@@ -1,4 +1,4 @@
-# Continuidad de EresTuWeb — 5 de diciembre de 2026
+# Continuidad de EresTuWeb — actualizado el 6 de diciembre de 2026
 
 Este documento permite continuar desde otra conversación o entorno sin recuperar el historial anterior. No contiene credenciales. Tener el documento no concede acceso: el nuevo chat debe disponer de las conexiones autorizadas de la misma cuenta.
 
@@ -34,7 +34,7 @@ La aplicación oficial **Cloudflare Workers and Pages**, instalación GitHub `18
 
 El primer despliegue correcto utilizó el commit `a530f31f6ff660b77c791f539704f3abef6abab6`. ID: `a6da3788-0eb2-4a3c-a644-a6b4c16d88c5`; [copia de ese despliegue](https://a6da3788.erestuweb-comercial.pages.dev/). GitHub registró la comprobación **Cloudflare Pages: success**.
 
-Los próximos commits en `main` deben activar una construcción sin iniciar sesión manualmente en Cloudflare y sin utilizar este portátil. Antes de anunciar una versión, consultar la comprobación Cloudflare Pages del commit exacto y el contenido publicado. Una conexión Git habilitada y un primer despliegue no prueban por sí solos un evento posterior; registrar abajo la comprobación del siguiente commit.
+La publicación automática tras un commit posterior quedó comprobada: `da24cf81e7b967a11cf4efda67ad474002d7eac2` activó Cloudflare sin intervención manual en su panel. Check `145638184770`, resultado `completed / success`, despliegue `e4e4d4c6-f1c4-490a-8b3b-495f4ccc1cb6`, [copia publicada](https://e4e4d4c6.erestuweb-comercial.pages.dev/). Antes de anunciar futuras versiones, consultar la comprobación del commit exacto; no repetir todas las pruebas ya superadas si no hay cambios que lo justifiquen.
 
 ## 3. Cómo continuar desde otro chat
 
@@ -44,7 +44,7 @@ Los próximos commits en `main` deben activar una construcción sin iniciar sesi
 4. Recuperar las fuentes mediante el acceso autorizado de GitHub; modificar la fuente correspondiente, regenerar, probar y revisar el cambio. Publicar el commit autorizado. Cloudflare realizará la construcción.
 5. Para cambios de la web comercial no se requiere una contraseña de Cloudflare en el chat. La integración Git realiza la publicación. Una revocación, expiración o política del proveedor puede exigir renovar una conexión; ningún documento elimina esa comprobación.
 
-El GitHub MCP de esta sesión accede al repositorio comercial, pero devolvió 404 al intentar leer el repositorio privado del servidor. GitHub CLI sí pudo guardar ese respaldo con la autorización existente en el portátil. **No se ha comprobado aún el acceso al respaldo privado desde un entorno nuevo**. Si hace falta trabajar allí, autorizar solo ese repositorio en la conexión/entorno correspondiente; no dar acceso global.
+El GitHub MCP de esta sesión accede al repositorio comercial, pero devolvió 404 al intentar leer el repositorio privado del servidor. GitHub CLI sí pudo guardar ese respaldo con la autorización existente en el portátil. **El 6 de diciembre, otro chat independiente también recibió 404 con la conexión GitHub al leer ese respaldo privado**. Si hace falta trabajar allí, autorizar solo ese repositorio en la conexión/entorno correspondiente; no dar acceso global.
 
 ## 4. Administración de Cloudflare desde ChatGPT
 
@@ -90,18 +90,27 @@ Comprobado:
 
 - Acceso de GitHub a este repositorio y última versión de `main` al preparar el despliegue.
 - 15 pruebas locales de la versión `a530f31` superadas y exportación específica de Pages correcta.
-- Primer despliegue y dirección provisional reales; publicación automática marcada activa en Cloudflare.
+- Primer despliegue y dirección provisional reales; publicación automática activa y comprobada con el commit posterior `da24cf81e7b967a11cf4efda67ad474002d7eac2`.
 - HTTP del 5 de diciembre de 2026: 30 páginas y 4 recursos correctos; noindex en HTML/cabeceras; sitemap vacío; rutas internas privadas no servidas; redirección de contacto conserva consulta; privacidad identifica Cloudflare.
 - Formulario probado en el navegador: prepara el enlace de WhatsApp y avisa que no se ha enviado. No se enviaron mensajes.
 - Servidor del plugin responde sano; respaldo privado de su código realizado sin despliegue.
 
 Pendiente:
 
-- Confirmar un despliegue automático provocado por el commit de continuidad y registrar su ID/check.
 - Activar OAuth del complemento administrativo y comprobar las herramientas desde otro chat.
 - Comprobar acceso al respaldo privado del servidor desde la conexión/entorno reutilizable.
-- Prueba independiente desde un chat nuevo; no afirmar que ya está realizada.
+- Completar la prueba de Cloudflare cuando exista la conexión autenticada. El chat independiente ya verificó lectura comercial y estado del despliegue, pero no dispone de herramientas de Cloudflare.
 - Conectar el dominio a Pages cuando se coordine y autorice la migración DNS; mantener noindex hasta autorizar el lanzamiento.
 - No existe una autorización persistente nueva de administración Auth0 en este trabajo. Su panel y el acceso individual del cliente no son lo mismo.
+
+## 8. Comprobación independiente del 6 de diciembre
+
+Se abrió el chat de verificación `01a24b0c-1635-7460-9f81-5f4a84225a83`, sin el historial original, sin navegador, sin credenciales locales y sin archivos de otro chat. Mediante GitHub pudo leer HEAD `da24cf81e7b967a11cf4efda67ad474002d7eac2`, `AGENTS.md`, este documento y la comprobación Cloudflare Pages correcta del commit.
+
+La lectura del respaldo privado devolvió 404 y no aparecieron herramientas administrativas de Cloudflare. El propietario también probó el complemento en otro chat y obtuvo el mismo resultado de herramientas ausentes. No confundir la ficha visible del complemento con una conexión OAuth efectiva. El paquete contiene el servidor remoto, pero no se ha verificado su registro como conexión alojada de ChatGPT. El siguiente paso es completar ese registro/autorización oficial; la configuración local de Codex no resuelve por sí sola el uso desde móvil/nube.
+
+El navegador compartido seguía en la cuenta de cliente de pruebas y el cambio a la cuenta del propietario no se confirmó. Resolver ese acceso antes de configurar conexiones; no crear el complemento administrativo en la cuenta del cliente. El bloqueo del navegador es independiente de la prueba de herramientas ausentes.
+
+El chat independiente se ejecutó en un anfitrión local con conexiones remotas: acredita recuperación desde otro chat, **no** una ejecución completa con el portátil apagado. El entorno de nube guardado queda disponible, pero esa comprobación completa sigue pendiente.
 
 No se garantiza que cualquier chat, cuenta o dispositivo reciba herramientas automáticamente ni que los proveedores nunca pidan reautenticación. La continuidad del código, la publicación Git y el acceso OAuth son tres comprobaciones distintas.
