@@ -100,7 +100,7 @@ Pendiente:
 - Activar OAuth del complemento administrativo y comprobar las herramientas desde otro chat.
 - Comprobar acceso al respaldo privado del servidor desde la conexión/entorno reutilizable.
 - Completar la prueba de Cloudflare cuando exista la conexión autenticada. El chat independiente ya verificó lectura comercial y estado del despliegue, pero no dispone de herramientas de Cloudflare.
-- Conectar el dominio a Pages cuando se coordine y autorice la migración DNS; mantener noindex hasta autorizar el lanzamiento.
+- Revisar en Search Console la indexación efectiva tras el lanzamiento (véase la última sección).
 - No existe una autorización persistente nueva de administración Auth0 en este trabajo. Su panel y el acceso individual del cliente no son lo mismo.
 
 ## 8. Comprobación independiente del 6 de diciembre
@@ -114,3 +114,11 @@ El navegador compartido seguía en la cuenta de cliente de pruebas y el cambio a
 El chat independiente se ejecutó en un anfitrión local con conexiones remotas: acredita recuperación desde otro chat, **no** una ejecución completa con el portátil apagado. El entorno de nube guardado queda disponible, pero esa comprobación completa sigue pendiente.
 
 No se garantiza que cualquier chat, cuenta o dispositivo reciba herramientas automáticamente ni que los proveedores nunca pidan reautenticación. La continuidad del código, la publicación Git y el acceso OAuth son tres comprobaciones distintas.
+
+## Traslado y lanzamiento del 12 de diciembre de 2026
+
+- `https://erestuweb.com/` pasó de GitHub Pages al proyecto gratuito Cloudflare Pages `erestuweb-comercial`, con despliegue automático desde `main`. Se mantiene DonDominio como registrador. No se desconectó el despliegue anterior durante el corte.
+- Se cotejó la zona DNS antes de delegar a `albert.ns.cloudflare.com` y `rachel.ns.cloudflare.com`; se añadió el CNAME de `bbdd` que faltaba y no había DS ni MX. Se conservaron SPF, comodín y destinos de correo y FTP. No se cambiaron el Worker, D1 ni Auth0.
+- Se asociaron ambos nombres al proyecto. HTTPS devuelve 200 en el dominio principal; `www` devuelve 301, por HTTP y HTTPS, conservando ruta y consulta. Las páginas principales, CSS, canonical y 404 se comprobaron en producción. El formulario preparó la consulta sin enviar ningún mensaje.
+- Tras verificar el dominio, se habilitó indexación en el commit `a48fa895dedcc7be1f09ed990ba3a6a43de9228a`. El dominio publicado entrega `index, follow` en la portada; el subdominio de Pages sigue entregando `X-Robots-Tag: noindex, follow`. El sitemap devuelve 200 con 23 URL del dominio principal.
+- Search Console verificó la propiedad mediante un TXT independiente y leyó el sitemap con estado «Correcto»: 23 páginas descubiertas. Descubiertas no significa indexadas. La inclusión en los resultados queda pendiente de Google.
