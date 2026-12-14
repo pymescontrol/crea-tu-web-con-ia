@@ -127,3 +127,5 @@ No se garantiza que cualquier chat, cuenta o dispositivo reciba herramientas aut
 
 - La web comercial pasa a mostrar EresTuWeb en navegación, textos, guías, páginas locales y metadatos. «Complemento de edición» describe la conexión de ChatGPT sin cambiar su nombre interno, sus permisos ni sus servicios.
 - Se actualizan las fuentes que usa Cloudflare Pages; no cambian la oferta, el titular legal, la configuración, los 23 enlaces del sitemap ni la indexación ya autorizada. Pruebas locales: 15 correctas.
+
+- La portada explica el dictado o texto con un precio antes/después, la activación por enlace y la ayuda a petición para cambios grandes. Solo se cambian textos y presentación; no cambia el alta real ni las conexiones.

@@ -29,3 +29,17 @@
 
 
 .form fieldset{border:0;padding:0;margin:0;min-width:0}.form fieldset:disabled{opacity:.6}.form fieldset:disabled button{cursor:not-allowed}.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+
+/* En móvil, el ejemplo aparece antes del precio. */
+.home-hero .hero-grid{row-gap:1.55rem}
+.home-hero .hero-copy{grid-column:1;grid-row:1;align-self:end}
+.home-hero .hero-offer{grid-column:1;grid-row:2;align-self:start}
+.home-hero .conversation{grid-column:2;grid-row:1 / span 2;width:100%;margin:0}
+.home-hero .conversation-top{margin:0;font-size:clamp(1.08rem,2vw,1.28rem)}
+.home-hero .chat-label{font-size:.92rem;margin:1.15rem 0 .45rem}
+.home-hero .user-bubble{font-size:clamp(1.3rem,2.5vw,1.65rem);font-weight:750;line-height:1.3;margin:0}
+.home-hero .change-preview p{margin-bottom:0}
+.journey:has(>li:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.home-hero .hero-copy,.home-hero .conversation,.home-hero .hero-offer{grid-column:1;grid-row:auto}.home-hero .conversation{max-width:100%}}
+@media(max-width:560px){.journey:has(>li:nth-child(3):last-child){grid-template-columns:1fr}}

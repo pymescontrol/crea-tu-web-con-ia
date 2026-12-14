@@ -329,9 +329,13 @@ test('contact recognizes locality and guide links without trusting arbitrary que
 
 test('the offer explains assisted access, allowed content and separately priced design', () => {
   const home=read('index.html');
-  assert.match(home,/¿Quieres controlar tu web, cambiar precios e imágenes desde tu móvil sin pagar cuotas mensuales\?/);
+  assert.match(home,/Creamos tu web\. Tú la cambias con ChatGPT\./);
+  assert.match(home,/Pon el corte de pelo a 16 €/);
+  assert.match(home,/Te enviamos un enlace/);
+  assert.match(home,/Conservamos acceso con tu permiso/);
+  assert.doesNotMatch(home,/plugin|complemento de edición/i);
   assert.match(home,/Dominio aparte/);
-  assert.match(home,/Diseño posterior con presupuesto/);
+  assert.match(home,/Te damos presupuesto antes de hacer el trabajo/);
   const access=read('guias/conectar-chatgpt.html');
   assert.match(access,/conexión asistida/);
   assert.match(access,/asignación es la que determina/);
