@@ -1,7 +1,7 @@
 {
   "riaza": {
     "headline": "Web para alojamientos y pequeños negocios en Riaza",
-    "title": "Web para alojamientos en Riaza | Pymes Control",
+    "title": "Web para alojamientos en Riaza | EresTuWeb",
     "heading": "Una ficha que distinga dónde está el alojamiento y cómo se utiliza",
     "paragraphs": [
       "El directorio del Ayuntamiento de Riaza reúne hoteles, apartamentos, casas y otras modalidades de alojamiento. Sus fichas incluyen direcciones en Riaza, Madriguera, Becerril y Villacorta, entre otros lugares. Aparecer en un directorio de la zona no significa que todos los establecimientos estén en el mismo núcleo.",
@@ -20,7 +20,7 @@
   },
   "segovia": {
     "headline": "Web para comercios y servicios en Segovia",
-    "title": "Web para comercios y servicios en Segovia | Pymes Control",
+    "title": "Web para comercios y servicios en Segovia | EresTuWeb",
     "heading": "Decide qué necesita resolver tu web dentro de tu presencia comercial",
     "paragraphs": [
       "El área municipal Segovia Sí dedica un apartado al comercio, con iniciativas de dinamización y un recurso denominado «Digitaliza tu comercio». Ese contexto permite plantear la web como parte de la actividad del negocio, con una función concreta que tú puedas atender.",
@@ -34,11 +34,11 @@
     "sources": [
       {"label": "Ayuntamiento de Segovia: comercio y digitalización", "url": "https://www.segovia.es/portal/segovia-si/comercio"}
     ],
-    "scope": "Se ha verificado la existencia de los recursos municipales. No se atribuye participación en programas, ayudas, colaboración municipal ni resultados de ventas a Pymes Control."
+    "scope": "Se ha verificado la existencia de los recursos municipales. No se atribuye participación en programas, ayudas, colaboración municipal ni resultados de ventas a EresTuWeb."
   },
   "aranda-de-duero": {
     "headline": "Web para restaurantes en Aranda de Duero",
-    "title": "Web para restaurantes en Aranda de Duero | Pymes Control",
+    "title": "Web para restaurantes en Aranda de Duero | EresTuWeb",
     "heading": "Distingue la comida de las visitas y experiencias con las que puede combinarse",
     "paragraphs": [
       "La Junta de Castilla y León presenta Aranda de Duero por su patrimonio y sus bodegas subterráneas. Para un restaurante, ese contexto permite preparar una explicación útil para quien está organizando varios planes: qué ofrece el restaurante y qué debe contratar o confirmar por separado.",
@@ -56,7 +56,7 @@
   },
   "sepulveda": {
     "headline": "Web para negocios que reciben visitas en Sepúlveda",
-    "title": "Web para negocios en Sepúlveda: prepara la visita | Pymes Control",
+    "title": "Web para negocios en Sepúlveda: prepara la visita | EresTuWeb",
     "heading": "Separa la ubicación del negocio, el aparcamiento y el acceso a pie",
     "paragraphs": [
       "El Ayuntamiento de Sepúlveda publica un apartado de aparcamientos con referencias como Puente Grande, Los Caños o Subida a la Picota. Son puntos diferentes del lugar donde atiende cada negocio: enlazar un aparcamiento no explica por sí solo cuál es la entrada del establecimiento.",
@@ -74,7 +74,7 @@
   },
   "cuellar": {
     "headline": "Web para reunir la información de tu negocio en Cuéllar",
-    "title": "Web para comercios y profesionales en Cuéllar | Pymes Control",
+    "title": "Web para comercios y profesionales en Cuéllar | EresTuWeb",
     "heading": "Revisa lo que se dice de tu negocio antes de trasladarlo a la web",
     "paragraphs": [
       "El Ayuntamiento de Cuéllar ofrece un directorio de empresas descargable por actividades. El documento enlazado está alojado en una ruta de diciembre de 2020 y contiene campos como nombre, teléfono, dirección y municipio. Esa referencia resulta útil para revisar datos, pero no permite asumir que cada ficha siga vigente.",
@@ -93,7 +93,7 @@
   },
   "el-espinar": {
     "headline": "Web para profesionales que se desplazan en El Espinar",
-    "title": "Web de servicios a domicilio en El Espinar | Pymes Control",
+    "title": "Web de servicios a domicilio en El Espinar | EresTuWeb",
     "heading": "Explica la cobertura con localidades concretas y condiciones de desplazamiento",
     "paragraphs": [
       "Prodestur presenta un recorrido por el sur de Segovia que pasa por Villacastín, Zarzuela del Monte, Navas de San Antonio y El Espinar. Aunque estos lugares puedan formar parte de un mismo recorrido, eso no significa que un profesional de El Espinar trabaje en todos ellos.",
@@ -111,7 +111,7 @@
   },
   "la-granja": {
     "headline": "Web para actividades y servicios por cita en La Granja",
-    "title": "Web para actividades en La Granja | Pymes Control",
+    "title": "Web para actividades en La Granja | EresTuWeb",
     "heading": "Explica si el visitante observa, participa o contrata una sesión",
     "paragraphs": [
       "Las fichas de la Junta sobre la Real Fábrica de Cristales y el soplado de vidrio describen un entorno que reúne museo, producción artesanal y formación. Es un ejemplo local de por qué conviene distinguir experiencias que una persona puede interpretar de formas diferentes.",
@@ -130,7 +130,7 @@
   },
   "ayllon": {
     "headline": "Tu primera web para un pequeño negocio en Ayllón",
-    "title": "Tu primera web de negocio en Ayllón | Pymes Control",
+    "title": "Tu primera web de negocio en Ayllón | EresTuWeb",
     "heading": "Elige una primera web según cómo atiendes, no solo según tu sector",
     "paragraphs": [
       "El directorio de Ayllón reúne actividades como comercio, oficios, diseño y turismo rural, con direcciones también en Santa María de Riaza y Santibáñez de Ayllón. El Ayuntamiento ofrece además un procedimiento para autorizar la publicación de datos empresariales. La ficha de un directorio y una web propia cumplen funciones diferentes.",
@@ -148,7 +148,7 @@
   },
   "pedraza": {
     "headline": "Web escaparate para negocios visuales en Pedraza",
-    "title": "Web escaparate en Pedraza: fotos que explican | Pymes Control",
+    "title": "Web escaparate en Pedraza: fotos que explican | EresTuWeb",
     "heading": "Muestra lo que pertenece a tu negocio dentro del entorno de Pedraza",
     "paragraphs": [
       "La guía de la Junta presenta Pedraza mediante su conjunto histórico y su gastronomía de asados. Esa imagen del destino puede despertar interés, pero una fotografía de la villa no explica qué espacio, producto o servicio pertenece a un negocio concreto.",
@@ -166,7 +166,7 @@
   },
   "soria": {
     "headline": "Web para servicios profesionales en Soria",
-    "title": "Web para profesionales en Soria: alcance y consultas | Pymes Control",
+    "title": "Web para profesionales en Soria: alcance y consultas | EresTuWeb",
     "heading": "Un ejemplo local para explicar especialidad, idioma y alcance",
     "paragraphs": [
       "El portal municipal Turismo Soria publica un directorio de guías oficiales con idiomas y datos de contacto. Es una referencia concreta de servicio profesional: saber cómo contactar y en qué idioma atiende alguien ayuda a elegir, pero no define por sí solo qué incluye un encargo.",
@@ -180,6 +180,6 @@
     "sources": [
       {"label": "Turismo Soria: directorio de guías oficiales e idiomas", "url": "https://www.turismosoria.es/planifica-tu-visita/guias-de-turismo/"}
     ],
-    "scope": "Se ha leído la estructura del directorio. No se afirma que los profesionales tengan carencias en sus webs ni que hayan contratado a Pymes Control."
+    "scope": "Se ha leído la estructura del directorio. No se afirma que los profesionales tengan carencias en sus webs ni que hayan contratado a EresTuWeb."
   }
 }

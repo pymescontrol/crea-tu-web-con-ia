@@ -8,7 +8,7 @@
   "domainIncluded": false,
   "hostingIncluded": null,
   "editingIntegration": "assisted_pilot",
-  "summary": "Web a tu medida por 99,99 €, IVA incluido. Contenidos preparados para editar desde ChatGPT, sin cuota mensual de Pymes Control por las ediciones que haces tú.",
+  "summary": "Web a tu medida por 99,99 €, IVA incluido. Contenidos preparados para editar desde ChatGPT, sin cuota mensual de EresTuWeb por las ediciones que haces tú.",
   "contactEmail": "dasmesantoto@gmail.com",
   "contactPhone": "+34691223199",
   "pageCount": {
@@ -22,7 +22,7 @@
     "onlineCheckout": false
   },
   "contentPreparation": {
-    "texts": "Pymes Control tras hablar con el responsable y definir su público objetivo",
+    "texts": "EresTuWeb tras hablar con el responsable y definir su público objetivo",
     "photos": "Preferentemente reales, aportadas por el cliente",
     "aiImages": "Opcionales como ilustraciones acordadas, diferenciadas de fotografías reales del negocio"
   },

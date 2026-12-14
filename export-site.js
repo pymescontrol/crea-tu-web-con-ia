@@ -23,7 +23,7 @@ function exportSite({cloudflarePages = false} = {}) {
     fs.copyFileSync(path.join(root, file), path.join(destination, file));
   }
   // A real 404 prevents static hosts from treating every missing route as a SPA page.
-  fs.writeFileSync(path.join(destination, '404.html'), '<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow"><title>Página no encontrada | Pymes Control</title><link rel="stylesheet" href="/assets/css/venta.css"></head><body><main class="wrap section"><h1>No encontramos esta página</h1><p>Puede que la dirección haya cambiado o ya no exista.</p><a class="button" href="/">Volver al inicio</a></main></body></html>\n');
+  fs.writeFileSync(path.join(destination, '404.html'), '<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow"><title>Página no encontrada | EresTuWeb</title><link rel="stylesheet" href="/assets/css/venta.css"></head><body><main class="wrap section"><h1>No encontramos esta página</h1><p>Puede que la dirección haya cambiado o ya no exista.</p><a class="button" href="/">Volver al inicio</a></main></body></html>\n');
   if (!config.indexingEnabled) {
     fs.writeFileSync(path.join(destination, '_headers'), '/*\n  X-Robots-Tag: noindex, follow\n');
   }

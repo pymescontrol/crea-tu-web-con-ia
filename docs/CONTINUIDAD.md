@@ -122,3 +122,8 @@ No se garantiza que cualquier chat, cuenta o dispositivo reciba herramientas aut
 - Se asociaron ambos nombres al proyecto. HTTPS devuelve 200 en el dominio principal; `www` devuelve 301, por HTTP y HTTPS, conservando ruta y consulta. Las páginas principales, CSS, canonical y 404 se comprobaron en producción. El formulario preparó la consulta sin enviar ningún mensaje.
 - Tras verificar el dominio, se habilitó indexación en el commit `a48fa895dedcc7be1f09ed990ba3a6a43de9228a`. El dominio publicado entrega `index, follow` en la portada; el subdominio de Pages sigue entregando `X-Robots-Tag: noindex, follow`. El sitemap devuelve 200 con 23 URL del dominio principal.
 - Search Console verificó la propiedad mediante un TXT independiente y leyó el sitemap con estado «Correcto»: 23 páginas descubiertas. Descubiertas no significa indexadas. La inclusión en los resultados queda pendiente de Google.
+
+## Marca comercial del 14 de diciembre de 2026
+
+- La web comercial pasa a mostrar EresTuWeb en navegación, textos, guías, páginas locales y metadatos. «Complemento de edición» describe la conexión de ChatGPT sin cambiar su nombre interno, sus permisos ni sus servicios.
+- Se actualizan las fuentes que usa Cloudflare Pages; no cambian la oferta, el titular legal, la configuración, los 23 enlaces del sitemap ni la indexación ya autorizada. Pruebas locales: 15 correctas.

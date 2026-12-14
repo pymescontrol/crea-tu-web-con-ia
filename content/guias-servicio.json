@@ -2,9 +2,9 @@
   {
     "id": "cambiar-precios",
     "tag": "Precios y tarifas",
-    "title": "Cambia los precios de tu web desde ChatGPT | Pymes Control",
+    "title": "Cambia los precios de tu web desde ChatGPT | EresTuWeb",
     "h1": "Sube un precio. Actualiza tu web. Sigue con tu negocio.",
-    "description": "Cambia las tarifas preparadas de tu web desde ChatGPT, revisa el resultado y confirma. Web a medida por 99,99 €, sin cuota mensual de Pymes Control.",
+    "description": "Cambia las tarifas preparadas de tu web desde ChatGPT, revisa el resultado y confirma. Web a medida por 99,99 €, sin cuota mensual de EresTuWeb.",
     "intro": "Has actualizado tu tarifa y el precio antiguo sigue en internet. No debería hacer falta encargar una web nueva para corregirlo. Preparamos tus precios para que puedas cambiarlos desde una conversación con ChatGPT y comprobar qué verá tu próximo cliente.",
     "sections": [
       {
@@ -17,7 +17,7 @@
       {
         "heading": "Pídelo como se lo dirías a una persona",
         "paragraphs": [
-          "Abres ChatGPT con Pymes Control plugin conectado e indicas el servicio y el nuevo importe. Cuanto más concreto sea el mensaje, más fácil será revisar el cambio. Si tienes varios servicios parecidos, utiliza el nombre que aparece en tu web."
+          "Abres ChatGPT con el complemento de edición conectado e indicas el servicio y el nuevo importe. Cuanto más concreto sea el mensaje, más fácil será revisar el cambio. Si tienes varios servicios parecidos, utiliza el nombre que aparece en tu web."
         ],
         "example": {
           "prompt": "En mi web, cambia el precio de «Corte de pelo» de 14 € a 16 €. Mantén igual la descripción.",
@@ -65,7 +65,7 @@
   {
     "id": "cambiar-fotos",
     "tag": "Fotografías",
-    "title": "Cambia las fotos de tu web desde ChatGPT | Pymes Control",
+    "title": "Cambia las fotos de tu web desde ChatGPT | EresTuWeb",
     "h1": "Que tu web enseñe lo que vendes hoy.",
     "description": "Renueva las fotografías preparadas de tu negocio desde ChatGPT. Te ayudamos con la conexión y una primera prueba usando tu móvil.",
     "intro": "Una foto nueva de tu escaparate, un plato de temporada o un trabajo que acabas de terminar. Tu negocio ya tiene cosas que enseñar: dejamos preparada la web para que puedas sustituir sus imágenes sin aprender a diseñar.",
@@ -80,7 +80,7 @@
       {
         "heading": "Adjunta la foto y señala dónde quieres ponerla",
         "paragraphs": [
-          "Con tu cuenta conectada a Pymes Control plugin, adjuntas la imagen en ChatGPT e indicas qué fotografía debe sustituir. Por ejemplo, la portada, la imagen de un producto o una foto de una galería preparada. Te acompañamos en una primera prueba con el dispositivo y la conexión que vayas a utilizar."
+          "Con tu cuenta conectada al complemento de edición, adjuntas la imagen en ChatGPT e indicas qué fotografía debe sustituir. Por ejemplo, la portada, la imagen de un producto o una foto de una galería preparada. Te acompañamos en una primera prueba con el dispositivo y la conexión que vayas a utilizar."
         ],
         "example": {
           "prompt": "Sustituye la foto de portada de mi web por esta imagen. Conserva el título y el resto de la página.",
@@ -106,7 +106,7 @@
         "heading": "De la foto en el móvil a la foto publicada",
         "paragraphs": [
           "Durante la entrega identificamos las imágenes editables y comprobamos una sustitución contigo. Después repetirás el recorrido: elegir, pedir, revisar y confirmar. Tras publicar, abre la web para comprobar el resultado, porque la actualización puede tardar unos instantes.",
-          "La creación cuesta 99,99 €, IVA incluido, con dominio aparte. Las sustituciones que realizas tú en los espacios preparados no llevan una cuota mensual de Pymes Control. Puedes consultar la ayuda si el cambio que buscas necesita una distribución diferente."
+          "La creación cuesta 99,99 €, IVA incluido, con dominio aparte. Las sustituciones que realizas tú en los espacios preparados no llevan una cuota mensual de EresTuWeb. Puedes consultar la ayuda si el cambio que buscas necesita una distribución diferente."
         ]
       }
     ],
@@ -128,7 +128,7 @@
   {
     "id": "textos-servicios",
     "tag": "Textos que venden con claridad",
-    "title": "Actualiza los textos y servicios de tu web | Pymes Control",
+    "title": "Actualiza los textos y servicios de tu web | EresTuWeb",
     "h1": "Explica lo que haces con tus propias palabras.",
     "description": "Una web con textos claros para tu negocio y contenidos que puedes actualizar desde ChatGPT. Creación por 99,99 €, IVA incluido.",
     "intro": "Tu manera de trabajar evoluciona. Quizá ahora atiendes por cita, has cambiado la duración de una sesión o quieres explicar mejor un servicio. Preparamos los textos de tu web para que puedas mantener esa información al día con ayuda de ChatGPT.",
@@ -143,7 +143,7 @@
       {
         "heading": "Un mensaje concreto prepara un cambio concreto",
         "paragraphs": [
-          "Cuando un texto deje de representar tu oferta, abre ChatGPT con Pymes Control plugin conectado. Indica dónde está y qué quieres explicar ahora. Puedes pedir una propuesta de redacción y revisarla antes de confirmar que se publique."
+          "Cuando un texto deje de representar tu oferta, abre ChatGPT con el complemento de edición conectado. Indica dónde está y qué quieres explicar ahora. Puedes pedir una propuesta de redacción y revisarla antes de confirmar que se publique."
         ],
         "example": {
           "prompt": "En la descripción de «Limpieza facial», aclara que la sesión dura 50 minutos y se atiende con cita previa. Mantén el precio.",
@@ -169,7 +169,7 @@
         "heading": "Que la web siga siendo útil cuando crezcas",
         "paragraphs": [
           "Una web propia reúne la información que se pierde entre mensajes y publicaciones. Puedes compartirla con quien te pregunta por primera vez y dejar que entienda lo esencial antes de llamar. Si con el tiempo tu negocio cambia de rumbo, hablamos de las páginas o del diseño que necesites ampliar.",
-          "Crear la web cuesta 99,99 €, IVA incluido; el dominio va aparte. Los cambios que haces tú en los textos preparados no tienen una cuota mensual de Pymes Control. Durante la entrega comprobamos que sabes acceder, revisar y confirmar un cambio."
+          "Crear la web cuesta 99,99 €, IVA incluido; el dominio va aparte. Los cambios que haces tú en los textos preparados no tienen una cuota mensual de EresTuWeb. Durante la entrega comprobamos que sabes acceder, revisar y confirmar un cambio."
         ]
       }
     ],
@@ -191,7 +191,7 @@
   {
     "id": "horarios-contacto",
     "tag": "Información práctica",
-    "title": "Cambia horarios y datos de contacto de tu web | Pymes Control",
+    "title": "Cambia horarios y datos de contacto de tu web | EresTuWeb",
     "h1": "Evita que alguien llegue cuando ya has cerrado.",
     "description": "Prepara horarios, avisos y datos de contacto para actualizarlos desde ChatGPT. Una web clara para recibir visitas y consultas.",
     "intro": "Un horario de verano, unos días de vacaciones o un teléfono nuevo. Son cambios pequeños para ti y decisivos para quien quiere visitarte. Dejamos preparada esa información para que puedas mantenerla actualizada desde ChatGPT.",
@@ -232,7 +232,7 @@
         "heading": "La rutina puede ser muy sencilla",
         "paragraphs": [
           "Antes de empezar una temporada revisa tres cosas: cuándo atiendes, dónde lo haces y cómo deben contactar contigo. Pide las correcciones necesarias, confirma el cambio y abre la web. No hace falta esperar a una renovación completa de diseño.",
-          "La creación tiene un precio de 99,99 €, IVA incluido, con dominio aparte. Puedes actualizar por tu cuenta la información preparada sin una cuota mensual de Pymes Control. Si necesitas reservas automáticas o un calendario conectado, se valora como una función adicional."
+          "La creación tiene un precio de 99,99 €, IVA incluido, con dominio aparte. Puedes actualizar por tu cuenta la información preparada sin una cuota mensual de EresTuWeb. Si necesitas reservas automáticas o un calendario conectado, se valora como una función adicional."
         ]
       }
     ],
@@ -254,7 +254,7 @@
   {
     "id": "catalogo-productos",
     "tag": "Tu escaparate online",
-    "title": "Muestra productos y actualiza tu catálogo web | Pymes Control",
+    "title": "Muestra productos y actualiza tu catálogo web | EresTuWeb",
     "h1": "Enseña tus productos antes de que te pregunten por ellos.",
     "description": "Un catálogo sencillo con fotos, precios y descripciones editables desde ChatGPT. Para tiendas y negocios que reciben consultas, sin tienda online obligatoria.",
     "intro": "Una tienda de barrio, un obrador o un pequeño negocio online puede necesitar un escaparate antes que un sistema de compras completo. Creamos páginas que expliquen qué vendes y cómo consultarte, con las fichas acordadas preparadas para actualizarse.",
@@ -295,7 +295,7 @@
         "heading": "Qué puedes enviarnos para empezar",
         "paragraphs": [
           "Nombre de cada producto, una descripción breve, precio o forma de pedir presupuesto y una foto propia. Añade medidas, unidades o condiciones cuando sean necesarias para decidir. No hace falta que lo maquetes: nosotros organizamos la información y tú la revisas.",
-          "La web se crea a medida por 99,99 €, IVA incluido, con el dominio aparte y el alcance acordado antes de empezar. Editar tú los datos preparados no lleva una cuota mensual de Pymes Control. Una ampliación de diseño o funciones se consulta y presupuesta por separado."
+          "La web se crea a medida por 99,99 €, IVA incluido, con el dominio aparte y el alcance acordado antes de empezar. Editar tú los datos preparados no lleva una cuota mensual de EresTuWeb. Una ampliación de diseño o funciones se consulta y presupuesta por separado."
         ]
       }
     ],
@@ -317,7 +317,7 @@
   {
     "id": "web-para-empezar",
     "tag": "Tu primer negocio",
-    "title": "Tu primera web de negocio por 99,99 € | Pymes Control",
+    "title": "Tu primera web de negocio por 99,99 € | EresTuWeb",
     "h1": "Estás montando un negocio. La web no tiene que complicarlo.",
     "description": "Web a medida para pequeños negocios que empiezan o quieren dar el siguiente paso. 99,99 €, IVA incluido, con control del contenido desde ChatGPT.",
     "intro": "Entre preparar el local, encontrar proveedores y conseguir tus primeros clientes, aprender a crear una web no siempre cabe en tu semana. Nos cuentas qué vas a ofrecer, la creamos contigo y te ayudamos a llevar su contenido desde ChatGPT.",
@@ -352,14 +352,14 @@
         "heading": "Crece con una base que entiendas",
         "paragraphs": [
           "La creación cuesta 99,99 €, IVA incluido. Como orientación trabajamos con cinco a diez páginas, ajustadas al alcance que acordemos. El dominio se paga por separado. Te explicamos los costes y las condiciones antes de empezar.",
-          "No necesitas contratar una mensualidad de Pymes Control para editar tú los contenidos preparados. Si más adelante tu negocio necesita una tienda online, reservas automáticas o un rediseño, lo valoramos contigo como otro trabajo. Empezar de forma sencilla no implica contratar ahora todas las funciones que quizá uses en el futuro."
+          "No necesitas contratar una mensualidad de EresTuWeb para editar tú los contenidos preparados. Si más adelante tu negocio necesita una tienda online, reservas automáticas o un rediseño, lo valoramos contigo como otro trabajo. Empezar de forma sencilla no implica contratar ahora todas las funciones que quizá uses en el futuro."
         ]
       },
       {
         "heading": "Desde Segovia, también para negocios de otras zonas",
         "paragraphs": [
           "Trabajamos online, por lo que podemos preparar tu web en Segovia, la Sierra de Madrid, Castilla y León o Castilla-La Mancha. Nos importa entender dónde atiendes y a quién quieres llegar. No hace falta que el negocio esté en nuestra calle.",
-          "Al terminar, te ayudamos a conectar Pymes Control plugin en tu ChatGPT, crear tu acceso y comprobar que puedes gestionar tu web. Nos facilitas el usuario o correo de esa cuenta; tu contraseña la eliges y la conservas tú."
+          "Al terminar, te ayudamos a conectar el complemento de edición en tu ChatGPT, crear tu acceso y comprobar que puedes gestionar tu web. Nos facilitas el usuario o correo de esa cuenta; tu contraseña la eliges y la conservas tú."
         ]
       }
     ],
@@ -381,10 +381,10 @@
   {
     "id": "web-sin-cuotas",
     "tag": "Precio y propiedad",
-    "title": "Web por 99,99 €, sin cuota mensual de edición | Pymes Control",
+    "title": "Web por 99,99 €, sin cuota mensual de edición | EresTuWeb",
     "h1": "Paga por crear tu web. Lleva tú su contenido.",
-    "description": "99,99 €, IVA incluido: qué incluye la creación, qué puedes editar sin cuota de Pymes Control y qué se paga aparte. Condiciones explicadas con claridad.",
-    "intro": "Quieres saber cuánto cuesta empezar y qué ocurrirá después. La creación de la web tiene un precio de 99,99 €, IVA incluido. Editar tú los contenidos preparados no añade una cuota mensual ni un cobro por cada cambio de Pymes Control.",
+    "description": "99,99 €, IVA incluido: qué incluye la creación, qué puedes editar sin cuota de EresTuWeb y qué se paga aparte. Condiciones explicadas con claridad.",
+    "intro": "Quieres saber cuánto cuesta empezar y qué ocurrirá después. La creación de la web tiene un precio de 99,99 €, IVA incluido. Editar tú los contenidos preparados no añade una cuota mensual ni un cobro por cada cambio de EresTuWeb.",
     "sections": [
       {
         "heading": "Qué significa el pago único",
@@ -396,7 +396,7 @@
       {
         "heading": "Lo que puedes hacer sin pagar por cada edición",
         "paragraphs": [
-          "Una vez entregada y conectada, puedes cambiar por tu cuenta los textos, precios, fotos y otros datos autorizados que hayamos preparado. Pides el cambio a ChatGPT, revisas la propuesta y confirmas. Pymes Control no te cobra una mensualidad por esa gestión ni por cada una de esas ediciones.",
+          "Una vez entregada y conectada, puedes cambiar por tu cuenta los textos, precios, fotos y otros datos autorizados que hayamos preparado. Pides el cambio a ChatGPT, revisas la propuesta y confirmas. EresTuWeb no te cobra una mensualidad por esa gestión ni por cada una de esas ediciones.",
           "Necesitas una cuenta de ChatGPT con la conexión disponible. Comprobamos contigo el acceso antes de cerrar la entrega. Las funciones, límites y planes de ChatGPT o de otros proveedores dependen de sus propias condiciones; no vendemos una suscripción a esos servicios ni garantizamos que nunca cambien."
         ]
       },
@@ -410,7 +410,7 @@
       {
         "heading": "Tu web es tuya; los servicios externos tienen condiciones",
         "paragraphs": [
-          "La web entregada es para tu negocio y puedes pedir los archivos y la información necesaria para conservarla. No tienes que pagar una cuota de edición de Pymes Control para que sea tuya. Si en el futuro cambias de proveedor, revisamos qué hace falta para entregar o trasladar lo que corresponda.",
+          "La web entregada es para tu negocio y puedes pedir los archivos y la información necesaria para conservarla. No tienes que pagar una cuota de edición de EresTuWeb para que sea tuya. Si en el futuro cambias de proveedor, revisamos qué hace falta para entregar o trasladar lo que corresponda.",
           "Eso no convierte el dominio, el alojamiento o ChatGPT en servicios garantizados para toda la vida. Cada uno tiene sus condiciones. Preferimos explicarte qué contratas y qué dependerá de terceros para que puedas tomar una decisión con el coste completo a la vista."
         ]
       },
@@ -421,7 +421,7 @@
         ],
         "items": [
           "Creación acordada: 99,99 €, IVA incluido.",
-          "Ediciones que haces tú en los contenidos preparados: sin cuota mensual de Pymes Control.",
+          "Ediciones que haces tú en los contenidos preparados: sin cuota mensual de EresTuWeb.",
           "Dominio y renovaciones: aparte.",
           "Cambios de diseño y ampliaciones: presupuesto previo.",
           "Alojamiento y servicios externos: condiciones concretadas antes de contratar."
@@ -431,7 +431,7 @@
     "faq": [
       {
         "question": "¿Tengo que pagar para cambiar una foto o un precio?",
-        "answer": "Pymes Control no cobra por cada edición que haces tú en los contenidos preparados. Un trabajo que nos encargues o una función nueva se trata por separado."
+        "answer": "EresTuWeb no cobra por cada edición que haces tú en los contenidos preparados. Un trabajo que nos encargues o una función nueva se trata por separado."
       },
       {
         "question": "¿El precio incluye IVA?",
@@ -446,7 +446,7 @@
   {
     "id": "posicionamiento-local",
     "tag": "Que te encuentren",
-    "title": "Una web preparada para búsquedas de tu zona | Pymes Control",
+    "title": "Una web preparada para búsquedas de tu zona | EresTuWeb",
     "h1": "Que quien busque lo que haces entienda por qué llamarte.",
     "description": "Creamos una web clara para tu actividad y tu zona, con contenido propio y útil. Enfoque local desde Segovia, sin prometer posiciones garantizadas en Google.",
     "intro": "Si ofreces un servicio en un barrio o en una comarca, tu web debe explicar dónde trabajas y qué puede contratar una persona. Estudiamos tu actividad y las búsquedas que tienen sentido para tu zona para construir páginas útiles, no una lista de pueblos repetida.",
@@ -510,7 +510,7 @@
   {
     "id": "diseno-a-medida",
     "tag": "Tu estilo, bien preparado",
-    "title": "Diseño web a tu gusto y contenido editable | Pymes Control",
+    "title": "Diseño web a tu gusto y contenido editable | EresTuWeb",
     "h1": "Una web que se parezca a tu negocio.",
     "description": "Definimos contigo colores, páginas y estilo. Tú controlas los contenidos preparados; los cambios posteriores de diseño se presupuestan aparte.",
     "intro": "Tu negocio no tiene que parecerse al de al lado. Hablamos de tu estilo, de las personas a las que quieres atraer y de lo que deben encontrar al entrar. Creamos la web contigo y dejamos preparados los contenidos que cambiarás en el día a día.",
@@ -533,7 +533,7 @@
         "heading": "Qué podrás mover desde ChatGPT y qué requiere diseño",
         "paragraphs": [
           "El contenido es lo que cuenta la web: títulos, descripciones, precios, fotografías, horarios y otros datos que hayamos preparado. El diseño es cómo se distribuye y se presenta: colores generales, columnas, menús, tipografías o la forma de una galería.",
-          "Podrás editar los contenidos autorizados desde Pymes Control plugin. Si quieres transformar la distribución, cambiar el aspecto general o incorporar nuevas secciones, contactas con nosotros. Te damos un presupuesto según el trabajo y tú decides si lo encargas."
+          "Podrás editar los contenidos autorizados desdel complemento de edición. Si quieres transformar la distribución, cambiar el aspecto general o incorporar nuevas secciones, contactas con nosotros. Te damos un presupuesto según el trabajo y tú decides si lo encargas."
         ],
         "example": {
           "prompt": "Quiero sustituir la foto de portada y actualizar el precio de una sesión.",
@@ -551,7 +551,7 @@
       {
         "heading": "Un presupuesto claro para empezar y para evolucionar",
         "paragraphs": [
-          "La creación acordada cuesta 99,99 €, IVA incluido, con el dominio aparte. Definimos las páginas y los materiales antes de empezar. Tu web no se convierte en un alquiler mensual de Pymes Control por editar su contenido.",
+          "La creación acordada cuesta 99,99 €, IVA incluido, con el dominio aparte. Definimos las páginas y los materiales antes de empezar. Tu web no se convierte en un alquiler mensual de EresTuWeb por editar su contenido.",
           "Si el negocio crece o cambia de rumbo, puedes pedir una nueva propuesta de diseño. Mantienes el control de los contenidos preparados mientras decides qué encargo adicional necesitas. No realizamos ni cobramos un rediseño sin acordar antes su presupuesto contigo."
         ]
       }
@@ -574,26 +574,26 @@
   {
     "id": "conectar-chatgpt",
     "tag": "Tus primeros pasos",
-    "title": "Cómo controlar tu web con ChatGPT | Pymes Control",
+    "title": "Cómo controlar tu web con ChatGPT | EresTuWeb",
     "h1": "Tu web preparada. Tu cuenta conectada. Tú al mando.",
-    "description": "Los pasos del cliente para conectar Pymes Control plugin, registrarse, recibir acceso a su web y confirmar cambios desde ChatGPT.",
-    "intro": "No tienes que entrar en la cuenta donde guardamos los archivos de las webs. Te ayudamos a conectar Pymes Control plugin a tu ChatGPT y a crear tu propio acceso. Después te asignamos tu web y hacemos una primera prueba contigo.",
+    "description": "Los pasos del cliente para conectar el complemento de edición, registrarse, recibir acceso a su web y confirmar cambios desde ChatGPT.",
+    "intro": "No tienes que entrar en la cuenta donde guardamos los archivos de las webs. Te ayudamos a conectar el complemento de edición a tu ChatGPT y a crear tu propio acceso. Después te asignamos tu web y hacemos una primera prueba contigo.",
     "sections": [
       {
         "heading": "Primero, una web lista para que la gestiones",
         "paragraphs": [
           "Creamos la web con el diseño y los contenidos acordados. Tú revisas lo que vamos a publicar y nosotros preparamos los textos, precios, fotos y datos que podrás cambiar. Antes de empezar comprobamos que la conexión estará disponible en la cuenta y el dispositivo que quieras usar.",
-          "El servicio está en fase de conexión asistida. Por ahora no tienes que buscar una aplicación pública en una tienda ni configurar por tu cuenta datos técnicos. Te acompañamos para añadir Pymes Control plugin mediante la opción disponible en tu cuenta."
+          "El servicio está en fase de conexión asistida. Por ahora no tienes que buscar una aplicación pública en una tienda ni configurar por tu cuenta datos técnicos. Te acompañamos para añadir el complemento de edición mediante la opción disponible en tu cuenta."
         ]
       },
       {
         "heading": "Los pasos que haces tú",
         "paragraphs": [
-          "Abres tu propia cuenta de ChatGPT y conectas Pymes Control plugin con nuestra ayuda. En su pantalla de acceso te registras con tu correo y una contraseña que eliges tú. Si ya tienes una cuenta de cliente, inicias sesión.",
+          "Abres tu propia cuenta de ChatGPT y conectas el complemento de edición con nuestra ayuda. En su pantalla de acceso te registras con tu correo y una contraseña que eliges tú. Si ya tienes una cuenta de cliente, inicias sesión.",
           "Después nos dices el correo o usuario con el que te has registrado para que identifiquemos tu acceso. No necesitamos tu contraseña ni códigos de verificación. Si aparece una autorización, revisas los permisos de consulta y edición que correspondan a tu web."
         ],
         "items": [
-          "Conecta Pymes Control plugin con nuestra ayuda.",
+          "Conectal complemento de edición con nuestra ayuda.",
           "Crea tu acceso de cliente o inicia sesión.",
           "Comunícanos el correo o usuario de esa cuenta.",
           "Espera nuestra confirmación de que tu web está asignada.",
@@ -604,7 +604,7 @@
         "heading": "El paso que hacemos nosotros",
         "paragraphs": [
           "Relacionamos tu cuenta con la web que te corresponde y comprobamos los permisos. Registrarte por sí solo no abre el acceso a ninguna web. Tampoco basta con copiar un enlace: la asignación es la que determina qué puedes gestionar.",
-          "En este modelo no necesitas una cuenta de GitHub ni recibir un repositorio. Los archivos siguen gestionados por Pymes Control y tú accedes a tu web mediante tu cuenta de cliente. Esa asignación no te da acceso a las webs de otros negocios."
+          "En este modelo no necesitas una cuenta de GitHub ni recibir un repositorio. Los archivos siguen gestionados por EresTuWeb y tú accedes a tu web mediante tu cuenta de cliente. Esa asignación no te da acceso a las webs de otros negocios."
         ]
       },
       {
@@ -621,15 +621,15 @@
       {
         "heading": "A partir de ahí, una rutina que ya conoces",
         "paragraphs": [
-          "Para las siguientes ediciones vuelves a ChatGPT, eliges Pymes Control plugin y explicas lo que quieres cambiar. Si te pide iniciar sesión de nuevo, utilizas tu cuenta de cliente. La actualización puede tardar un poco en verse después de confirmar.",
-          "Si algo no aparece como editable o quieres cambiar colores, distribución o funciones, nos contactas. No tienes que improvisar permisos ni compartir contraseñas. La creación cuesta 99,99 €, IVA incluido, dominio aparte; las ediciones que haces tú en los contenidos preparados no llevan una cuota mensual de Pymes Control."
+          "Para las siguientes ediciones vuelves a ChatGPT, eliges el complemento de edición y explicas lo que quieres cambiar. Si te pide iniciar sesión de nuevo, utilizas tu cuenta de cliente. La actualización puede tardar un poco en verse después de confirmar.",
+          "Si algo no aparece como editable o quieres cambiar colores, distribución o funciones, nos contactas. No tienes que improvisar permisos ni compartir contraseñas. La creación cuesta 99,99 €, IVA incluido, dominio aparte; las ediciones que haces tú en los contenidos preparados no llevan una cuota mensual de EresTuWeb."
         ]
       }
     ],
     "faq": [
       {
         "question": "¿Tengo que crear una cuenta administradora en otra plataforma?",
-        "answer": "No. Te registras en la pantalla de acceso de cliente de Pymes Control plugin. Nosotros gestionamos la configuración del servicio."
+        "answer": "No. Te registras en la pantalla de acceso de cliente del complemento de edición. Nosotros gestionamos la configuración del servicio."
       },
       {
         "question": "¿Vale cualquier cuenta de ChatGPT?",

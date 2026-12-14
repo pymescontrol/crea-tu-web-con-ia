@@ -29,7 +29,7 @@
     ],
     "example": {
       "title": "Un mensaje para consultar un pequeño arreglo",
-      "description": "Ejemplo hipotético de una consulta que podría recibir un profesional. No procede de un cliente real ni describe servicios de Pymes Control.",
+      "description": "Ejemplo hipotético de una consulta que podría recibir un profesional. No procede de un cliente real ni describe servicios de EresTuWeb.",
       "items": [
         {
           "label": "Qué necesito",
@@ -401,7 +401,7 @@
     ],
     "example": {
       "title": "Una consulta a un guía con idioma y alcance definidos",
-      "description": "Ejemplo hipotético de mensaje, inspirado en los campos del directorio municipal de guías. No es una consulta real ni una oferta de visitas de Pymes Control.",
+      "description": "Ejemplo hipotético de mensaje, inspirado en los campos del directorio municipal de guías. No es una consulta real ni una oferta de visitas de EresTuWeb.",
       "items": [
         {
           "label": "Objetivo y lugar",

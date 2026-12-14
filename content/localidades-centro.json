@@ -29,7 +29,7 @@
     ],
     "example": {
       "title": "Guion para distinguir una estancia completa de una habitación",
-      "description": "Ejemplo orientativo de preparación del contenido. Completa cada punto con las condiciones de tu alojamiento; no describe una oferta disponible ni un cliente de Pymes Control.",
+      "description": "Ejemplo orientativo de preparación del contenido. Completa cada punto con las condiciones de tu alojamiento; no describe una oferta disponible ni un cliente de EresTuWeb.",
       "items": [
         {
           "label": "Lugar exacto",
@@ -410,7 +410,7 @@
     ],
     "example": {
       "title": "Una presentación estable para un servicio de arreglos de prendas",
-      "description": "Ejemplo orientativo e hipotético de textos reunidos en una web de servicios. No corresponde a un negocio real ni a publicaciones o trabajos realizados por Pymes Control.",
+      "description": "Ejemplo orientativo e hipotético de textos reunidos en una web de servicios. No corresponde a un negocio real ni a publicaciones o trabajos realizados por EresTuWeb.",
       "items": [
         {
           "label": "Arreglos para seguir usando tu ropa",
